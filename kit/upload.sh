@@ -1,14 +1,22 @@
 #!/usr/bin/env bash
-# Ngarkon një skedar te repo-ja publike kryje-social dhe shtyp URL-n raw (të përhershme).
-#   upload.sh LOCAL_FILE REMOTE_PATH        p.sh. upload.sh out/reel.mp4 2026/12/2026-12-08-reel.mp4
+# Kopjon skedarët te media/ e kësaj repo-je, bën commit + push dhe shtyp URL-të raw (të përhershme).
+#   upload.sh media/2026/12/2026-12-08 out/reel.mp4 out/post.png out/cover.png
+# Dalja: një URL për çdo skedar, në të njëjtën radhë.
 set -euo pipefail
+ROOT=$(cd "$(dirname "$0")/.." && pwd)
 REPO=AntonGjoka-coder/kryje-social
-BRANCH=${KRYJE_SOCIAL_BRANCH:-claude/project-thread-7ke7br}
-f=$1; path=$2
-body=$(mktemp); { printf '{"message":"media: %s","branch":"%s","content":"' "$path" "$BRANCH"; base64 -w0 "$f"; printf '"'
-  sha=$(gh api "repos/$REPO/contents/$path?ref=$BRANCH" --jq .sha 2>/dev/null || true)
-  [ -n "$sha" ] && printf ',"sha":"%s"' "$sha"; printf '}'; } > "$body"
-gh api -X PUT "repos/$REPO/contents/$path" --input "$body" --jq .content.path >/dev/null
-rm -f "$body"
-url="https://raw.githubusercontent.com/$REPO/$BRANCH/$path"
-echo "$url"
+BRANCH=${KRYJE_SOCIAL_BRANCH:-$(git -C "$ROOT" rev-parse --abbrev-ref HEAD)}
+prefix=$1; shift
+mkdir -p "$ROOT/$(dirname "$prefix")"
+paths=()
+for f in "$@"; do
+  dest="$prefix-$(basename "$f")"
+  cp "$f" "$ROOT/$dest"; git -C "$ROOT" add "$dest"; paths+=("$dest")
+done
+git -C "$ROOT" commit -qm "media: $prefix" >/dev/null
+for i in 1 2 3 4; do git -C "$ROOT" push -q origin "HEAD:$BRANCH" 2>/dev/null && break; sleep $((i * 4)); done
+for p in "${paths[@]}"; do
+  url="https://raw.githubusercontent.com/$REPO/$BRANCH/$p"
+  for i in 1 2 3 4 5 6; do [ "$(curl -s -o /dev/null -w '%{http_code}' -I "$url")" = 200 ] && break; sleep 5; done
+  echo "$url"
+done

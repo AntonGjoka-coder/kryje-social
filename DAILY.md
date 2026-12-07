@@ -56,11 +56,9 @@ Shiko `post.png` dhe një kuadër të reel-it (ffmpeg) para se ta ngarkosh: teks
 
 ## 4. Ngarkimi (URL e përhershme)
 ```bash
-<repo>/kit/upload.sh out/reel.mp4  media/YYYY/MM/YYYY-MM-DD-reel.mp4
-<repo>/kit/upload.sh out/post.png  media/YYYY/MM/YYYY-MM-DD-post.png
-<repo>/kit/upload.sh out/cover.png media/YYYY/MM/YYYY-MM-DD-cover.png
+<repo>/kit/upload.sh media/YYYY/MM/YYYY-MM-DD out/reel.mp4 out/post.png out/cover.png
 ```
-Kontrollo që URL-ja raw kthen 200 (`curl -sI`), përndryshe prit 30 s dhe provo përsëri.
+Skripti bën commit + push te dega aktuale dhe pret derisa çdo URL raw të kthejë 200.
 
 ## 5. Draftet në Buffer
 Kanalet: Facebook Kryje.com `6b1722885ead0a865d4c1968` · Instagram kryjecommercial `6b1722675ead0a865d4c17ad` ·
