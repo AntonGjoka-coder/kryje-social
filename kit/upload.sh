@@ -15,8 +15,9 @@ for f in "$@"; do
 done
 git -C "$ROOT" commit -qm "media: $prefix" >/dev/null
 for i in 1 2 3 4; do git -C "$ROOT" push -q origin "HEAD:$BRANCH" 2>/dev/null && break; sleep $((i * 4)); done
+sha=$(git -C "$ROOT" rev-parse HEAD)
 for p in "${paths[@]}"; do
-  url="https://raw.githubusercontent.com/$REPO/$BRANCH/$p"
+  url="https://raw.githubusercontent.com/$REPO/$sha/$p"   # lidhje me commit: s'ndryshon kurrë
   for i in 1 2 3 4 5 6; do [ "$(curl -s -o /dev/null -w '%{http_code}' -I "$url")" = 200 ] && break; sleep 5; done
   echo "$url"
 done
