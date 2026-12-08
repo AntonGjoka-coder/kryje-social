@@ -59,6 +59,17 @@ Pa politikë, pa fyerje të askujt, pa e paraqitur diasporën si "qese parash".
 3. Kur fotoja është e gjeneruar me AI, në Buffer vendos `isAiGenerated: true` (Instagram dhe TikTok).
 
 ## 3. Pamja
+**Parazgjedhja (Anton, 08.12: "vetëm figurë me tekst, shumica s'e lexojnë → duhet eye catching"): video e vërtetë me lëvizje.**
+1. Canva `get-video-production-guide` `production_guide_id: generic`, `engine: h3max` (seedance kërkon plan me pagesë),
+   pastaj `create-video` me `offered_engine_options: ["h3max"]`, 9:16, 15 s, 768p, 3–4 shote (hook 0–3 s me veprim që
+   kap syrin në sekondën e parë → ngjarja → reagimi), referenca = foto e ditës (`canva_asset` media_id, `presenter`,
+   `fictional`), zë on-camera shqip me ≤ 2 replika të shkurtra, muzikë origjinale; pa tekst në kuadër.
+   Prit 60 s → `get-video-generation-status` → `curl` `download_url` (media.canva.com lejohet) → `ai.mp4`.
+2. `python3 <repo>/kit/ai_reel.py spec.json out` — `spec.json`: `video`, `captions` [{t0,t1,text}] (titra për ata pa zë,
+   *fjala* = portokalli), `end` {hook, cta, sub}, `end_seconds` 3 → `reel.mp4` (1080x1920, ~18 s) + `cover.png`.
+   Kontrollo 5 kuadra me ffmpeg para ngarkimit. `isAiGenerated: true` në IG/TikTok.
+3. Vetëm nëse video AI dështon: stili i mëparshëm me foto + tekst (më poshtë).
+
 ```bash
 pip install -q playwright   # Chromium është te /opt/pw-browsers/chromium
 cd /tmp/post && python3 <repo>/kit/render.py spec.json out
