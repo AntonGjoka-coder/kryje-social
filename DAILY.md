@@ -51,7 +51,11 @@ Pa politikë, pa fyerje të askujt, pa e paraqitur diasporën si "qese parash".
    te dera; dritë e ngrohtë, **pa tekst, pa logo, pa fytyra të njohura** (njerëz të parë nga pas ose duar janë më mirë).
 2. Për rezolucion të plotë: Canva `create-design` me `references: [media_id]`, format "Instagram Story" (ose 9:16), brief
    "vetëm foto në sfond të plotë, pa tekst" → `export-design` PNG → shkarko me `curl` (export-download.canva.com lejohet në
-   këtë mjedis) → `foto.png`. Nëse nuk ia del, vazhdo pa foto (stili i errët i markës).
+   këtë mjedis) → `foto.png`. 
+   **Kur `create-design` kthen `quota_exceeded`** (ndodhi 08.12): `copy-design DAHdINfWe_s` (Story 1080x1920 me një foto) →
+   `read-design` me `open_transaction: true` → `edit-design` `keep_open`: fshij elementet e fotos së vjetër (`delete_element`)
+   dhe `insert_fill` me `asset_id` = media_id i ri, `top 0, left 0, width 1080, height 1920` → `edit-design` `commit` →
+   `export-design` jpg width 1080 → `curl` → `foto.jpg`. Nëse edhe kjo s'ia del, vazhdo pa foto (stili i errët i markës).
 3. Kur fotoja është e gjeneruar me AI, në Buffer vendos `isAiGenerated: true` (Instagram dhe TikTok).
 
 ## 3. Pamja
