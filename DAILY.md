@@ -66,8 +66,10 @@ ri nga Anton-i në çdo bisedë, ndaj s'punon në detyrën automatike).
 1. Canva `get-video-production-guide` `production_guide_id: generic`, `engine: h3max` (seedance kërkon plan me pagesë),
    pastaj `create-video` me `offered_engine_options: ["h3max"]`, 9:16, 15 s, 768p, 3–4 shote (hook 0–3 s me veprim që
    kap syrin në sekondën e parë → ngjarja → reagimi), referenca = foto e ditës (`canva_asset` media_id, `presenter`,
-   `fictional`), **`audio.mode: none`** (zëri shqip i AI-së del keq — Anton 08.12), muzikë origjinale + zhurmat e
-   veprimit; replikat vetëm si titra; pa tekst në kuadër. Nëse kthen `quota_exceeded` (kufiri mujor i AI-së së Canva-s,
+   `fictional`), `audio.mode: on-camera` shqip (Anton 08.12: zëri mbetet, por i qartë): ≤ 2 replika ≤ 5 fjalë, shoti
+   që flet = medium close-up me gojën të dukshme, `voice_direction` "slow, every syllable articulated, lips exactly in
+   sync" + theksi te fjala kyçe me SHKRONJA TË MËDHA (p.sh. "S'KA nevojë"), muzikë e ulët nën zë; replikat edhe si titra;
+   pa tekst në kuadër. Nëse kthen `quota_exceeded` (kufiri mujor i AI-së së Canva-s,
    rinisej 1 jan 2027), kalo te hapi 3 dhe thuaja Anton-it në raport.
    Prit 60 s → `get-video-generation-status` → `curl` `download_url` (media.canva.com lejohet) → `ai.mp4`.
 2. `python3 <repo>/kit/ai_reel.py spec.json out` — `spec.json`: `video`, `captions` [{t0,t1,text}] (titra për ata pa zë,
