@@ -60,6 +60,9 @@ Pa politikë, pa fyerje të askujt, pa e paraqitur diasporën si "qese parash".
 
 ## 3. Pamja
 **Parazgjedhja (Anton, 08.12: "vetëm figurë me tekst, shumica s'e lexojnë → duhet eye catching"): video e vërtetë me lëvizje.**
+Canva është Pro që nga 08.12 (rreth 20 përdorime AI në muaj, të përbashkëta me fotot) → **video AI vetëm e hënë, e martë
+dhe e premte**; ditët e tjera foto AI + `render.py` (hapi 3). Përdor gjithmonë `engine: h3max` (seedance kërkon miratim të
+ri nga Anton-i në çdo bisedë, ndaj s'punon në detyrën automatike).
 1. Canva `get-video-production-guide` `production_guide_id: generic`, `engine: h3max` (seedance kërkon plan me pagesë),
    pastaj `create-video` me `offered_engine_options: ["h3max"]`, 9:16, 15 s, 768p, 3–4 shote (hook 0–3 s me veprim që
    kap syrin në sekondën e parë → ngjarja → reagimi), referenca = foto e ditës (`canva_asset` media_id, `presenter`,
