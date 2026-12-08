@@ -63,7 +63,9 @@ Pa politikë, pa fyerje të askujt, pa e paraqitur diasporën si "qese parash".
 1. Canva `get-video-production-guide` `production_guide_id: generic`, `engine: h3max` (seedance kërkon plan me pagesë),
    pastaj `create-video` me `offered_engine_options: ["h3max"]`, 9:16, 15 s, 768p, 3–4 shote (hook 0–3 s me veprim që
    kap syrin në sekondën e parë → ngjarja → reagimi), referenca = foto e ditës (`canva_asset` media_id, `presenter`,
-   `fictional`), zë on-camera shqip me ≤ 2 replika të shkurtra, muzikë origjinale; pa tekst në kuadër.
+   `fictional`), **`audio.mode: none`** (zëri shqip i AI-së del keq — Anton 08.12), muzikë origjinale + zhurmat e
+   veprimit; replikat vetëm si titra; pa tekst në kuadër. Nëse kthen `quota_exceeded` (kufiri mujor i AI-së së Canva-s,
+   rinisej 1 jan 2027), kalo te hapi 3 dhe thuaja Anton-it në raport.
    Prit 60 s → `get-video-generation-status` → `curl` `download_url` (media.canva.com lejohet) → `ai.mp4`.
 2. `python3 <repo>/kit/ai_reel.py spec.json out` — `spec.json`: `video`, `captions` [{t0,t1,text}] (titra për ata pa zë,
    *fjala* = portokalli), `end` {hook, cta, sub}, `end_seconds` 3 → `reel.mp4` (1080x1920, ~18 s) + `cover.png`.
