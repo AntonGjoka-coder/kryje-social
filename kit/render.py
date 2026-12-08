@@ -124,7 +124,7 @@ def main(spec_path, out_dir):
             frames.append(page(fi, 1080, 1920, 220, photo=photo))
         fc = f"{TOP}<h1 style='margin-top:auto'>{esc(s.get('cta_hook', 'Ti zgjedh vetë mjeshtrin.'))}</h1>" \
              f"<div class='btn' style='margin-top:56px'>{esc(s['cta'])}</div><div class='sub'>{esc(sub)}</div><div class='bottom'></div>"
-        frames.append(page(fc, 1080, 1920, 220))
+        frames.append(page(fc, 1080, 1920, 220, photo=photo))
         tmp = Path(tempfile.mkdtemp())
         for i, m in enumerate(frames):
             shoot(pg, m, tmp / f"f{i}.png", 1080, 1920)
