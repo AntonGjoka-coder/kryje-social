@@ -18,22 +18,27 @@ Skills `kryje-social-strategy` dhe `kryje-daily-post`, nëse janë të ruajtura,
 - Hashtag-ë (3–5): #Kryje #Mjeshter #Kosove #Shqiperi #Elektricist #Hidraulik #Renovim #ShtepiaIme #Diaspora
 - Ngjyrat: portokalli #EC6A2C, blu e errët #131C33, blu #2447A8 vetëm për besim, ari #F4B63A vetëm për yje, krem #F8F5EF.
 
-## 1. Tema e ditës — emocion, nostalgji, diaspora (Anton, 08.12)
-Anton-i: "kontenti duhet të ketë përmbajtje shqiptare, diçka që emocionohen, u sjell nostalgji, diçka që kanë nevojë —
-diçka për diasporën." Pra **jo slide reklamë**: një histori e vogël që prek zemrën, pastaj Kryje si zgjidhje e butë në fund.
+## 1. Tema e ditës — miks: humor, transformime, këshilla, emocion (Anton, 08.12)
+Anton-i: përmbajtje shqiptare që **emocionon / sjell nostalgji / plotëson një nevojë**, por **miks, jo vetëm diaspora** —
+merr ide nga ajo që ndiqet më shumë në rrjetet shqiptare. Çfarë ndiqet (Favikon, top TikTok Kosovë/Shqipëri 2026): humor
+i përditshëm dhe skeçe (Arjan Lekaj, Nazif Demiri, Liridon Jelliqi), muzikë emocionale, ushqim tradicional, zanate
+"satisfying" (Selman Zogaj, kopshtari), familje në diasporë/DIY (Donatella), podcast për jetën. Te shtëpia/ndërtimi
+funksionojnë: para/pas, time-lapse, truket, "gabimet që s'duhet t'i bësh", përgjigje komenteve. Trendi 2026: histori
+reale, humor personal, nostalgji. **Kurrë slide reklamë**: çdo postim duhet të jetë i vlefshëm edhe pa Kryje; Kryje vjen
+vetëm në fund, butë.
 
-Formula: (1) një imazh/kujtim që e njeh çdo shqiptar → (2) dhimbja e vogël e të qenit larg → (3) nevoja konkrete e shtëpisë
-→ (4) Kryje: "posto nga larg, mjeshtrit pranë shtëpisë të dërgojnë oferta, ti zgjedh". Toni i ngrohtë, pa patetizëm të tepërt.
-
-| Dita | Shtylla | Shembull hook-u |
+| Dita | Shtylla | Formati / shembull |
 |---|---|---|
-| E hënë | Shtëpia që të pret | "Shtëpia e prindërve të pret edhe kur je larg." |
-| E martë | Prindërit në vendlindje | "Nëna s'të thotë që pikon çatia. Nuk do të të shqetësojë." |
-| E mërkurë | Kujtimet e shtëpisë | "Soba me dru, oda, kafja e nënës në mëngjes…" (rinovo pa i humbur kujtimet) |
-| E enjte | Për mjeshtrit (vendas) | "Ti je mjeshtri që thërrasin kur s'ka kush tjetër." |
-| E premte | Para se të vish | "Kur të vish për festa, ulu me ta. Jo me mjeshtrin." |
-| E shtunë | Ëndrra: shtëpia në vendlindje | "Çdo euro e kursyer në mërgim ka një adresë: shtëpia." |
-| E diel | Pyetje që prek | "Çfarë të mungon më shumë nga shtëpia? 👇" (oxhaku, oborri, zëri i nënës) |
+| E hënë | Humor i përditshëm | POV/meme me tekst: "POV: mjeshtri thotë 'nesër vij pa tjetër'" · "Babai: s'ka nevojë për mjeshtër, e bëj vetë" (pa fyer mjeshtrit) |
+| E martë | Transformim para/pas | "Nga kjo… në këtë" (banjo, ballkon, fasadë, oborr); kënaqësi vizuale |
+| E mërkurë | Truk / këshillë që kursen | "3 gabime kur lyen murin", "Si ta dish që të duhet elektricist" — vlerë praktike |
+| E enjte | Zanati si art / për mjeshtrit | Respekt për mjeshtrin: duart, veglat, puna e mirë; "Mjeshtër? Merr kërkesa nga zona jote" |
+| E premte | Diaspora, emocion | "Shtëpia e prindërve të pret edhe kur je larg", "Para se të vish për festa…" |
+| E shtunë | Tradita dhe kujtimet e shtëpisë shqiptare | Oda, soba me dru, oborri me rrush, pita në saç — nostalgji për të gjithë |
+| E diel | Pyetje / anketë | "Cila punë në shtëpi ta prish nervin më shumë?", "Kjo apo kjo?", "Çfarë të mungon nga shtëpia?" |
+
+Formula e emocionit (për të premten dhe të shtunën): kujtim që e njeh çdo shqiptar → dhimbja e vogël → nevoja e
+shtëpisë → Kryje. Formula e humorit: situatë e njohur → kthesë → "Me Kryje: oferta me çmim dhe afat, ti zgjedh".
 
 Simbolet: shtëpia me gur, porta e oborrit, dritarja me dritë, soba me dru, oda, xhezvja e kafes, flija/pita, rrushi në oborr,
 qershia, autobusi/aeroporti, valixhet, Merdare/Kapshtica në dhjetor, dasma në gusht, gjyshja në derë. Qytetet e të dy vendeve.
