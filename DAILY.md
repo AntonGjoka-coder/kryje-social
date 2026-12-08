@@ -112,3 +112,4 @@ Shkruaj shkurt, shqip: tema, ora e planifikuar, kanalet ku u krijua drafti (id),
 Të dielën shto `get_aggregated_post_metrics` për 7 ditët e fundit me një sugjerim për javën tjetër.
 
 - Pa "Tagoje …" në video as në tekst (Anton, 08.12); për komente pyet një pyetje.
+- Zëri: **ë-ja në fund të fjalës s'shqiptohet** (Anton 08.12) → te `dialogue` shkruaje si flitet ("nevoj", jo "nevojë"); ë-ja brenda fjalës mbetet ("për", "mjeshtër"). Titrat mbajnë drejtshkrimin.
