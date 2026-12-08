@@ -94,8 +94,7 @@ Skripti bën commit + push te dega aktuale dhe pret derisa çdo URL raw të kthe
 ## 5. Draftet në Buffer
 Kanalet: Facebook Kryje.com `6b1722885ead0a865d4c1968` · Instagram kryjecommercial `6b1722675ead0a865d4c17ad` ·
 TikTok kryjepikecom `6b1722f65ead0a865d4c1efd`. Për secilin `create_post` me `schedulingType: automatic`,
-`mode: customScheduled`, `saveToDraft: true`, `dueAt` sot 19:30 (e hënë–e premte) ose 11:00 (e shtunë–e diel) — **përjashtim:
-2026-12-09 në 12:00** (Anton, 08.12) — me offset
+`mode: customScheduled`, `saveToDraft: true`, `dueAt` **sot në 12:00 çdo ditë, edhe në fundjavë** (Anton, 08.12) — me offset
 nga `get_account` (+01:00 në dimër, +02:00 në verë).
 - Instagram: video → `metadata.instagram {type: reel, shouldShareToFeed: true}`, `thumbnailOffset` 500.
 - Facebook: `metadata.facebook {type: reel}` me videon (ose `post` me foton).
