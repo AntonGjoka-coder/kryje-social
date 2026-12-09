@@ -13,7 +13,7 @@ spec.json:
   "photo": "foto.jpg"                        # opsionale: foto reale në sfond (relative ndaj spec.json)
 }
 
-Del: post.png (1080x1350, karusel/foto: hook + kartat në një), reel.mp4 (1080x1920, ~3 s/kartë, pa zë),
+Del: post.png (1080x1350, karusel/foto: hook + kartat në një), reel.mp4 (1080x1920, foto e palëvizur, teksti me fade, ~0.3 s/fjalë, pa zë),
 cover.png (1080x1920, kopertina e reel-it).
 """
 import base64, json, os, subprocess, sys, tempfile, html
@@ -130,24 +130,26 @@ def main(spec_path, out_dir):
             shoot(pg, m, tmp / f"f{i}.png", 1080, 1920)
         b.close()
     (out / "cover.png").write_bytes((tmp / "f0.png").read_bytes())
-    # ffmpeg: secila kartë 3 s (hook 2.5 s), kalim 0.4 s
-    durs = [2.5] + [3.2] * len(cards) + [3.5]
-    inputs, filt, last, off = [], [], "0:v", 0.0
+    # ffmpeg (Anton 09.12: "dizzy"): foto e palëvizur, pa zoom; vetëm teksti ndërrohet me fade të butë
+    # dhe qëndron sa ta lexosh (~0.3 s për fjalë, min. 4 s).
+    def hold(txt):
+        return max(4.0, round(1.5 + 0.3 * len(txt.replace("*", "").split()), 1))
+    cta_txt = s.get("cta_hook", "Ti zgjedh vetë mjeshtrin.") + " " + s["cta"]
+    durs = [hold(s["hook"])] + [hold(c) for c in cards] + [hold(cta_txt)]
+    inputs, filt, off = [], [], 0.0
     for i, d in enumerate(durs):
         inputs += ["-loop", "1", "-framerate", "30", "-t", str(d), "-i", str(tmp / f"f{i}.png")]
-        # zoom i lehtë (Ken Burns) që pamja të lëvizë
-        filt.append(f"[{i}:v]scale=1242:2208,zoompan=z='min(1+0.0012*on,1.12)':x='iw/2-(iw/zoom/2)':"
-                    f"y='ih/2-(ih/zoom/2)':d=1:s=1080x1920:fps=30,setsar=1[z{i}]")
+        filt.append(f"[{i}:v]scale=1080:1920,setsar=1,fps=30[z{i}]")
     last = "z0"
     for i in range(1, len(durs)):
-        off += durs[i - 1] - 0.4
-        filt.append(f"[{last}][z{i}]xfade=transition=slideup:duration=0.4:offset={off:.2f}[x{i}]")
+        off += durs[i - 1] - 0.6
+        filt.append(f"[{last}][z{i}]xfade=transition=fade:duration=0.6:offset={off:.2f}[x{i}]")
         last = f"x{i}"
     cmd = ["ffmpeg", "-y", "-loglevel", "error", *inputs, "-filter_complex", ";".join(filt), "-map", f"[{last}]",
            "-r", "30", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(out / "reel.mp4")]
     subprocess.run(cmd, check=True)
     print(json.dumps({"post": str(out / "post.png"), "reel": str(out / "reel.mp4"), "cover": str(out / "cover.png"),
-                      "seconds": round(sum(durs) - 0.4 * (len(durs) - 1), 1)}))
+                      "seconds": round(sum(durs) - 0.6 * (len(durs) - 1), 1)}))
 
 
 if __name__ == "__main__":

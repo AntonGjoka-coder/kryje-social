@@ -16,6 +16,7 @@ shtatë shtyllat dalin me radhë brenda dy javësh.
 - **Çdo postim krijohet si DRAFT në Buffer** (`saveToDraft: true`). Anton-i e aprovon vetë. Kurrë publikim direkt.
 - Shqip i qartë, i afërt, i ngrohtë, "ti". Audienca 15+ në Kosovë, Shqipëri dhe diaspora (vetëm shqip).
 - Gjithmonë "në Kosovë dhe Shqipëri", kurrë vetëm njëra.
+- **Asnjë pikëpresje (;)** në tekst, titra apo pamje (Anton, 09.12: "duket keq"). Ndaje me pikë ose presje.
 - "mjeshtër" edhe në shumës ("5 mjeshtër"), kurrë "mjeshtra". "Zgjedh" (ti zgjedh), jo "zgjidh".
 - Pa pretendime pa provë: jo "mijëra përdorues", "qindra kërkesa", "oferta brenda orësh", "mjeshtër të verifikuar"
   për të gjithë, "më i miri". Asnjë numër mjeshtrish ose kërkesash. Asnjë çmim pa e parë te faqja.
@@ -93,6 +94,13 @@ cd /tmp/post && python3 <repo>/kit/render.py spec.json out
 `spec.json`: `kicker` (p.sh. "PËR TY QË JE LARG"), `hook` (≤ 10 fjalë, *fjala* = portokalli), `cards` (3 karta, ≤ 14 fjalë: kujtim → nevojë → Kryje), `cta`,
 `cta_hook`, `photo` (opsionale). Del `out/post.png` (1080x1350), `out/reel.mp4` (1080x1920, ~14 s, pa zë), `out/cover.png`.
 Shiko `post.png` dhe një kuadër të reel-it (ffmpeg) para se ta ngarkosh: teksti s'duhet të mbulojë fytyrat dhe duhet të lexohet.
+**Anton (09.12):** fotoja s'lëviz më (zoom-i ishte "dizzy"); vetëm teksti ndërrohet me fade 0.6 s dhe qëndron ~0.3 s/fjalë
+(min. 4 s) — e bën vetë `render.py`. **Muzikë e lehtë gjithmonë** te reel-i me foto:
+```bash
+python3 <repo>/kit/music.py <sekondat e reel-it> out/music.wav --seed YYYYMMDD   # --mood nostalgji|ngrohte
+ffmpeg -i out/reel.mp4 -i out/music.wav -c:v copy -c:a aac -b:a 160k -shortest -movflags +faststart out/reel_audio.mp4
+```
+Ngarko `reel_audio.mp4` (si `reel.mp4`). Muzika sintetizohet këtu, pa të drejta autori të të tjerëve.
 
 ## 4. Ngarkimi (URL e përhershme)
 ```bash
