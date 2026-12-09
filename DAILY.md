@@ -7,6 +7,7 @@ Skills `kryje-social-strategy` dhe `kryje-daily-post`, nëse janë të ruajtura,
 - **Çdo postim krijohet si DRAFT në Buffer** (`saveToDraft: true`). Anton-i e aprovon vetë. Kurrë publikim direkt.
 - Shqip i qartë, i afërt, i ngrohtë, "ti". Audienca 15+ në Kosovë, Shqipëri dhe diaspora (vetëm shqip).
 - Gjithmonë "në Kosovë dhe Shqipëri", kurrë vetëm njëra.
+- **Asnjë pikëpresje (;)** në tekst, titra apo pamje (Anton, 09.12: "duket keq"). Ndaje me pikë ose presje.
 - "mjeshtër" edhe në shumës ("5 mjeshtër"), kurrë "mjeshtra". "Zgjedh" (ti zgjedh), jo "zgjidh".
 - Pa pretendime pa provë: jo "mijëra përdorues", "qindra kërkesa", "oferta brenda orësh", "mjeshtër të verifikuar"
   për të gjithë, "më i miri". Asnjë numër mjeshtrish ose kërkesash. Asnjë çmim pa e parë te faqja.
