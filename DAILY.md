@@ -3,6 +3,15 @@
 Ky skedar e drejton sesionin e përditshëm në cloud. Lexoje të gjithin para se të fillosh.
 Skills `kryje-social-strategy` dhe `kryje-daily-post`, nëse janë të ruajtura, kanë të njëjtat rregulla.
 
+## 00. Ritmi: një ditë po, një ditë jo (Anton, 09.12) — HAPI I PARË
+Detyra e planifikuar zgjohet çdo mëngjes, por postimi bëhet **çdo dy ditë**. Para çdo gjëje tjetër (pa klonuar asgjë
+tjetër, pa Canva): `list_posts` në Buffer (org 6b1722016635bc1e2683e7b7) për tre kanalet, me draftet, të planifikuarat dhe
+të publikuarat. Nëse ka qoftë edhe një postim/draft me datën e **djeshme** (ora e Kosovës, Europe/Belgrade), sot është
+ditë pushimi: **ndalo pa krijuar asgjë** dhe raporti është një rresht: "Sot pushim — postimi i fundit ishte dje (data).
+I radhës nesër." Nëse dje s'ka asgjë, vazhdo me hapat më poshtë. (Kështu ritmi s'prishet në fund të muajit, si do ta
+prishte një orar "çdo ditë tek".) Shtylla e ditës merret nga dita e javës si më parë: me një ditë po një ditë jo, të
+shtatë shtyllat dalin me radhë brenda dy javësh.
+
 ## 0. Rregullat e Anton-it (detyruese)
 - **Çdo postim krijohet si DRAFT në Buffer** (`saveToDraft: true`). Anton-i e aprovon vetë. Kurrë publikim direkt.
 - Shqip i qartë, i afërt, i ngrohtë, "ti". Audienca 15+ në Kosovë, Shqipëri dhe diaspora (vetëm shqip).
@@ -94,7 +103,7 @@ Skripti bën commit + push te dega aktuale dhe pret derisa çdo URL raw të kthe
 ## 5. Draftet në Buffer
 Kanalet: Facebook Kryje.com `6b1722885ead0a865d4c1968` · Instagram kryjecommercial `6b1722675ead0a865d4c17ad` ·
 TikTok kryjepikecom `6b1722f65ead0a865d4c1efd`. Për secilin `create_post` me `schedulingType: automatic`,
-`mode: customScheduled`, `saveToDraft: true`, `dueAt` **sot në 12:00 çdo ditë, edhe në fundjavë** (Anton, 08.12) — me offset
+`mode: customScheduled`, `saveToDraft: true`, `dueAt` **sot në 12:00, edhe në fundjavë** (Anton, 08.12; çdo dy ditë që nga 09.12, shih §00) — me offset
 nga `get_account` (+01:00 në dimër, +02:00 në verë).
 - Instagram: video → `metadata.instagram {type: reel, shouldShareToFeed: true}`, `thumbnailOffset` 500.
 - Facebook: `metadata.facebook {type: reel}` me videon (ose `post` me foton).
