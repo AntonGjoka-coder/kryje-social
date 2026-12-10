@@ -9,7 +9,7 @@ tjetër, pa Canva): `list_posts` në Buffer (org 6b1722016635bc1e2683e7b7) për 
 të publikuarat. Nëse ka qoftë edhe një postim/draft me datën e **djeshme** (ora e Kosovës, Europe/Belgrade), sot është
 ditë pushimi: **ndalo pa krijuar asgjë** dhe raporti është një rresht: "Sot pushim — postimi i fundit ishte dje (data).
 I radhës nesër." Nëse dje s'ka asgjë, vazhdo me hapat më poshtë. (Kështu ritmi s'prishet në fund të muajit, si do ta
-prishte një orar "çdo ditë tek".) Shtylla e ditës merret nga dita e javës si më parë: me një ditë po një ditë jo, të
+prishte një orar "çdo ditë tek".) Shtylla e ditës merret nga dita e javës (§1): me një ditë po një ditë jo, të
 shtatë shtyllat dalin me radhë brenda dy javësh.
 
 ## 0. Rregullat e Anton-it (detyruese)
@@ -28,32 +28,82 @@ shtatë shtyllat dalin me radhë brenda dy javësh.
 - Hashtag-ë (3–5): #Kryje #Mjeshter #Kosove #Shqiperi #Elektricist #Hidraulik #Renovim #ShtepiaIme #Diaspora
 - Ngjyrat: portokalli #EC6A2C, blu e errët #131C33, blu #2447A8 vetëm për besim, ari #F4B63A vetëm për yje, krem #F8F5EF.
 
-## 1. Tema e ditës — miks: humor, transformime, këshilla, emocion (Anton, 08.12)
-Anton-i: përmbajtje shqiptare që **emocionon / sjell nostalgji / plotëson një nevojë**, por **miks, jo vetëm diaspora** —
-merr ide nga ajo që ndiqet më shumë në rrjetet shqiptare. Çfarë ndiqet (Favikon, top TikTok Kosovë/Shqipëri 2026): humor
-i përditshëm dhe skeçe (Arjan Lekaj, Nazif Demiri, Liridon Jelliqi), muzikë emocionale, ushqim tradicional, zanate
-"satisfying" (Selman Zogaj, kopshtari), familje në diasporë/DIY (Donatella), podcast për jetën. Te shtëpia/ndërtimi
-funksionojnë: para/pas, time-lapse, truket, "gabimet që s'duhet t'i bësh", përgjigje komenteve. Trendi 2026: histori
-reale, humor personal, nostalgji. **Kurrë slide reklamë**: çdo postim duhet të jetë i vlefshëm edhe pa Kryje; Kryje vjen
-vetëm në fund, butë.
+## 1. Tema e ditës — ÇFARË KRYEN KRYJE (Anton, 10.12, detyruese, zëvendëson miksin e 08.12)
+Anton-i (10.12): "fokusi i kontentit me qenë diçka që Kryje ta lehtëson ose ta kryen, jo si posti me myk ku Kryje
+ishte e cekët". **Çdo postim tregon një gjë konkrete që Kryje e bën për përdoruesin**: një veçori ose rrjedhë reale e
+aplikacionit/faqes dhe dhimbjen që ajo heq. Humori, emocioni dhe diaspora mbeten si **mënyrë tregimi**, jo si temë.
 
-| Dita | Shtylla | Formati / shembull |
+**Testi para çdo postimi:** (1) Nëse e heq Kryje nga postimi, a mbetet postimi? Po → refuzoje (si myku, këshillat e
+përgjithshme, nostalgjia e pastër). (2) A emërtohet një veçori e vërtetë nga lista më poshtë? (3) A e kupton shikuesi
+në 3 sekonda çfarë i kursen (telefonata, kohë, para, ardhje, rrezik)? Struktura: **dhimbja (0–3 s) → veçoria e Kryje në
+veprim → rezultati → CTA**. Kryje është në qendër, jo në fund. Kur mundet, trego ekranin real (shih "Pamja e aplikacionit").
+
+| Dita | Shtylla | Çfarë tregon |
 |---|---|---|
-| E hënë | Humor i përditshëm | POV/meme me tekst: "POV: mjeshtri thotë 'nesër vij pa tjetër'" · "Babai: s'ka nevojë për mjeshtër, e bëj vetë" (pa fyer mjeshtrit) |
-| E martë | Transformim para/pas | "Nga kjo… në këtë" (banjo, ballkon, fasadë, oborr); kënaqësi vizuale |
-| E mërkurë | Truk / këshillë që kursen | "3 gabime kur lyen murin", "Si ta dish që të duhet elektricist" — vlerë praktike |
-| E enjte | Zanati si art / për mjeshtrit | Respekt për mjeshtrin: duart, veglat, puna e mirë; "Mjeshtër? Merr kërkesa nga zona jote" |
-| E premte | Diaspora, emocion | "Shtëpia e prindërve të pret edhe kur je larg", "Para se të vish për festa…" |
-| E shtunë | Tradita dhe kujtimet e shtëpisë shqiptare | Oda, soba me dru, oborri me rrush, pita në saç — nostalgji për të gjithë |
-| E diel | Pyetje / anketë | "Cila punë në shtëpi ta prish nervin më shumë?", "Kjo apo kjo?", "Çfarë të mungon nga shtëpia?" |
+| E hënë | Humor "pa Kryje / me Kryje" | Situata e njohur (5 telefonata, "nesër vij", çmimi pas punës) → si e zgjidh një veçori konkrete |
+| E martë | Si funksionon në 15 s | Një rrjedhë hap pas hapi: posto kërkesën, merr ofertat, zgjedh, bisedo, vlerëso |
+| E mërkurë | Krahaso dhe zgjedh me kokën tënde | Ofertat me çmim dhe afat krah për krah, vlerësimet, punët e kryera, vitet e përvojës, diplomat |
+| E enjte | Për mjeshtrit | Kërkesa nga zona dhe zanati yt, njoftimi, "Sot për ty", profili me galeri e diploma, themeluesit falas |
+| E premte | Diaspora: rregulloje nga larg | Posto nga Gjermania/Zvicra, oferta, biseda, fotot para/pas, pin-i në hartë, vlerësimi pa ardhur |
+| E shtunë | Qetësia dhe siguria | Adresa e saktë vetëm te mjeshtri i zgjedhur, telefoni s'del publik, biseda brenda, blloko/raporto, vlerësimi, mosmarrëveshja |
+| E diel | Pyetje me përgjigje nga Kryje | "Sa kushton të ndërrosh bojlerin?" → mos pyet 5 veta, posto dhe krahaso ofertat. Ose anketë: "Cilën punë do postoje sot?" |
 
-Formula e emocionit (për të premten dhe të shtunën): kujtim që e njeh çdo shqiptar → dhimbja e vogël → nevoja e
-shtëpisë → Kryje. Formula e humorit: situatë e njohur → kthesë → "Me Kryje: oferta me çmim dhe afat, ti zgjedh".
+### Veçoritë reale (përdor vetëm këto, me këto fjalë)
+**Për klientin**
+- Posto kërkesë **falas, edhe pa llogari**, në 7 hapa: kategoria, përshkrimi, deri 10 foto, afati (urgjente = nesër,
+  ose datë), komuna nga harta, buxheti **opsional** ("Oferta të hapura"), pamja paraprake.
+- Kërkesa shkon te **mjeshtrit e asaj kategorie**, ata të komunës tënde të parët (njoftim me email/SMS/push).
+- **Oferta me çmim dhe afat përfundimi**. Pronari i krahason: çmimi, afati, vlerësimi ose "Pa vlerësime ende", punët e
+  kryera → "Zgjedh këtë mjeshtër". **Ti zgjedh vetë**, askush s'zgjedh për ty.
+- **Njoftim në telefon** kur vjen oferta ose mesazh (aplikacioni iOS/Android).
+- **Biseda brenda aplikacionit** me mjeshtrin, pa dhënë numrin.
+- **"Shëno vendin e saktë në hartë"**: adresa dhe pin-i i dalin **vetëm mjeshtrit që zgjedh ti**. Publiku sheh vetëm komunën.
+- Emri yt publikisht del shkurt ("Arben K."), telefoni s'del.
+- **Profili i mjeshtrit**: vlerësimet me yje, galeria e punëve, "N vjet përvojë", "Diploma të verifikuara" sipas zanatit
+  (vetëm ato që i ka shqyrtuar admini), orari, koha e përgjigjes, verifikimi i email/telefonit.
+- **/mjeshtra**: kërko sipas zanatit dhe komunës, filtrat "Punon sot", vlerësimi, "Më të vlerësuarit" Kosovë | Shqipëri.
+- "Dërgo një kërkesë" direkt nga profili i një mjeshtri që të pëlqen.
+- **Pas punës**: "Mbyll punën" me foto, vlerësimi (një herë, vetëm palët), **fatura PDF** (në web), mosmarrëveshje kur
+  diçka shkon keq, raporto dhe **blloko përdoruesin**.
+- "Fshij" kërkesën kur s'ka ende ofertë. Hyrje me Google/Apple. Hyrja mbetet e ruajtur.
+- **Tutorialet "Bëje vetë"** me butonin "Gjej një profesionist" (mjeshtrit e zanatit në komunën tënde). Një këshillë
+  lejohet VETËM si hyrje te kjo: "kjo e bën vetë, kjo jo → posto kërkesë".
+**Për mjeshtrin**
+- Regjistrohu falas, zgjedh zanatet dhe vitet e përvojës, ngarko diplomat (dalin "të verifikuara" pas shqyrtimit).
+- Njoftim për çdo kërkesë të re në zanatin tënd, ata të komunës tënde të parët.
+- "Sot për ty", filtrat "Në kategoritë e mia" dhe "Pa oferta ende" = kërkesat ku je i pari.
+- Dërgo ofertë me çmim dhe afat. Profil me galeri, vlerësime, orar. Anëtarët themelues: falas përgjithmonë,
+  "vendet janë të limituara" (kurrë numri).
+**Për diasporën**: gjithçka nga larg: poston, krahason, bisedon, sheh fotot e punës së mbyllur, vlerëson. Pin-i i jep
+mjeshtrit vendin e saktë të shtëpisë së prindërve pa telefonata.
 
-Simbolet: shtëpia me gur, porta e oborrit, dritarja me dritë, soba me dru, oda, xhezvja e kafes, flija/pita, rrushi në oborr,
-qershia, autobusi/aeroporti, valixhet, Merdare/Kapshtica në dhjetor, dasma në gusht, gjyshja në derë. Qytetet e të dy vendeve.
-Momentet: dhjetor–janar dhe korrik–gusht (kthimi), 28 Nëntori, 17 Shkurti, Bajramet, Krishtlindjet.
-Pa politikë, pa fyerje të askujt, pa e paraqitur diasporën si "qese parash".
+### Banka e ideve (merr njërën, mos përsërit brenda 3 javësh, shëno te raporti cilën more)
+1. Hë · "5 telefonata, 3 s'përgjigjen, 1 'nesër vij'" vs "1 kërkesë → oferta te telefoni".
+2. Hë · "Sa kushton? — Varet…" vs oferta me **çmim dhe afat** para se të fillojë puna.
+3. Hë · Babai kërkon numrin e "atij elektricistit" në 20 kontakte → profili me vlerësime dhe biseda brenda.
+4. Ma · "Kërkesa në 60 sekonda": foto e rubinetit që pikon → kategoria → afati "urgjente" → publiko. Pa llogari.
+5. Ma · Udhëtimi i një pune: kërkesë → 3 oferta → zgjedh → biseda → "Mbyll punën" me foto → vlerësim.
+6. Më · Tri oferta për të njëjtin bojler: çmimi, afati, yjet, punët e kryera. "Më e lira s'është gjithmonë zgjedhja."
+7. Më · Si ta lexosh një profil: vite përvojë, diploma të verifikuara, galeria, koha e përgjigjes.
+8. Enj · "Mjeshtër? Telefoni të njofton kur dikush në komunën tënde kërkon zanatin tënd."
+9. Enj · "Pa oferta ende": gjej kërkesat ku je i pari. Galeria e profilit = vitrina jote.
+10. Pre · "Ti në Mynih, nëna në Prizren, bojleri u prish": posto, zgjedh, pin-i te shtëpia, fotot kur mbaron.
+11. Pre · "Para se të vish për pushime": posto tani punët (lyerja, oborri), gjej shtëpinë gati.
+12. Sht · "Adresa jote s'është publike": vetëm mjeshtri që zgjedh ti e sheh. Emri del "Arben K.".
+13. Sht · Diçka shkoi keq? Vlerësimi, mosmarrëveshja, raporto, blloko. Fatura PDF për punën.
+14. Die · "Ku do të fillonte ti: banjo, kuzhina apo fasada?" + "Posto kërkesën falas dhe krahaso ofertat".
+15. Die · Përgjigju një komenti real me ekranin e veçorisë që e zgjidh.
+
+### Pamja e aplikacionit (rekomandohet)
+Kur tema është një rrjedhë (Ma, Më, Enj, Sht), trego **ekranin real**: Playwright me pamje telefoni (390x844,
+deviceScaleFactor 3) te faqet publike të kryje.com (`/servicerequest/create`, `/kerkesa`, `/mjeshtra`, një profil
+mjeshtri) dhe vendose në një kornizë telefoni mbi sfondin e markës, me titrën e hapit sipër. Mos trego kurrë të dhëna
+personale reale (emra të plotë, telefona, adresa): përdor vetëm faqet publike ose llogaritë demo. Nëse kryje.com s'arrihet,
+vizato ekranin si mockup me ngjyrat dhe tekstet e vërteta të aplikacionit. Video AI (Canva) mbetet për skeçet e humorit
+(Hë) dhe diasporën (Pre), por **skena e fundit tregon veçorinë** (ekrani me ofertat, biseda, pin-i), jo vetëm logon.
+
+Rregullat e vjetra që mbeten: kurrë s'tallet me mjeshtrin, pa politikë, pa fyerje, diaspora kurrë si "qese parash",
+shqip i folur dhe i ngrohtë. Skills `kryje-social-strategy`/`kryje-daily-post` me shtyllat e vjetra s'vlejnë për temën.
 
 ## 2. Foto reale
 1. Canva `generate-image`, `aspectRatio: PORTRAIT_9_16`, prompt fotorealist kinematografik që ngjall nostalgji: shtëpi
