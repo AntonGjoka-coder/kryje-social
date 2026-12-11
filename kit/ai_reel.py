@@ -11,10 +11,11 @@ spec.json:
           "sub": "Merr oferta me çmim dhe afat · kryje.com"},
   "end_seconds": 3
 }
+"end": {"image": "end.png"} përdor një kartë fundi të gatshme (1080x1920) në vend të asaj me tekst.
 
 Del: reel.mp4 (1080x1920, me zërin e videos + kartën e fundit pa zë), cover.png (kuadri i parë me titullin e parë).
 """
-import json, subprocess, sys, tempfile
+import json, shutil, subprocess, sys, tempfile
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 import os
@@ -74,8 +75,11 @@ def main(spec_path, out_dir):
             shot(pg, CAP, f"{top}<div class='cap'><span>{esc(c['text'])}</span></div>", f, transparent=True)
             caps.append((f, c["t0"], c["t1"]))
         e = spec["end"]
-        shot(pg, END, f"{top}<h1>{esc(e['hook'])}</h1><div class='btn'>{esc(e['cta'])}</div>"
-                      f"<div class='sub'>{esc(e['sub'])}</div>", tmp / "end.png")
+        if e.get("image"):  # kartë fundi e gatshme (p.sh. me ekranin e aplikacionit), 1080x1920
+            shutil.copy(spec_path.parent / e["image"], tmp / "end.png")
+        else:
+          shot(pg, END, f"{top}<h1>{esc(e['hook'])}</h1><div class='btn'>{esc(e['cta'])}</div>"
+                        f"<div class='sub'>{esc(e['sub'])}</div>", tmp / "end.png")
         b.close()
     dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration",
                                          "-of", "csv=p=0", str(video)]).decode())
