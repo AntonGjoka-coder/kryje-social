@@ -180,3 +180,8 @@ Të dielën shto `get_aggregated_post_metrics` për 7 ditët e fundit me një su
 
 - Pa "Tagoje …" në video as në tekst (Anton, 08.12); për komente pyet një pyetje.
 - Zëri: **ë-ja në fund të fjalës s'shqiptohet** (Anton 08.12) → te `dialogue` shkruaje si flitet ("nevoj", jo "nevojë"); ë-ja brenda fjalës mbetet ("për", "mjeshtër"). Titrat mbajnë drejtshkrimin.
+- **Zëri AI shqip (Anton, 11.12, pas 7 rundesh):** h3max e lexon "q" si "k", "ll" si "l", "nga" krejt gabim, "prej largu" si
+  "zhlargu" dhe "Kryje" si "Krije". Te `dialogue` shkruaj "Kryeje" (titra mbetet "Kryje"), shmang q/ll/rr dhe "nga",
+  përdor fjalë të Kosovës ("prej Mynihut", "Si e bëre, bir?"), replika 3–5 fjalë. Diaspora: emocion + Kryje e thënë me zë
+  (nëna pyet, djali përgjigjet). Puthje vetëm në faqe (AI e afron te goja → më mirë përqafim). Kontrollo që personi hyn,
+  jo del (shpina nga kamera kur hyn te porta).
