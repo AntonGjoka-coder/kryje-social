@@ -23,8 +23,9 @@ shtatë shtyllat dalin me radhë brenda dy javësh.
 - Themeluesit: vetëm "vendet janë të limituara", kurrë numri i vendeve.
 - Mesazhet: "Posto kërkesën falas, merr oferta me çmim dhe afat. Ti zgjedh vetë mjeshtrin." · "Mjeshtër? Merr kërkesa nga
   klientët e zonës tënde. Regjistrohu falas: vendet për anëtarët themelues janë të limituara."
-- Lidhjet: kryje.com/servicerequest/create · kryje.com/account/register?type=mjeshter · kryje.com/mjeshtra ·
+- Lidhjet: kryje.com/kerkesa/e-re · kryje.com/regjistrohu?type=mjeshter · kryje.com/mjeshtra ·
   kryje.com/kerkesa · kryje.com/tutoriale · kryje.com/diaspora · kryje.com/per-mjeshtrit
+  (rrugët e sajtit të ri, 12.12; të vjetrat `/servicerequest/create` dhe `/account/register` bëjnë vetëm 301 këtu — mos i përdor)
 - **Çdo lidhje në tekstin e postimit mban etiketat UTM** (Anton, 12.12 — që të matet sa kërkesa sjell secili kanal).
   Shto në fund të lidhjes (me `&` në vend të `?` kur lidhja ka tashmë `?`):
   `?utm_source=<kanali>&utm_medium=social&utm_campaign=daily_post&utm_content=YYYY-MM-DD`
@@ -103,7 +104,7 @@ mjeshtrit vendin e saktë të shtëpisë së prindërve pa telefonata.
 
 ### Pamja e aplikacionit (rekomandohet)
 Kur tema është një rrjedhë (Ma, Më, Enj, Sht), trego **ekranin real**: Playwright me pamje telefoni (390x844,
-deviceScaleFactor 3) te faqet publike të kryje.com (`/servicerequest/create`, `/kerkesa`, `/mjeshtra`, një profil
+deviceScaleFactor 3) te faqet publike të kryje.com (`/kerkesa/e-re`, `/kerkesa`, `/mjeshtra`, një profil
 mjeshtri) dhe vendose në një kornizë telefoni mbi sfondin e markës, me titrën e hapit sipër. Mos trego kurrë të dhëna
 personale reale (emra të plotë, telefona, adresa): përdor vetëm faqet publike ose llogaritë demo. Nëse kryje.com s'arrihet,
 vizato ekranin si mockup me ngjyrat dhe tekstet e vërteta të aplikacionit. Video AI (Canva) mbetet për skeçet e humorit
