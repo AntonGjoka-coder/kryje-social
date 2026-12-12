@@ -25,6 +25,13 @@ shtatë shtyllat dalin me radhë brenda dy javësh.
   klientët e zonës tënde. Regjistrohu falas: vendet për anëtarët themelues janë të limituara."
 - Lidhjet: kryje.com/servicerequest/create · kryje.com/account/register?type=mjeshter · kryje.com/mjeshtra ·
   kryje.com/kerkesa · kryje.com/tutoriale · kryje.com/diaspora · kryje.com/per-mjeshtrit
+- **Çdo lidhje në tekstin e postimit mban etiketat UTM** (Anton, 12.12 — që të matet sa kërkesa sjell secili kanal).
+  Shto në fund të lidhjes (me `&` në vend të `?` kur lidhja ka tashmë `?`):
+  `?utm_source=<kanali>&utm_medium=social&utm_campaign=daily_post&utm_content=YYYY-MM-DD`
+  ku `<kanali>` = `facebook`, `instagram` ose `tiktok` sipas draftit, dhe data = dita e postimit.
+  Shembull: `https://kryje.com/kerkesa/e-re?utm_source=facebook&utm_medium=social&utm_campaign=daily_post&utm_content=2026-12-13`.
+  Vetëm lidhja ndryshon: teksti, ora, kanalet dhe rregulli i draftit mbeten siç janë. Nëse në tekst shkruhet thjesht
+  "kryje.com" si emër (pa lidhje), lëre ashtu.
 - Hashtag-ë (3–5): #Kryje #Mjeshter #Kosove #Shqiperi #Elektricist #Hidraulik #Renovim #ShtepiaIme #Diaspora
 - Ngjyrat: portokalli #EC6A2C, blu e errët #131C33, blu #2447A8 vetëm për besim, ari #F4B63A vetëm për yje, krem #F8F5EF.
 
