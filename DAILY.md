@@ -18,6 +18,9 @@ shtatë shtyllat dalin me radhë brenda dy javësh.
   "është më shumë si këshillë"). Çdo postim: përfitimi real (falas, edhe pa llogari, ofertat me çmim dhe afat të vijnë
   ty / kërkesa nga klientët e zonës tënde, themeluesit) + CTA e qartë me lidhjen /kerkesa/e-re dhe, kur bën,
   /regjistrohu?type=mjeshter. Shtyllat e §1 mbeten vetëm si kënd, CTA-ja është gjithmonë në qendër.
+- **Ndërrimi klient / mjeshtër (Anton, 13.12):** një postim për klientët (CTA: posto kërkesën falas → /kerkesa/e-re),
+  postimi tjetër për mjeshtrit (CTA: regjistrohu falas → /regjistrohu?type=mjeshter, themeluesit "vendet janë të limituara").
+  Shiko te Buffer postimin e fundit: nëse ishte për klientët, sot për mjeshtrit, e anasjelltas. 13.12 = mjeshtrit.
 - **Çdo postim krijohet si DRAFT në Buffer** (`saveToDraft: true`). Anton-i e aprovon vetë. Kurrë publikim direkt.
 - Shqip i qartë, i afërt, i ngrohtë, "ti". Audienca 15+ në Kosovë, Shqipëri dhe diaspora (vetëm shqip).
 - Gjithmonë "në Kosovë dhe Shqipëri", kurrë vetëm njëra.
