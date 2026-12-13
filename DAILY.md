@@ -21,6 +21,9 @@ shtatë shtyllat dalin me radhë brenda dy javësh.
 - **Ndërrimi klient / mjeshtër (Anton, 13.12):** një postim për klientët (CTA: posto kërkesën falas → /kerkesa/e-re),
   postimi tjetër për mjeshtrit (CTA: regjistrohu falas → /regjistrohu?type=mjeshter, themeluesit "vendet janë të limituara").
   Shiko te Buffer postimin e fundit: nëse ishte për klientët, sot për mjeshtrit, e anasjelltas. 13.12 = mjeshtrit.
+- **Komedi me thirrje direkte (Anton, 13.12):** p.sh. "Hej ti, çka po kqyr? Po don me ndreq klimën e s'po din qysh?
+  Hajde te Kryje edhe e zgjedhim mjeshtrin." Shqip i folur i Kosovës, drejtpërdrejt te shikuesi, mbyllet me CTA.
+  Pa "më i miri" (pretendim pa provë): "mjeshtrin që të duhet". Postimi i radhës për klientët (pas 13.12) = ky stil.
 - **Çdo postim krijohet si DRAFT në Buffer** (`saveToDraft: true`). Anton-i e aprovon vetë. Kurrë publikim direkt.
 - Shqip i qartë, i afërt, i ngrohtë, "ti". Audienca 15+ në Kosovë, Shqipëri dhe diaspora (vetëm shqip).
 - Gjithmonë "në Kosovë dhe Shqipëri", kurrë vetëm njëra.
