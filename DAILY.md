@@ -3,14 +3,13 @@
 Ky skedar e drejton sesionin e përditshëm në cloud. Lexoje të gjithin para se të fillosh.
 Skills `kryje-social-strategy` dhe `kryje-daily-post`, nëse janë të ruajtura, kanë të njëjtat rregulla.
 
-## 00. Ritmi: një ditë po, një ditë jo (Anton, 09.12) — HAPI I PARË
-Detyra e planifikuar zgjohet çdo mëngjes, por postimi bëhet **çdo dy ditë**. Para çdo gjëje tjetër (pa klonuar asgjë
-tjetër, pa Canva): `list_posts` në Buffer (org 6b1722016635bc1e2683e7b7) për tre kanalet, me draftet, të planifikuarat dhe
-të publikuarat. Nëse ka qoftë edhe një postim/draft me datën e **djeshme** (ora e Kosovës, Europe/Belgrade), sot është
-ditë pushimi: **ndalo pa krijuar asgjë** dhe raporti është një rresht: "Sot pushim — postimi i fundit ishte dje (data).
-I radhës nesër." Nëse dje s'ka asgjë, vazhdo me hapat më poshtë. (Kështu ritmi s'prishet në fund të muajit, si do ta
-prishte një orar "çdo ditë tek".) Shtylla e ditës merret nga dita e javës (§1): me një ditë po një ditë jo, të
-shtatë shtyllat dalin me radhë brenda dy javësh.
+## 00. Ritmi: një postim çdo 3 ditë (Anton, 13.12, zëvendëson "një ditë po, një ditë jo") — HAPI I PARË
+Detyra e planifikuar zgjohet çdo mëngjes, por postimi bëhet **çdo tri ditë** (p.sh. e premte → e hënë → e enjte).
+Para çdo gjëje tjetër (pa Canva): `list_posts` në Buffer (org 6b1722016635bc1e2683e7b7) për tre kanalet, me draftet,
+të planifikuarat dhe të publikuarat. Nëse ka qoftë edhe një postim/draft me datën e **djeshme ose të pardjeshme**
+(ora e Kosovës, Europe/Belgrade), sot është ditë pushimi: **ndalo pa krijuar asgjë** dhe raporti është një rresht:
+"Sot pushim — postimi i fundit ishte më (data). I radhës më (data + 3 ditë)." Nëse dje dhe pardje s'ka asgjë, vazhdo.
+Shtylla e ditës merret nga dita e javës (§1), por kujdes ndërrimin klient/mjeshtër (§0).
 
 ## 0. Rregullat e Anton-it (detyruese)
 - **QËLLIMI I ÇDO POSTIMI ËSHTË KONVERTIMI (Anton, 13.12, mbi §1)**: klientët të postojnë kërkesë dhe mjeshtrit të
