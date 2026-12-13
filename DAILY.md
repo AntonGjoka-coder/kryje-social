@@ -15,6 +15,9 @@ Para çdo gjëje tjetër (pa Canva): `list_posts` në Buffer (org 6b1722016635bc
 3. Përndryshe vazhdo me hapat më poshtë. Shtylla sipas §0 (konvertimi, ndërrimi klient/mjeshtër).
 
 ## 0. Rregullat e Anton-it (detyruese)
+- **Video: maks. 2 në javë (Anton, 13.12)**, të tjerat foto (post.png 4:5, `metadata.facebook.type: post`,
+  `instagram.type: post`, TikTok me foton). Para se të bësh video, numëro te Buffer videot e javës (e hënë–e diel). Video
+  ruhet për skeçet me humor (klientët) dhe kur ka diçka që lëviz vërtet. Reel-i me foto + tekst numërohet si video.
 - **QËLLIMI I ÇDO POSTIMI ËSHTË KONVERTIMI (Anton, 13.12, mbi §1)**: klientët të postojnë kërkesë dhe mjeshtrit të
   regjistrohen. Jo këshilla dhe jo "problem në shtëpi + Kryje në fund" (bojleri dhe tavani që pikon u refuzuan 13.12:
   "është më shumë si këshillë"). Çdo postim: përfitimi real (falas, edhe pa llogari, ofertat me çmim dhe afat të vijnë
