@@ -4,12 +4,15 @@ Ky skedar e drejton sesionin e përditshëm në cloud. Lexoje të gjithin para s
 Skills `kryje-social-strategy` dhe `kryje-daily-post`, nëse janë të ruajtura, kanë të njëjtat rregulla.
 
 ## 00. Ritmi: një postim çdo 3 ditë (Anton, 13.12, zëvendëson "një ditë po, një ditë jo") — HAPI I PARË
-Detyra e planifikuar zgjohet çdo mëngjes, por postimi bëhet **çdo tri ditë** (p.sh. e premte → e hënë → e enjte).
-Para çdo gjëje tjetër (pa Canva): `list_posts` në Buffer (org 6b1722016635bc1e2683e7b7) për tre kanalet, me draftet,
-të planifikuarat dhe të publikuarat. Nëse ka qoftë edhe një postim/draft me datën e **djeshme ose të pardjeshme**
-(ora e Kosovës, Europe/Belgrade), sot është ditë pushimi: **ndalo pa krijuar asgjë** dhe raporti është një rresht:
-"Sot pushim — postimi i fundit ishte më (data). I radhës më (data + 3 ditë)." Nëse dje dhe pardje s'ka asgjë, vazhdo.
-Shtylla e ditës merret nga dita e javës (§1), por kujdes ndërrimin klient/mjeshtër (§0).
+Detyra e planifikuar zgjohet çdo mëngjes, por postimi del **çdo tri ditë** (p.sh. e premte → e hënë → e enjte).
+Ritmi llogaritet nga **postimi i fundit që doli vërtet** (status `sent`), jo nga draftet e paaprovuara.
+Para çdo gjëje tjetër (pa Canva): `list_posts` në Buffer (org 6b1722016635bc1e2683e7b7) për tre kanalet.
+1. Gjej datën e postimit të fundit `sent` (ose `scheduled`, që është aprovuar) — ora e Kosovës, Europe/Belgrade.
+   Dita e radhës = ajo datë + 3. Nëse sot është para saj: **ndalo pa krijuar asgjë**, raporti një rresht:
+   "Sot pushim — postimi i fundit doli më (data). I radhës më (data + 3)." Draftet s'numërohen si postim.
+2. Nëse sot (ose një ditë e kaluar pas saj) është dita e radhës dhe **ekziston tashmë një draft për sot**: mos krijo të ri,
+   raporto që drafti pret aprovimin e Anton-it (id-të, tema).
+3. Përndryshe vazhdo me hapat më poshtë. Shtylla sipas §0 (konvertimi, ndërrimi klient/mjeshtër).
 
 ## 0. Rregullat e Anton-it (detyruese)
 - **QËLLIMI I ÇDO POSTIMI ËSHTË KONVERTIMI (Anton, 13.12, mbi §1)**: klientët të postojnë kërkesë dhe mjeshtrit të
@@ -19,7 +22,7 @@ Shtylla e ditës merret nga dita e javës (§1), por kujdes ndërrimin klient/mj
   /regjistrohu?type=mjeshter. Shtyllat e §1 mbeten vetëm si kënd, CTA-ja është gjithmonë në qendër.
 - **Ndërrimi klient / mjeshtër (Anton, 13.12):** një postim për klientët (CTA: posto kërkesën falas → /kerkesa/e-re),
   postimi tjetër për mjeshtrit (CTA: regjistrohu falas → /regjistrohu?type=mjeshter, themeluesit "vendet janë të limituara").
-  Shiko te Buffer postimin e fundit: nëse ishte për klientët, sot për mjeshtrit, e anasjelltas. 13.12 = mjeshtrit.
+  Shiko te Buffer postimin e fundit: nëse ishte për klientët, sot për mjeshtrit, e anasjelltas. 14.12 = mjeshtrit (draft gati).
 - **Komedi me thirrje direkte (Anton, 13.12):** p.sh. "Hej ti, çka po kqyr? Po don me ndreq klimën e s'po din qysh?
   Hajde te Kryje edhe e zgjedhim mjeshtrin." Shqip i folur i Kosovës, drejtpërdrejt te shikuesi, mbyllet me CTA.
   Pa "më i miri" (pretendim pa provë): "mjeshtrin që të duhet". Postimi i radhës për klientët (pas 13.12) = ky stil.
