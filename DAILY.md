@@ -13,6 +13,11 @@ prishte një orar "çdo ditë tek".) Shtylla e ditës merret nga dita e javës (
 shtatë shtyllat dalin me radhë brenda dy javësh.
 
 ## 0. Rregullat e Anton-it (detyruese)
+- **QËLLIMI I ÇDO POSTIMI ËSHTË KONVERTIMI (Anton, 13.12, mbi §1)**: klientët të postojnë kërkesë dhe mjeshtrit të
+  regjistrohen. Jo këshilla dhe jo "problem në shtëpi + Kryje në fund" (bojleri dhe tavani që pikon u refuzuan 13.12:
+  "është më shumë si këshillë"). Çdo postim: përfitimi real (falas, edhe pa llogari, ofertat me çmim dhe afat të vijnë
+  ty / kërkesa nga klientët e zonës tënde, themeluesit) + CTA e qartë me lidhjen /kerkesa/e-re dhe, kur bën,
+  /regjistrohu?type=mjeshter. Shtyllat e §1 mbeten vetëm si kënd, CTA-ja është gjithmonë në qendër.
 - **Çdo postim krijohet si DRAFT në Buffer** (`saveToDraft: true`). Anton-i e aprovon vetë. Kurrë publikim direkt.
 - Shqip i qartë, i afërt, i ngrohtë, "ti". Audienca 15+ në Kosovë, Shqipëri dhe diaspora (vetëm shqip).
 - Gjithmonë "në Kosovë dhe Shqipëri", kurrë vetëm njëra.
