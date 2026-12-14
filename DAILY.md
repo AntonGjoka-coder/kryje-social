@@ -3,19 +3,20 @@
 Ky skedar e drejton sesionin e përditshëm në cloud. Lexoje të gjithin para se të fillosh.
 Skills `kryje-social-strategy` dhe `kryje-daily-post`, nëse janë të ruajtura, kanë të njëjtat rregulla.
 
-## 00. Ritmi: një postim çdo 3 ditë (Anton, 13.12, zëvendëson "një ditë po, një ditë jo") — HAPI I PARË
-Detyra e planifikuar zgjohet çdo mëngjes, por postimi del **çdo tri ditë** (p.sh. e premte → e hënë → e enjte).
-Ritmi llogaritet nga **postimi i fundit që doli vërtet** (status `sent`), jo nga draftet e paaprovuara.
+## 00. Ritmi: 2 ditë po, 1 ditë pushim (Anton, 14.12, zëvendëson "çdo 3 ditë") — HAPI I PARË
+Kalendari: 14 po · 15 po · 16 pushim · 17 po · 18 po · 19 pushim · 20 po · 21 po · 22 pushim … (çdo e treta ditë nga
+16.12 është pushim). Në 12:00, ora e Kosovës (Europe/Belgrade).
 Para çdo gjëje tjetër (pa Canva): `list_posts` në Buffer (org 6b1722016635bc1e2683e7b7) për tre kanalet.
-1. Gjej datën e postimit të fundit `sent` (ose `scheduled`, që është aprovuar) — ora e Kosovës, Europe/Belgrade.
-   Dita e radhës = ajo datë + 3. Nëse sot është para saj: **ndalo pa krijuar asgjë**, raporti një rresht:
-   "Sot pushim — postimi i fundit doli më (data). I radhës më (data + 3)." Draftet s'numërohen si postim.
-2. Nëse sot (ose një ditë e kaluar pas saj) është dita e radhës dhe **ekziston tashmë një draft për sot**: mos krijo të ri,
-   raporto që drafti pret aprovimin e Anton-it (id-të, tema).
-3. Përndryshe vazhdo me hapat më poshtë. Shtylla sipas §0 (konvertimi, ndërrimi klient/mjeshtër).
+1. Nëse sot është ditë pushimi sipas kalendarit (diferenca në ditë nga 16.12 plotpjesëtohet me 3): **ndalo pa krijuar
+   asgjë**, raporti një rresht: "Sot pushim. I radhës nesër (data)."
+2. Nëse për sot ekziston tashmë një draft/postim: mos krijo të ri, raporto që pret aprovimin e Anton-it (id-të, tema).
+3. Përndryshe vazhdo. **Formati:** nga dy ditët e çiftit, njëra është **video** dhe tjetra **foto 4:5** (Anton 14.12).
+   Dita e parë e çiftit (14, 17, 20…) = foto, dita e dytë (15, 18, 21…) = video, përveç kur dita e parë doli video
+   (atëherë e dyta foto). Zëvendëson "maks. 2 video në javë".
+4. Shtylla sipas §0: konvertimi dhe ndërrimi klient/mjeshtër (shiko postimin e fundit në Buffer).
 
 ## 0. Rregullat e Anton-it (detyruese)
-- **Video: maks. 2 në javë (Anton, 13.12)**, të tjerat foto (post.png 4:5, `metadata.facebook.type: post`,
+- **Video: një në çdo çift ditësh (Anton 14.12, shih §00; zëvendëson "maks. 2 në javë")**. Foto (post.png 4:5, `metadata.facebook.type: post`,
   `instagram.type: post`, TikTok me foton). Para se të bësh video, numëro te Buffer videot e javës (e hënë–e diel). Video
   ruhet për skeçet me humor (klientët) dhe kur ka diçka që lëviz vërtet. Reel-i me foto + tekst numërohet si video.
 - **QËLLIMI I ÇDO POSTIMI ËSHTË KONVERTIMI (Anton, 13.12, mbi §1)**: klientët të postojnë kërkesë dhe mjeshtrit të
@@ -25,10 +26,10 @@ Para çdo gjëje tjetër (pa Canva): `list_posts` në Buffer (org 6b1722016635bc
   /regjistrohu?type=mjeshter. Shtyllat e §1 mbeten vetëm si kënd, CTA-ja është gjithmonë në qendër.
 - **Ndërrimi klient / mjeshtër (Anton, 13.12):** një postim për klientët (CTA: posto kërkesën falas → /kerkesa/e-re),
   postimi tjetër për mjeshtrit (CTA: regjistrohu falas → /regjistrohu?type=mjeshter, themeluesit "vendet janë të limituara").
-  Shiko te Buffer postimin e fundit: nëse ishte për klientët, sot për mjeshtrit, e anasjelltas. 14.12 = mjeshtrit (draft gati).
+  Shiko te Buffer postimin e fundit: nëse ishte për klientët, sot për mjeshtrit, e anasjelltas. 14.12 = mjeshtrit (foto, draft gati), 15.12 = klientët (video, skeçi me humor).
 - **Komedi me thirrje direkte (Anton, 13.12):** p.sh. "Hej ti, çka po kqyr? Po don me ndreq klimën e s'po din qysh?
   Hajde te Kryje edhe e zgjedhim mjeshtrin." Shqip i folur i Kosovës, drejtpërdrejt te shikuesi, mbyllet me CTA.
-  Pa "më i miri" (pretendim pa provë): "mjeshtrin që të duhet". Postimi i radhës për klientët (pas 13.12) = ky stil.
+  Pa "më i miri" (pretendim pa provë): "mjeshtrin që të duhet". Postimi i radhës për klientët (15.12, video) = ky stil.
 - **Çdo postim krijohet si DRAFT në Buffer** (`saveToDraft: true`). Anton-i e aprovon vetë. Kurrë publikim direkt.
 - Shqip i qartë, i afërt, i ngrohtë, "ti". Audienca 15+ në Kosovë, Shqipëri dhe diaspora (vetëm shqip).
 - Gjithmonë "në Kosovë dhe Shqipëri", kurrë vetëm njëra.
@@ -185,7 +186,7 @@ Skripti bën commit + push te dega aktuale dhe pret derisa çdo URL raw të kthe
 ## 5. Draftet në Buffer
 Kanalet: Facebook Kryje.com `6b1722885ead0a865d4c1968` · Instagram kryjecommercial `6b1722675ead0a865d4c17ad` ·
 TikTok kryjepikecom `6b1722f65ead0a865d4c1efd`. Për secilin `create_post` me `schedulingType: automatic`,
-`mode: customScheduled`, `saveToDraft: true`, `dueAt` **sot në 12:00, edhe në fundjavë** (Anton, 08.12; çdo tri ditë që nga 13.12, shih §00) — me offset
+`mode: customScheduled`, `saveToDraft: true`, `dueAt` **sot në 12:00, edhe në fundjavë** (Anton, 08.12; 2 ditë po, 1 pushim që nga 14.12, shih §00) — me offset
 nga `get_account` (+01:00 në dimër, +02:00 në verë).
 - Instagram: video → `metadata.instagram {type: reel, shouldShareToFeed: true}`, `thumbnailOffset` 500.
 - Facebook: `metadata.facebook {type: reel}` me videon (ose `post` me foton).
