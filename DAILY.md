@@ -10,15 +10,15 @@ Para çdo gjëje tjetër (pa Canva): `list_posts` në Buffer (org 6b1722016635bc
 1. Nëse sot është ditë pushimi sipas kalendarit (diferenca në ditë nga 16.12 plotpjesëtohet me 3): **ndalo pa krijuar
    asgjë**, raporti një rresht: "Sot pushim. I radhës nesër (data)."
 2. Nëse për sot ekziston tashmë një draft/postim: mos krijo të ri, raporto që pret aprovimin e Anton-it (id-të, tema).
-3. Përndryshe vazhdo. **Formati:** nga dy ditët e çiftit, njëra është **video** dhe tjetra **foto 4:5** (Anton 14.12).
-   Dita e parë e çiftit (14, 17, 20…) = foto, dita e dytë (15, 18, 21…) = video, përveç kur dita e parë doli video
-   (atëherë e dyta foto). Zëvendëson "maks. 2 video në javë".
+3. Përndryshe vazhdo. **Formati (Anton 14.12, korrigjim): VETËM NJË VIDEO NË JAVË** (e hënë–e diel), të gjitha
+   postimet e tjera foto 4:5. Numëro te Buffer videot e javës: nëse ka tashmë një video (e dalë, e planifikuar ose
+   draft), sot foto. Java 14–20.12: video = 15.12. Nga java tjetër: video në ditën e dytë të çiftit të parë të javës.
 4. Shtylla sipas §0: konvertimi dhe ndërrimi klient/mjeshtër (shiko postimin e fundit në Buffer).
 5. **Videot përzihen (Anton 14.12):** jo gjithmonë komedi. Ndërro stilin nga video në video: humor me thirrje direkte,
-   emocion/diaspora, para/pas, mjeshtri në punë, si funksionon në 15 s. Mos përsërit stilin e videos së fundit.
+   emocion/diaspora, para/pas, mjeshtri në punë, si funksionon në 15 s. Mos përsërit stilin e videos së javës së kaluar.
 
 ## 0. Rregullat e Anton-it (detyruese)
-- **Video: një në çdo çift ditësh (Anton 14.12, shih §00; zëvendëson "maks. 2 në javë")**. Foto (post.png 4:5, `metadata.facebook.type: post`,
+- **Video: vetëm 1 në javë (Anton 14.12, shih §00)**, të tjerat foto (post.png 4:5, `metadata.facebook.type: post`,
   `instagram.type: post`, TikTok me foton). Para se të bësh video, numëro te Buffer videot e javës (e hënë–e diel). Video
   ruhet për skeçet me humor (klientët) dhe kur ka diçka që lëviz vërtet. Reel-i me foto + tekst numërohet si video.
 - **QËLLIMI I ÇDO POSTIMI ËSHTË KONVERTIMI (Anton, 13.12, mbi §1)**: klientët të postojnë kërkesë dhe mjeshtrit të
