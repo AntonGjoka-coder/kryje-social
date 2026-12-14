@@ -14,6 +14,8 @@ Para çdo gjëje tjetër (pa Canva): `list_posts` në Buffer (org 6b1722016635bc
    Dita e parë e çiftit (14, 17, 20…) = foto, dita e dytë (15, 18, 21…) = video, përveç kur dita e parë doli video
    (atëherë e dyta foto). Zëvendëson "maks. 2 video në javë".
 4. Shtylla sipas §0: konvertimi dhe ndërrimi klient/mjeshtër (shiko postimin e fundit në Buffer).
+5. **Videot përzihen (Anton 14.12):** jo gjithmonë komedi. Ndërro stilin nga video në video: humor me thirrje direkte,
+   emocion/diaspora, para/pas, mjeshtri në punë, si funksionon në 15 s. Mos përsërit stilin e videos së fundit.
 
 ## 0. Rregullat e Anton-it (detyruese)
 - **Video: një në çdo çift ditësh (Anton 14.12, shih §00; zëvendëson "maks. 2 në javë")**. Foto (post.png 4:5, `metadata.facebook.type: post`,
