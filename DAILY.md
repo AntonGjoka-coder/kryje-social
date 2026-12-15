@@ -3,16 +3,16 @@
 Ky skedar e drejton sesionin e përditshëm në cloud. Lexoje të gjithin para se të fillosh.
 Skills `kryje-social-strategy` dhe `kryje-daily-post`, nëse janë të ruajtura, kanë të njëjtat rregulla.
 
-## 00. Ritmi: 2 ditë po, 1 ditë pushim (Anton, 14.12, zëvendëson "çdo 3 ditë") — HAPI I PARË
-Kalendari: 14 po · 15 po · 16 pushim · 17 po · 18 po · 19 pushim · 20 po · 21 po · 22 pushim … (çdo e treta ditë nga
-16.12 është pushim). Në 12:00, ora e Kosovës (Europe/Belgrade).
+## 00. Ritmi: 1 ditë po, 2 ditë pushim (Anton, 15.12, zëvendëson "2 po / 1 pushim") — HAPI I PARË
+Kalendari: 15 po · 16–17 pushim · 18 po · 19–20 pushim · 21 po · 22–23 pushim … (ditë postimi = diferenca në ditë nga
+15.12 plotpjesëtohet me 3). Në 12:00, ora e Kosovës (Europe/Belgrade).
 Para çdo gjëje tjetër (pa Canva): `list_posts` në Buffer (org 6b1722016635bc1e2683e7b7) për tre kanalet.
-1. Nëse sot është ditë pushimi sipas kalendarit (diferenca në ditë nga 16.12 plotpjesëtohet me 3): **ndalo pa krijuar
+1. Nëse sot është ditë pushimi sipas kalendarit (diferenca në ditë nga 15.12 NUK plotpjesëtohet me 3): **ndalo pa krijuar
    asgjë**, raporti një rresht: "Sot pushim. I radhës nesër (data)."
 2. Nëse për sot ekziston tashmë një draft/postim: mos krijo të ri, raporto që pret aprovimin e Anton-it (id-të, tema).
 3. Përndryshe vazhdo. **Formati (Anton 14.12, korrigjim): VETËM NJË VIDEO NË JAVË** (e hënë–e diel), të gjitha
    postimet e tjera foto 4:5. Numëro te Buffer videot e javës: nëse ka tashmë një video (e dalë, e planifikuar ose
-   draft), sot foto. Java 14–20.12: video = 15.12. Nga java tjetër: video në ditën e dytë të çiftit të parë të javës.
+   draft), sot foto. Java 14–20.12: video = 15.12. Nga java tjetër: video te postimi i parë i javës, të tjerat foto.
 4. Shtylla sipas §0: konvertimi dhe ndërrimi klient/mjeshtër (shiko postimin e fundit në Buffer).
 5. **Videot përzihen (Anton 14.12):** jo gjithmonë komedi. Ndërro stilin nga video në video: humor me thirrje direkte,
    emocion/diaspora, para/pas, mjeshtri në punë, si funksionon në 15 s. Mos përsërit stilin e videos së javës së kaluar.
