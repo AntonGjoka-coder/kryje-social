@@ -55,24 +55,36 @@ Kjo është vetë një problem i njerëzve dhe merret si temë dhe si dialog rea
 - **Privatësia:** kurrë emrat, fotot e profilit, numrat e telefonit ose logot e komentuesve realë. Gjithçka rikrijohet me
   emra të shpikur, numra të fshehur (045 *** ***) dhe pa marka të tjera. Asnjë tallje me mjeshtrit që komentojnë: ata
   kërkojnë punë, problemi është që klienti s'ka si t'i krahasojë.
-- Banka e problemeve: shto **16. "Shkruj privat": postove në grup dhe s'di kë të zgjedhësh.**
 
-### Banka e problemeve (dhjetor–shkurt, merr njërin, mos përsërit brenda 3 javësh)
-1. Klima pikon ujë brenda në dhomë (e vetmja fjalë me kërkim të rregullt në Google në Kosovë është "klima").
-2. Klima ngroh dobët kur bie ngrica.
-3. Radiatori i ftohtë lart, i ngrohtë poshtë (ajri në radiator).
-4. Myku në qoshe pas çdo dimri.
-5. Uji kondensohet në xhamat e dritareve çdo mëngjes.
-6. Tubi i ngrirë në oborr ose te shtëpia e prindërve (diaspora).
-7. Siguresa "bie" sa ndez furrën dhe ngrohësen bashkë.
-8. Priza e nxehtë ose që shkëndijon (vetëm "fike dhe thirr elektricistin").
-9. Rubineti që pikon gjithë natën.
-10. Lavamani që s'shkon ujë pas Vitit të Ri.
-11. Pika në tavan pas borës (çatia).
-12. Pllaka e plasaritur në banjo dhe silikoni i zi.
-13. Dera që s'mbyllet më mirë në dimër.
-14. Babai rregullon lavamanin me shirit (humor, ripunim i postimit më të mirë).
-15. Pyetje e hapur: "Cila punë në shtëpi të ka shpëtuar më shumë para se e bëre vetë, dhe cila të ka kushtuar?"
+### Temat e përdorura tashmë: MOS I PËRSËRIT (Anton 16.12: "janë postu shumë, bëhen monotone")
+Klima (15.12), myku/lagështia/kondensimi (09.12), babai nën lavaman (08.12), lavamani/priza/dera (05.10), diaspora "vjen
+për festa, gjeje shtëpinë gati" + nëna (11.12), tubi i ngrirë (07.12), mjeshtrit "klientët po të kërkojnë" (14.12, 22.10),
+"nesër vij" (18.10), bojleri dhe tavani që pikon (refuzuar 13.12). Para çdo teme shiko te Buffer 10 postimet e fundit.
+
+### Banka e temave sipas asaj që po ndodh tani (kërkuar 16.12, Anton: "shiko çka po kërkohet tani")
+Burimet: reduktimet e rrymës në Kosovë 10–11.12 (2 orë në ditë, konsumi +34%, shumë ngrohen me rrymë, KEDS: "hiqni
+pajisjet nga priza"; u hoqën 11.12 por mund të kthehen), Termokos pa ngrohje për 25 000 konsumatorë në Prishtinë me
+–6 °C (12.12), Prishtina në 10 qytetet më të ndotura në botë (IQAir 3.12, ngrohja me dru e qymyr), tre shqiptarë të
+vdekur prej monoksidit të karbonit në Itali (dhjetor). Google Trends (analiza 15.12): vetëm "klima" ka kërkim të rregullt,
+ndaj temat merren prej lajmeve dhe grupeve, jo prej Google.
+1. **Rryma ikën 2 orë: si e mban shtëpinë ngrohtë.** Mbyll dhomat që s'i përdor, perdet poshtë, ajri që hyn nën derë
+   (shiriti izolues, peshqiri). Pse ftohet aq shpejt: dritaret dhe dyert që s'mbyllen mirë → punë mjeshtri.
+2. **Kur kthehet rryma, digjet pajisja.** Hiqi nga priza frigoriferin, TV-në, kaldajën (si thotë KEDS). Siguresa që bie
+   sa kthehet rryma ose priza që nxehet = elektricist, jo eksperiment.
+3. **Soba me dru për herë të parë këtë dimër.** Oxhaku i papastruar, tymi që kthehet në dhomë, detektori i monoksidit,
+   kurrë furra me gaz ose skara brenda për ngrohje. Pa përmendur viktimat me emër, pa frikësim, vetëm siguria.
+4. **Ngrohja qendrore s'punon (Termokos).** Radiatori i ftohtë: a është ajri apo rrjeti? Çka kontrollon vetë, kur
+   thërret hidraulikun. Ngrohëset elektrike në zgjatues = rrezik zjarri.
+5. **Smogu dhe shtëpia.** Kur ta ajrosësh kur ajri jashtë është i ndotur (shkurt, në mesditë). Dritaret që fusin tym dhe
+   ftohtë = gomat e dritareve, një punë e vogël mjeshtri.
+6. **Humor "rryma ikën"**: familja në errësirë, dikush e "rregullon" me zgjatues mbi zgjatues → elektricisti tund kokën.
+   (Jo babai nën lavaman, ai u bë. Personazh tjetër: fqinji, xhaxhai, dhëndri.)
+7. **"Shkruj privat"** (materiali i grupeve, shih më lart).
+8. **Para se të vijnë mysafirët për Vit të Ri**: tualeti që shkarkon keq, dritat e ballkonit, priza e kuzhinës që s'mban
+   furrën e ngrohësen bashkë. Lista e 3 gjërave që prishen pikërisht natën e festës.
+9. **Diaspora, kënd i ri (jo "shtëpia gati" e as nëna):** "Ke prindërit vetëm në dimër?" Soba, rryma, monoksidi.
+   Ç'duhet të kontrollojë dikush në shtëpinë e tyre para se të bjerë ngrica.
+10. **Pyetje e hapur për komente:** "Sa orë ju iku rryma këtë javë? Si u ngrohët?"
 
 ## 00. Ritmi: 1 ditë po, 2 ditë pushim (Anton, 15.12, zëvendëson "2 po / 1 pushim") — HAPI I PARË
 Kalendari: 15 po · 16–17 pushim · 18 po · 19–20 pushim · 21 po · 22–23 pushim … (ditë postimi = diferenca në ditë nga
@@ -84,7 +96,7 @@ Para çdo gjëje tjetër (pa Canva): `list_posts` në Buffer (org 6b1722016635bc
 3. Përndryshe vazhdo. **Formati (Anton 14.12, korrigjim): VETËM NJË VIDEO NË JAVË** (e hënë–e diel), të gjitha
    postimet e tjera foto 4:5. Numëro te Buffer videot e javës: nëse ka tashmë një video (e dalë, e planifikuar ose
    draft), sot foto. Java 14–20.12: video = 15.12. Nga java tjetër: video te postimi i parë i javës, të tjerat foto.
-4. Tema sipas §P: një problem nga banka e problemeve, stili tjetër nga video e fundit.
+4. Tema sipas §P: një temë nga "Banka e temave sipas asaj që po ndodh tani", kurrë nga "Temat e përdorura tashmë". Para se të nisësh, një kërkim i shpejtë në lajme (rryma, ngrohja, moti, ndotja) për ta mbajtur temën aktuale.
 5. **Videot përzihen (Anton 14.12):** jo gjithmonë komedi. Ndërro stilin nga video në video: humor me thirrje direkte,
    emocion/diaspora, para/pas, mjeshtri në punë, si funksionon në 15 s. Mos përsërit stilin e videos së javës së kaluar.
 
