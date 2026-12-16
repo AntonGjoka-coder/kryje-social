@@ -40,6 +40,23 @@ nuk ndjekin 'treg digjital'. Ndjekin video ku një mjeshtër rregullon diçka, n
   Shqipëri"). Ritmi i §00 mbetet. Mjeshtrit s'kanë më ndërrimin e detyruar: një video për problemin e zanatit të tyre
   ("3 gabime që i shoh në çdo banjo") i flet edhe mjeshtrit pa e ftuar.
 
+### Materiali nga grupet e Facebook-ut (Anton 16.12)
+Anton-i solli një postim nga grupi "Marakli t'Shpijave": dikush kërkon mjeshtër dhe komentet janë "Shkruj privat",
+"kontakto privat 045… për met kllx komplet", vetëm një numër telefoni, ose një logo reklame. Asnjë çmim, asnjë afat,
+asnjë vlerësim. Analiza (15.12) thotë po ashtu që grupet e Facebook-ut janë vendi ku njerëzit e kërkojnë realisht mjeshtrin.
+Kjo është vetë një problem i njerëzve dhe merret si temë dhe si dialog real:
+- **Video humor "Posto në grup"**: dikush shkruan "Më duhet moler për 2 dhoma". Telefoni dridhet: "Shkruj privat",
+  "Shkruj privat", një numër, një logo, "Inbox". Ai s'di kë të zgjedhë. Pyetja në fund: "Ti si e zgjedh mjeshtrin kur
+  të gjithë të shkruajnë 'privat'?" (Kryje vetëm nënshkrim, si gjithmonë.)
+- **"Çka duhet ta pyesësh mjeshtrin para se ta thërrasësh"**: çmimi për çka saktë, afati, a ka foto pune, kush e blen
+  materialin. Problem i vërtetë, dobi e vërtetë.
+- **Fjalët e komenteve** ("shkruj privat", "inbox", "kllx", "met", "komplet") përdoren si titra dhe dialog në shqipen e
+  folur, që shikuesi ta njohë grupin e vet menjëherë.
+- **Privatësia:** kurrë emrat, fotot e profilit, numrat e telefonit ose logot e komentuesve realë. Gjithçka rikrijohet me
+  emra të shpikur, numra të fshehur (045 *** ***) dhe pa marka të tjera. Asnjë tallje me mjeshtrit që komentojnë: ata
+  kërkojnë punë, problemi është që klienti s'ka si t'i krahasojë.
+- Banka e problemeve: shto **16. "Shkruj privat": postove në grup dhe s'di kë të zgjedhësh.**
+
 ### Banka e problemeve (dhjetor–shkurt, merr njërin, mos përsërit brenda 3 javësh)
 1. Klima pikon ujë brenda në dhomë (e vetmja fjalë me kërkim të rregullt në Google në Kosovë është "klima").
 2. Klima ngroh dobët kur bie ngrica.
