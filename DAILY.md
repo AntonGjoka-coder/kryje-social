@@ -61,14 +61,16 @@ Klima (15.12), myku/lagështia/kondensimi (09.12), babai nën lavaman (08.12), l
 për festa, gjeje shtëpinë gati" + nëna (11.12), tubi i ngrirë (07.12), mjeshtrit "klientët po të kërkojnë" (14.12, 22.10),
 "nesër vij" (18.10), bojleri dhe tavani që pikon (refuzuar 13.12). Para çdo teme shiko te Buffer 10 postimet e fundit.
 
-### PLANI I APROVUAR (Anton 16.12: "po, kjo po") — ndiqe saktë këto data
-- **18.12 (foto):** "Rryma ikën. Nëna vetëm me fëmijët." Tre gjëra që e mbajnë shtëpinë ngrohtë (temat 1–2) + kur
-  thërret elektricistin. Emocioni: forca e saj, jo dobësia.
-- **21.12 (video e javës):** prindërit e moshuar me sobën me dru. Momenti i videothirrjes (nëna "krejt mirë jemi",
+### PLANI I APROVUAR (Anton 16.12: "po, kjo po", datat sipas ritmit të ri 4 në javë, 19:00)
+- **E premte 18.12 (foto):** "Rryma ikën. Nëna vetëm me fëmijët." Tre gjëra që e mbajnë shtëpinë ngrohtë (temat 1–2) +
+  kur thërret elektricistin. Emocioni: forca e saj, jo dobësia.
+- **E diel 20.12 (foto):** pyetja e hapur për komente (tema 10): "Sa orë ju iku rryma këtë javë? Si u ngrohët?"
+- **E hënë 21.12 (video e javës):** prindërit e moshuar me sobën me dru. Momenti i videothirrjes (nëna "krejt mirë jemi",
   djali sheh avullin e frymës) + siguria e oxhakut dhe e monoksidit (tema 3).
-- **24.12 (foto):** "Shkruj privat", komentet e grupeve (tema 7).
-- **27.12 (foto):** para Vitit të Ri, 3 gjëra që prishen pikërisht natën e festës (tema 8).
-Pas 27.12: zgjedh nga banka sipas rregullave, pasi kontrollon lajmet e ditës.
+- **E mërkurë 23.12 (foto):** "Shkruj privat", komentet e grupeve (tema 7).
+- **E premte 25.12 (foto):** smogu dhe shtëpia (tema 5): kur ta ajrosësh, dritaret që fusin tym dhe ftohtë.
+- **E diel 27.12 (foto):** para Vitit të Ri, 3 gjëra që prishen pikërisht natën e festës (tema 8).
+Pas 27.12: zgjedh nga banka sipas rregullave, pasi kontrollon lajmet e ditës. Video: 1 në javë, te postimi i parë i javës.
 
 ### Emocioni: njerëzit pas problemit (Anton 16.12: "fut edhe emocione, p.sh. një grua e vetme në shtëpi")
 Problemi teknik është vetëm sfondi. Emocioni vjen nga **kush** e ka problemin dhe **pse s'e ka të lehtë**. Situata reale
@@ -113,12 +115,14 @@ ndaj temat merren prej lajmeve dhe grupeve, jo prej Google.
    Ç'duhet të kontrollojë dikush në shtëpinë e tyre para se të bjerë ngrica.
 10. **Pyetje e hapur për komente:** "Sa orë ju iku rryma këtë javë? Si u ngrohët?"
 
-## 00. Ritmi: 1 ditë po, 2 ditë pushim (Anton, 15.12, zëvendëson "2 po / 1 pushim") — HAPI I PARË
-Kalendari: 15 po · 16–17 pushim · 18 po · 19–20 pushim · 21 po · 22–23 pushim … (ditë postimi = diferenca në ditë nga
-15.12 plotpjesëtohet me 3). Në 12:00, ora e Kosovës (Europe/Belgrade).
+## 00. Ritmi: 4 postime në javë, ora 19:00 (Anton, 16.12, zëvendëson "1 po / 2 pushim") — HAPI I PARË
+Ditët e postimit: **e hënë, e mërkurë, e premte, e diel**, në **19:00** ora e Kosovës (Europe/Belgrade). E marta, e enjtja
+dhe e shtuna janë pushim. Arsyeja (kërkimi 16.12): kalimi prej 1–2 në 3–5 postime në javë jep rritjen më të madhë të arritjes
+(Buffer), javët pa pauza japin shumë më tepër angazhim, dhe postimi ynë më i mirë në IG doli në 19:30 (arritja 561
+kundrejt 100–326 në mesditë). Anton-i ka kohë ta aprovojë draftin para 19:00. U përgjigjemi komenteve në orën e parë.
 Para çdo gjëje tjetër (pa Canva): `list_posts` në Buffer (org 6b1722016635bc1e2683e7b7) për tre kanalet.
-1. Nëse sot është ditë pushimi sipas kalendarit (diferenca në ditë nga 15.12 NUK plotpjesëtohet me 3): **ndalo pa krijuar
-   asgjë**, raporti një rresht: "Sot pushim. I radhës nesër (data)."
+1. Nëse sot s'është e hënë, e mërkurë, e premte ose e diel: **ndalo pa krijuar asgjë**, raporti një rresht:
+   "Sot pushim. I radhës (dita, data) në 19:00."
 2. Nëse për sot ekziston tashmë një draft/postim: mos krijo të ri, raporto që pret aprovimin e Anton-it (id-të, tema).
 3. Përndryshe vazhdo. **Formati (Anton 14.12, korrigjim): VETËM NJË VIDEO NË JAVË** (e hënë–e diel), të gjitha
    postimet e tjera foto 4:5. Numëro te Buffer videot e javës: nëse ka tashmë një video (e dalë, e planifikuar ose
@@ -298,7 +302,7 @@ Skripti bën commit + push te dega aktuale dhe pret derisa çdo URL raw të kthe
 ## 5. Draftet në Buffer
 Kanalet: Facebook Kryje.com `6b1722885ead0a865d4c1968` · Instagram kryjecommercial `6b1722675ead0a865d4c17ad` ·
 TikTok kryjepikecom `6b1722f65ead0a865d4c1efd`. Për secilin `create_post` me `schedulingType: automatic`,
-`mode: customScheduled`, `saveToDraft: true`, `dueAt` **sot në 12:00, edhe në fundjavë** (Anton, 08.12; 2 ditë po, 1 pushim që nga 14.12, shih §00) — me offset
+`mode: customScheduled`, `saveToDraft: true`, `dueAt` **sot në 19:00** (Anton, 16.12, vetëm ditët e §00) — me offset
 nga `get_account` (+01:00 në dimër, +02:00 në verë).
 - Instagram: video → `metadata.instagram {type: reel, shouldShareToFeed: true}`, `thumbnailOffset` 500.
 - Facebook: `metadata.facebook {type: reel}` me videon (ose `post` me foton).
