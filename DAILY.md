@@ -3,6 +3,60 @@
 Ky skedar e drejton sesionin e përditshëm në cloud. Lexoje të gjithin para se të fillosh.
 Skills `kryje-social-strategy` dhe `kryje-daily-post`, nëse janë të ruajtura, kanë të njëjtat rregulla.
 
+## P. DREJTIMI I RI: PROBLEMET E NJERËZVE, JO PROMOVIMI I FAQES (Anton, 16.12, mbi gjithçka më poshtë)
+Anton-i (16.12): "nuk duhet ta promovojmë faqen, po të fokusohemi te problemet që kanë". Kjo **zëvendëson** rregullin
+"QËLLIMI = KONVERTIMI" (13.12), testin "heq Kryje → refuzohet" (10.12) dhe refuzimin e këshillave (13.12).
+Baza është analiza "Pse ka pak shikueshmëri" (15.12): 12 postime në IG me mesatarisht 7 pëlqime dhe **0 komente**. Fitoi
+humori i babait që e bën vetë (15, dyfishi), këshilla e mykut mori 6, postimi direkt për mjeshtrit vetëm 3. "Njerëzit
+nuk ndjekin 'treg digjital'. Ndjekin video ku një mjeshtër rregullon diçka, një para/pas, një histori."
+
+### Si ndërtohet video (12–20 s, 9:16)
+| Koha | Çfarë del | Rregulli |
+|---|---|---|
+| 0–2 s | **Problemi me sy**: pika në tavan, priza që shkëndijon, myku në qoshe, klima që pikon brenda | Pa logo, pa emrin Kryje. Titra = pyetja që i bën njeriu vetes ("Pse po më pikon klima brenda?") |
+| 2–7 s | **Pse ndodh**: një shkak i thjeshtë, i kuptueshëm | Një fjali, shqip i folur |
+| 7–14 s | **Çfarë bën vetë** (1–2 hapa të sigurt) dhe **kur s'e prek më**, se është punë mjeshtri | Rryma, gazi, ngrohja me presion, çatia = gjithmonë "thirr mjeshtrin". Kurrë hapa të rrezikshëm |
+| 14–18 s | **Pyetje për komente**: "Të ka ndodhur? Si e rregullove?" | Qëllimi është komenti, jo klikimi |
+| 2 s fundit | Logoja e vogël + "kryje.com" si nënshkrim | Pa CTA te video. Pa "posto tani", "regjistrohu", oferta, themeluesit |
+
+- **Kryje vetëm si nënshkrim.** Te teksti i postimit një rresht i butë në fund lejohet ("Nëse s'ia del vetë, mjeshtrin e
+  gjen te kryje.com"), me UTM. Asnjë thirrje "posto kërkesën falas", asnjë ekran i aplikacionit si temë.
+- **Testi i ri:** (1) A e njeh shikuesi problemin në 2 sekonda? (2) A mëson diçka të dobishme edhe nëse s'e njeh Kryje?
+  (3) A e ka një pyetje që të bën të komentosh? Nëse njëra mungon → ndreqe.
+- **Problem i përditshëm që prek këdo dhe kërkon mjeshtër**, jo blerje produkti (Anton 13.12, mbetet: "bojlerin mundesh me
+  shku me ble të ri").
+- **Stilet që rrotullohen** (mos përsërit të njëjtin dy herë radhazi):
+  1. **Humor "e bëj vetë"** (stili më i suksesshëm): babai/xhaxhai e "rregullon" me shirit e tel → del më keq →
+     mjeshtri e bën si duhet. Kurrë s'tallet me mjeshtrin.
+  2. **"Gabimi që e bëjnë të gjithë"**: p.sh. e mbyll dritaren në dimër dhe s'e ajros kurrë → myku.
+  3. **Para / pas**: e njëjta qoshe, i njëjti lavaman, para dhe pas punës.
+  4. **Mjeshtri shpjegon** (2–3 fjali, si te puna): "Kur klima pikon brenda, 9 herë prej 10 është tubi i ujit." Kur Anton-i
+     sjell video me mjeshtër realë, këto i kanë përparësi ndaj AI-së.
+  5. **"Bëje vetë" nga /tutoriale**: një udhëzues i faqes në 15 s (vetëm hapat e sigurt).
+  6. **Diaspora**: problemi i shtëpisë së prindërve kur je larg (tubat e ngrirë, çatia pas borës).
+- **Pa mashtrim:** personazhet e AI-së s'paraqiten kurrë si klientë ose mjeshtër realë të Kryje, pa "vlerësime" të
+  shpikura, pa çmime pa burim (seria "Sa kushton?" vetëm kur ka oferta reale në faqe). `isAiGenerated: true` në IG/TikTok.
+- Rregullat e tekstit mbeten (pa ";", "mjeshtër" edhe shumës, "zgjedh", pa pretendime pa provë, "në Kosovë dhe
+  Shqipëri"). Ritmi i §00 mbetet. Mjeshtrit s'kanë më ndërrimin e detyruar: një video për problemin e zanatit të tyre
+  ("3 gabime që i shoh në çdo banjo") i flet edhe mjeshtrit pa e ftuar.
+
+### Banka e problemeve (dhjetor–shkurt, merr njërin, mos përsërit brenda 3 javësh)
+1. Klima pikon ujë brenda në dhomë (e vetmja fjalë me kërkim të rregullt në Google në Kosovë është "klima").
+2. Klima ngroh dobët kur bie ngrica.
+3. Radiatori i ftohtë lart, i ngrohtë poshtë (ajri në radiator).
+4. Myku në qoshe pas çdo dimri.
+5. Uji kondensohet në xhamat e dritareve çdo mëngjes.
+6. Tubi i ngrirë në oborr ose te shtëpia e prindërve (diaspora).
+7. Siguresa "bie" sa ndez furrën dhe ngrohësen bashkë.
+8. Priza e nxehtë ose që shkëndijon (vetëm "fike dhe thirr elektricistin").
+9. Rubineti që pikon gjithë natën.
+10. Lavamani që s'shkon ujë pas Vitit të Ri.
+11. Pika në tavan pas borës (çatia).
+12. Pllaka e plasaritur në banjo dhe silikoni i zi.
+13. Dera që s'mbyllet më mirë në dimër.
+14. Babai rregullon lavamanin me shirit (humor, ripunim i postimit më të mirë).
+15. Pyetje e hapur: "Cila punë në shtëpi të ka shpëtuar më shumë para se e bëre vetë, dhe cila të ka kushtuar?"
+
 ## 00. Ritmi: 1 ditë po, 2 ditë pushim (Anton, 15.12, zëvendëson "2 po / 1 pushim") — HAPI I PARË
 Kalendari: 15 po · 16–17 pushim · 18 po · 19–20 pushim · 21 po · 22–23 pushim … (ditë postimi = diferenca në ditë nga
 15.12 plotpjesëtohet me 3). Në 12:00, ora e Kosovës (Europe/Belgrade).
@@ -13,7 +67,7 @@ Para çdo gjëje tjetër (pa Canva): `list_posts` në Buffer (org 6b1722016635bc
 3. Përndryshe vazhdo. **Formati (Anton 14.12, korrigjim): VETËM NJË VIDEO NË JAVË** (e hënë–e diel), të gjitha
    postimet e tjera foto 4:5. Numëro te Buffer videot e javës: nëse ka tashmë një video (e dalë, e planifikuar ose
    draft), sot foto. Java 14–20.12: video = 15.12. Nga java tjetër: video te postimi i parë i javës, të tjerat foto.
-4. Shtylla sipas §0: konvertimi dhe ndërrimi klient/mjeshtër (shiko postimin e fundit në Buffer).
+4. Tema sipas §P: një problem nga banka e problemeve, stili tjetër nga video e fundit.
 5. **Videot përzihen (Anton 14.12):** jo gjithmonë komedi. Ndërro stilin nga video në video: humor me thirrje direkte,
    emocion/diaspora, para/pas, mjeshtri në punë, si funksionon në 15 s. Mos përsërit stilin e videos së javës së kaluar.
 
@@ -21,12 +75,12 @@ Para çdo gjëje tjetër (pa Canva): `list_posts` në Buffer (org 6b1722016635bc
 - **Video: vetëm 1 në javë (Anton 14.12, shih §00)**, të tjerat foto (post.png 4:5, `metadata.facebook.type: post`,
   `instagram.type: post`, TikTok me foton). Para se të bësh video, numëro te Buffer videot e javës (e hënë–e diel). Video
   ruhet për skeçet me humor (klientët) dhe kur ka diçka që lëviz vërtet. Reel-i me foto + tekst numërohet si video.
-- **QËLLIMI I ÇDO POSTIMI ËSHTË KONVERTIMI (Anton, 13.12, mbi §1)**: klientët të postojnë kërkesë dhe mjeshtrit të
+- ~~ZËVENDËSUAR nga §P (Anton 16.12)~~ **QËLLIMI I ÇDO POSTIMI ËSHTË KONVERTIMI (Anton, 13.12, mbi §1)**: klientët të postojnë kërkesë dhe mjeshtrit të
   regjistrohen. Jo këshilla dhe jo "problem në shtëpi + Kryje në fund" (bojleri dhe tavani që pikon u refuzuan 13.12:
   "është më shumë si këshillë"). Çdo postim: përfitimi real (falas, edhe pa llogari, ofertat me çmim dhe afat të vijnë
   ty / kërkesa nga klientët e zonës tënde, themeluesit) + CTA e qartë me lidhjen /kerkesa/e-re dhe, kur bën,
   /regjistrohu?type=mjeshter. Shtyllat e §1 mbeten vetëm si kënd, CTA-ja është gjithmonë në qendër.
-- **Ndërrimi klient / mjeshtër (Anton, 13.12):** një postim për klientët (CTA: posto kërkesën falas → /kerkesa/e-re),
+- ~~ZËVENDËSUAR nga §P (Anton 16.12)~~ **Ndërrimi klient / mjeshtër (Anton, 13.12):** një postim për klientët (CTA: posto kërkesën falas → /kerkesa/e-re),
   postimi tjetër për mjeshtrit (CTA: regjistrohu falas → /regjistrohu?type=mjeshter, themeluesit "vendet janë të limituara").
   Shiko te Buffer postimin e fundit: nëse ishte për klientët, sot për mjeshtrit, e anasjelltas. 14.12 = mjeshtrit (foto, draft gati), 15.12 = klientët (video, skeçi me humor).
 - **Komedi me thirrje direkte (Anton, 13.12):** p.sh. "Hej ti, çka po kqyr? Po don me ndreq klimën e s'po din qysh?
@@ -55,7 +109,7 @@ Para çdo gjëje tjetër (pa Canva): `list_posts` në Buffer (org 6b1722016635bc
 - Hashtag-ë (3–5): #Kryje #Mjeshter #Kosove #Shqiperi #Elektricist #Hidraulik #Renovim #ShtepiaIme #Diaspora
 - Ngjyrat: portokalli #EC6A2C, blu e errët #131C33, blu #2447A8 vetëm për besim, ari #F4B63A vetëm për yje, krem #F8F5EF.
 
-## 1. Tema e ditës — ÇFARË KRYEN KRYJE (Anton, 10.12, detyruese, zëvendëson miksin e 08.12)
+## 1. (E VJETËR, zëvendësuar nga §P më 16.12. Lista e veçorive mbetet si referencë e saktë) Tema e ditës — ÇFARË KRYEN KRYJE (Anton, 10.12)
 Anton-i (10.12): "fokusi i kontentit me qenë diçka që Kryje ta lehtëson ose ta kryen, jo si posti me myk ku Kryje
 ishte e cekët". **Çdo postim tregon një gjë konkrete që Kryje e bën për përdoruesin**: një veçori ose rrjedhë reale e
 aplikacionit/faqes dhe dhimbjen që ajo heq. Humori, emocioni dhe diaspora mbeten si **mënyrë tregimi**, jo si temë.
