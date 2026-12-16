@@ -61,6 +61,15 @@ Klima (15.12), myku/lagështia/kondensimi (09.12), babai nën lavaman (08.12), l
 për festa, gjeje shtëpinë gati" + nëna (11.12), tubi i ngrirë (07.12), mjeshtrit "klientët po të kërkojnë" (14.12, 22.10),
 "nesër vij" (18.10), bojleri dhe tavani që pikon (refuzuar 13.12). Para çdo teme shiko te Buffer 10 postimet e fundit.
 
+### PLANI I APROVUAR (Anton 16.12: "po, kjo po") — ndiqe saktë këto data
+- **18.12 (foto):** "Rryma ikën. Nëna vetëm me fëmijët." Tre gjëra që e mbajnë shtëpinë ngrohtë (temat 1–2) + kur
+  thërret elektricistin. Emocioni: forca e saj, jo dobësia.
+- **21.12 (video e javës):** prindërit e moshuar me sobën me dru. Momenti i videothirrjes (nëna "krejt mirë jemi",
+  djali sheh avullin e frymës) + siguria e oxhakut dhe e monoksidit (tema 3).
+- **24.12 (foto):** "Shkruj privat", komentet e grupeve (tema 7).
+- **27.12 (foto):** para Vitit të Ri, 3 gjëra që prishen pikërisht natën e festës (tema 8).
+Pas 27.12: zgjedh nga banka sipas rregullave, pasi kontrollon lajmet e ditës.
+
 ### Emocioni: njerëzit pas problemit (Anton 16.12: "fut edhe emocione, p.sh. një grua e vetme në shtëpi")
 Problemi teknik është vetëm sfondi. Emocioni vjen nga **kush** e ka problemin dhe **pse s'e ka të lehtë**. Situata reale
 në Kosovë dhe Shqipëri (mbi 150 000 banorë ikën prej Kosovës brenda 5 vitesh, pensionistët thonë "jemi barrë e
