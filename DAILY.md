@@ -61,6 +61,24 @@ Klima (15.12), myku/lagështia/kondensimi (09.12), babai nën lavaman (08.12), l
 për festa, gjeje shtëpinë gati" + nëna (11.12), tubi i ngrirë (07.12), mjeshtrit "klientët po të kërkojnë" (14.12, 22.10),
 "nesër vij" (18.10), bojleri dhe tavani që pikon (refuzuar 13.12). Para çdo teme shiko te Buffer 10 postimet e fundit.
 
+### Emocioni: njerëzit pas problemit (Anton 16.12: "fut edhe emocione, p.sh. një grua e vetme në shtëpi")
+Problemi teknik është vetëm sfondi. Emocioni vjen nga **kush** e ka problemin dhe **pse s'e ka të lehtë**. Situata reale
+në Kosovë dhe Shqipëri (mbi 150 000 banorë ikën prej Kosovës brenda 5 vitesh, pensionistët thonë "jemi barrë e
+fëmijëve", të moshuarit në fshatrat e zbrazura "nuk rrihet pa fëmijët, na merr malli"):
+- **Gruaja që burri i punon jashtë** (Gjermani, Zvicër): fëmijët, shtëpia dhe dimri janë të sajat. Bojleri prishet natën,
+  ajo s'do ta shqetësojë burrin që punon turnin e natës. Emocioni: forca e saj, jo dobësia.
+- **Gruaja e ve / nëna vetëm me fëmijët**: s'ka kë të thërrasë "se s'e njoh askënd". Frika e vërtetë: të fusë në shtëpi
+  një të panjohur dhe t'ia rrisin çmimin "se je grua vetëm". Mbyllja: ajo zgjedh vetë, me çmimin para se të fillojë puna.
+- **Prindërit e moshuar vetëm**, fëmijët larg: babai që s'e pranon se s'ka më fuqi të hipë në shkallë, nëna që thotë në
+  telefon "krejt mirë jemi" ndërsa në shtëpi është ftohtë. Djali/vajza e kupton prej një detaji (fryma që del avull në
+  dhomë gjatë videothirrjes).
+- **Pensionisti që s'do të jetë barrë**: e shtyn riparimin me javë që të mos u kërkojë fëmijëve.
+- **Çifti i ri në shtëpinë e parë**: gjithçka e re, s'dinë kë të thërrasin, kursimet janë të numëruara.
+Rregullat e emocionit: dinjitet, kurrë mëshirë ose dobësi ("s'mundet vetë"), gruaja s'paraqitet e pafuqishme, por si
+dikush që i ka të gjitha mbi supe. Pa lot të sforcuar, pa muzikë dramatike, një detaj i vogël i vërtetë (çaji që ftohet,
+pallto brenda shtëpisë, telefoni me "krejt mirë jemi"). Fundi është lehtësim, jo shitje. Kryje vetëm nënshkrim.
+Kombinoje me temat aktuale: rryma që ikën te nëna vetëm, soba me dru te prindërit e moshuar, ngrohja te gruaja me fëmijët.
+
 ### Banka e temave sipas asaj që po ndodh tani (kërkuar 16.12, Anton: "shiko çka po kërkohet tani")
 Burimet: reduktimet e rrymës në Kosovë 10–11.12 (2 orë në ditë, konsumi +34%, shumë ngrohen me rrymë, KEDS: "hiqni
 pajisjet nga priza"; u hoqën 11.12 por mund të kthehen), Termokos pa ngrohje për 25 000 konsumatorë në Prishtinë me
