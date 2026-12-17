@@ -3,6 +3,29 @@
 Ky skedar e drejton sesionin e përditshëm në cloud. Lexoje të gjithin para se të fillosh.
 Skills `kryje-social-strategy` dhe `kryje-daily-post`, nëse janë të ruajtura, kanë të njëjtat rregulla.
 
+## S. STRATEGJIA KRYESORE: STRATEGY.md (Anton 17.12, mbi gjithçka në këtë skedar)
+Anton-i solli më 17.12 "Master prompt për strategjinë e postimeve" → **lexo të gjithë `STRATEGY.md` para çdo gjëje**.
+Ai ka përparësi mbi §P, §0 dhe §1 kur bien ndesh. Nga ky skedar mbeten: ritmi §00 (Hë, Më, Pre, Die, 19:00, 1 video
+në javë), draftet në Buffer (kurrë publikim direkt), rregullat e tekstit (pa ";", "mjeshtër", "zgjedh", "në Kosovë dhe
+Shqipëri", pa pretendime pa provë), UTM-të, kanalet dhe pjesa teknike (§2–§4).
+Përmbledhja që duhet ndjekur:
+- **Ndihmo së pari.** Problemi real → pse ndodh → hapa të sigurt → kur duhet profesionist → Kryje vetëm kur mund të ndihmojë
+  realisht (kategoria ekziston) → CTA e natyrshme. Testi final: "Nëse s'e hap kurrë kryje.com, a fitoi diçka të dobishme?"
+- **Zgjidhja përmes Kryje (Anton 17.12)** vlen kur problemi kërkon mjeshtër privat: atëherë zgjidhja është kërkesa
+  (posto falas, krahaso ofertat dhe profilet, zgjedh vetë). Kurrë për problemet e furnizimit publik (rryma, uji,
+  Termokos si rrjet): aty drejto te operatori/institucioni dhe mos e paraqit Kryje si zgjidhje.
+- **Rryma (Anton 17.12):** jo "s'ka rrymë", por "sa herë ndalet e kthehet ju prishen pajisjet / siguresa bie / priza nxehet
+  → elektricist për instalimin e banesës". Kurrë udhëzime për punë elektrike, gaz, zjarr ose strukturë.
+- **Shtyllat (balanca mujore):** A zgjidhje praktike 30% · B shmang humbjen e parave 20% · C mirëmbajtja sezonale 20% ·
+  D besimi dhe puna reale 15% · E komuniteti 15%. Java: 1 problemi i javës · 2 udhëzues praktik (carousel kur ka hapa) ·
+  3 kosto/gabime/besim · 4 komunitet ose promovim i butë. **Jo të katërta me "posto kërkesën"**: CTA-të ndërrohen
+  (angazhim, edukative, Kryje), CTA-ja për Kryje vetëm kur ka lidhje reale.
+- **Hulumtimi i detyrueshëm** para çdo postimi (lajmet, moti, grupet, pyetjet), me burim dhe datë. Pa statistika e çmime
+  pa burim. Imazhet AI kurrë si projekte, klientë ose vlerësime reale.
+- **Plani javor (STRATEGY.md §15):** në postimin e parë të javës (e hëna), ose kur s'ka plan për javën, shkruaj planin
+  e javës si Claude Doc (A hulumtimi, B 4 postimet, C balanca, D stories, E matja) dhe vendose lidhjen te raporti.
+  Postimet e ditëve të tjera ndjekin atë plan.
+
 ## P. DREJTIMI I RI: PROBLEMET E NJERËZVE, JO PROMOVIMI I FAQES (Anton, 16.12, mbi gjithçka më poshtë)
 Anton-i (16.12): "nuk duhet ta promovojmë faqen, po të fokusohemi te problemet që kanë". Kjo **zëvendëson** rregullin
 "QËLLIMI = KONVERTIMI" (13.12), testin "heq Kryje → refuzohet" (10.12) dhe refuzimin e këshillave (13.12).
@@ -18,7 +41,7 @@ Kryje**: posto kërkesën falas, mjeshtrit e zanatit dhe të zonës tënde dërg
   ndalet e kthehet, ju prishen pajisjet? Ju duhet një elektricist" → posto kërkesën te Kryje.
 - Struktura: problemi që e njeh (0–2 s) → pse ndodh / pse duhet specialist (1 fjali) → **zgjidhja: kërkesa te Kryje**
   (çka shkruan në kërkesë, ofertat me çmim dhe afat, ti zgjedh) → pyetja për komente.
-- CTA e qartë lejohet dhe kërkohet, me lidhjen kryje.com/kerkesa/e-re + UTM. Te foto 4:5 karta e fundit = hapi i Kryje.
+- CTA e qartë për Kryje lejohet kur problemi kërkon mjeshtër (shih §S: jo në çdo postim), me lidhjen kryje.com/kerkesa/e-re + UTM. Te foto 4:5 karta e fundit = hapi i Kryje.
 - Një këshillë e vogël sigurie lejohet vetëm si plotësim (p.sh. "deri sa të vijë elektricisti, hiqi pajisjet nga priza"),
   kurrë si zgjidhja kryesore.
 - Testi: nëse postimi mbaron pa i treguar njeriut si e zgjidh përmes Kryje, refuzohet.
