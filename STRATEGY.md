@@ -424,8 +424,8 @@ Teksti gati për publikim.
 **CTA:**  
 Një veprim i qartë.
 
-**Ideja vizuale / prompt për Canva:**  
-Përshkrim i qartë i skenës, ambientit, personave, kompozimit dhe tekstit. Mos e paraqit një ilustrim si projekt real.
+**Ideja vizuale (pa AI, DAILY.md §A):**  
+Burimi i pamjes: foto/video reale (`media/reale/`), karusel me tekst në dizajnin e Kryjes, ekran real i aplikacionit ose foto stok me licencë (`media/stok/`). Asnjë imazh, video ose zë i gjeneruar me AI.
 
 **Burimet:**  
 Linket e burimeve që mbështesin pretendimet faktike dhe datat e tyre.

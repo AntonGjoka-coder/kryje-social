@@ -3,6 +3,25 @@
 Ky skedar e drejton sesionin e përditshëm në cloud. Lexoje të gjithin para se të fillosh.
 Skills `kryje-social-strategy` dhe `kryje-daily-post`, nëse janë të ruajtura, kanë të njëjtat rregulla.
 
+## A. PA PAMJE AI (Anton 17.12, mbi gjithçka në këtë skedar dhe te STRATEGY.md)
+Anton-i (17.12): "a s'mundemi me i ik publikimit AI content?" → **asnjë pamje ose zë i krijuar me AI** në postime.
+Ndalohen: Canva `generate-image`, `create-video` (h3max/seedance), zëri AI, `kit/ai_reel.py`, foto/video AI si sfond.
+Hapat §2 dhe §3.1–3.2 më poshtë s'vlejnë më (mbeten vetëm si histori). `isAiGenerated` s'nevojitet më.
+Pamja e çdo postimi zgjidhet me këtë radhë:
+1. **Foto/video reale** që Anton-i ose mjeshtrit i dërgojnë (para/pas, defekti, duart në punë, 10–20 s). Vendosen te
+   `media/reale/` të kësaj dege (një skedar `media/reale/README.md` mban: skedari, kush e dërgoi, leja, a është përdorur).
+   Shiko aty së pari; përdor një që s'është përdorur dhe shënoje si të përdorur. Pa fytyra, targa, adresa ose numra të
+   njerëzve pa leje. Video reale → `render.py` me `photo` = një kuadër, ose prerje me ffmpeg + titrat e markës.
+2. **Kur s'ka material real: karusel ose foto 4:5 me tekst** në dizajnin e Kryjes (`kit/render.py`, pa `photo` = sfondi i
+   errët i markës). Formati kryesor për udhëzuesit me hapa (STRATEGY.md). Reel-i i javës del nga `render.py` (teksti lëviz,
+   muzika nga `music.py`) — pa AI.
+3. **Ekranet reale të aplikacionit** (kryje.com, faqet publike ose llogaritë demo, Playwright, kornizë telefoni — shiko
+   "Pamja e aplikacionit" në §1) kur tema është një veçori: kërkesa, ofertat, profili, pin-i.
+4. **Foto stok me licencë të lirë** (Pexels/Unsplash) vetëm kur Anton-i i vendos te `media/stok/` me burimin (këtu
+   hostet e tyre s'arrihen). Shëno burimin te `media/stok/README.md`. Stoku kurrë si projekt, klient ose mjeshtër real.
+Ikonat/vizatimet e thjeshta vektoriale (SVG me dorë, si logoja) lejohen. Nëse një plan i vjetër (§P, banka e temave,
+STRATEGY.md "prompt për Canva") kërkon skenë AI, ktheje temën në karusel me tekst ose ekran të aplikacionit.
+
 ## S. STRATEGJIA KRYESORE: STRATEGY.md (Anton 17.12, mbi gjithçka në këtë skedar)
 Anton-i solli më 17.12 "Master prompt për strategjinë e postimeve" → **lexo të gjithë `STRATEGY.md` para çdo gjëje**.
 Ai ka përparësi mbi §P, §0 dhe §1 kur bien ndesh. Nga ky skedar mbeten: ritmi §00 (Hë, Më, Pre, Die, 19:00, 1 video
@@ -279,13 +298,13 @@ Kur tema është një rrjedhë (Ma, Më, Enj, Sht), trego **ekranin real**: Play
 deviceScaleFactor 3) te faqet publike të kryje.com (`/kerkesa/e-re`, `/kerkesa`, `/mjeshtra`, një profil
 mjeshtri) dhe vendose në një kornizë telefoni mbi sfondin e markës, me titrën e hapit sipër. Mos trego kurrë të dhëna
 personale reale (emra të plotë, telefona, adresa): përdor vetëm faqet publike ose llogaritë demo. Nëse kryje.com s'arrihet,
-vizato ekranin si mockup me ngjyrat dhe tekstet e vërteta të aplikacionit. Video AI (Canva) mbetet për skeçet e humorit
-(Hë) dhe diasporën (Pre), por **skena e fundit tregon veçorinë** (ekrani me ofertat, biseda, pin-i), jo vetëm logon.
+vizato ekranin si mockup me ngjyrat dhe tekstet e vërteta të aplikacionit. ~~Video AI (Canva) për humorin/diasporën~~ —
+E HEQUR nga §A (Anton 17.12): skeçet bëhen karusel me tekst ose me video reale.
 
 Rregullat e vjetra që mbeten: kurrë s'tallet me mjeshtrin, pa politikë, pa fyerje, diaspora kurrë si "qese parash",
 shqip i folur dhe i ngrohtë. Skills `kryje-social-strategy`/`kryje-daily-post` me shtyllat e vjetra s'vlejnë për temën.
 
-## 2. Foto reale
+## 2. ~~Foto AI~~ — E HEQUR nga §A (Anton 17.12). Mos e përdor. Mbetet vetëm si histori.
 1. Canva `generate-image`, `aspectRatio: PORTRAIT_9_16`, prompt fotorealist kinematografik që ngjall nostalgji: shtëpi
    shqiptare me gur në fshat, oborr, dritë e ngrohtë në dritare, sobë me dru, oda, duar të vjetra që mbajnë filxhan, valixhe
    te dera; dritë e ngrohtë, **pa tekst, pa logo, pa fytyra të njohura** (njerëz të parë nga pas ose duar janë më mirë).
@@ -298,7 +317,7 @@ shqip i folur dhe i ngrohtë. Skills `kryje-social-strategy`/`kryje-daily-post` 
    `export-design` jpg width 1080 → `curl` → `foto.jpg`. Nëse edhe kjo s'ia del, vazhdo pa foto (stili i errët i markës).
 3. Kur fotoja është e gjeneruar me AI, në Buffer vendos `isAiGenerated: true` (Instagram dhe TikTok).
 
-## 3. Pamja
+## 3. Pamja — §3.1–3.2 (video AI) E HEQURA nga §A (Anton 17.12). Përdor vetëm `render.py` + `music.py` më poshtë.
 **Parazgjedhja (Anton, 08.12: "vetëm figurë me tekst, shumica s'e lexojnë → duhet eye catching"): video e vërtetë me lëvizje.**
 Canva është Pro që nga 08.12 (rreth 20 përdorime AI në muaj, të përbashkëta me fotot) → **video AI vetëm e hënë, e martë
 dhe e premte**; ditët e tjera foto AI + `render.py` (hapi 3). Përdor gjithmonë `engine: h3max` (seedance kërkon miratim të
