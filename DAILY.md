@@ -10,15 +10,18 @@ Baza është analiza "Pse ka pak shikueshmëri" (15.12): 12 postime në IG me me
 humori i babait që e bën vetë (15, dyfishi), këshilla e mykut mori 6, postimi direkt për mjeshtrit vetëm 3. "Njerëzit
 nuk ndjekin 'treg digjital'. Ndjekin video ku një mjeshtër rregullon diçka, një para/pas, një histori."
 
-### ZGJIDHJA ËSHTË DETYRUESE (Anton 17.12: "mos harroni zgjidhjen, jo vetëm 's'po ka rrymë', duhet t'u mundësojmë zgjidhje")
-Çdo postim (foto ose video) jep **zgjidhje konkrete që shikuesi mund ta përdorë sot**, jo vetëm përshkrimin e problemit
-ose emocionin. Problemi dhe emocioni janë hyrja, zgjidhja është pjesa kryesore:
-- **2–3 hapa të qartë dhe të sigurt** që i bën vetë, me fjalë të thjeshta (p.sh. rryma ikën: mbyll dyert e dhomave që s'i
-  përdor, perdet poshtë, peshqir nën derë, hiqi pajisjet nga priza para se të kthehet rryma).
-- **Shenja kur s'është më punë për ty** (siguresa bie sa kthehet rryma, priza nxehet, tymi kthehet në dhomë) dhe **çka i
-  kërkon mjeshtrit** (cili mjeshtër, çka ta pyesësh: çmimin për çka saktë, afatin).
-- Te foto 4:5 zgjidhja del **në vetë pamjen** (kartat e `render.py` = hapat), jo vetëm te teksti i postimit.
-- Testi: nëse dikush e lexon/shikon dhe s'di çka të bëjë ndryshe sonte, postimi refuzohet.
+### ZGJIDHJA = KRYJE, PËRMES KËRKESËS (Anton 17.12, mbi rregullat e §P për "Kryje vetëm nënshkrim" dhe "pa CTA")
+Anton-i (17.12): "platforma t'ua mundësojë zgjidhjen përmes kërkesave". Çdo postim e çon problemin te **zgjidhja që jep
+Kryje**: posto kërkesën falas, mjeshtrit e zanatit dhe të zonës tënde dërgojnë oferta me çmim dhe afat, ti zgjedh.
+- **Problemi duhet të jetë punë mjeshtri/specialisti**, jo diçka që s'ka zgjidhje ("s'ka rrymë", moti, ndotja si e tillë).
+  Anton 17.12: "nuk mund të themi rregullo rrymën kur s'ka rrymë" → korniza e drejtë: "Keni probleme me rrymën? Sa herë
+  ndalet e kthehet, ju prishen pajisjet? Ju duhet një elektricist" → posto kërkesën te Kryje.
+- Struktura: problemi që e njeh (0–2 s) → pse ndodh / pse duhet specialist (1 fjali) → **zgjidhja: kërkesa te Kryje**
+  (çka shkruan në kërkesë, ofertat me çmim dhe afat, ti zgjedh) → pyetja për komente.
+- CTA e qartë lejohet dhe kërkohet, me lidhjen kryje.com/kerkesa/e-re + UTM. Te foto 4:5 karta e fundit = hapi i Kryje.
+- Një këshillë e vogël sigurie lejohet vetëm si plotësim (p.sh. "deri sa të vijë elektricisti, hiqi pajisjet nga priza"),
+  kurrë si zgjidhja kryesore.
+- Testi: nëse postimi mbaron pa i treguar njeriut si e zgjidh përmes Kryje, refuzohet.
 
 ### Si ndërtohet video (12–20 s, 9:16)
 | Koha | Çfarë del | Rregulli |
@@ -32,7 +35,7 @@ ose emocionin. Problemi dhe emocioni janë hyrja, zgjidhja është pjesa kryesor
 - **Kryje vetëm si nënshkrim.** Te teksti i postimit një rresht i butë në fund lejohet ("Nëse s'ia del vetë, mjeshtrin e
   gjen te kryje.com"), me UTM. Asnjë thirrje "posto kërkesën falas", asnjë ekran i aplikacionit si temë.
 - **Testi i ri:** (1) A e njeh shikuesi problemin në 2 sekonda? (2) A mëson diçka të dobishme edhe nëse s'e njeh Kryje?
-  (3) A e ka një pyetje që të bën të komentosh? (4) A jep zgjidhje konkrete (hapat + kur thërret mjeshtrin)? Nëse njëra mungon → ndreqe.
+  (3) A e ka një pyetje që të bën të komentosh? (4) A e çon te zgjidhja përmes kërkesës në Kryje? Nëse njëra mungon → ndreqe.
 - **Problem i përditshëm që prek këdo dhe kërkon mjeshtër**, jo blerje produkti (Anton 13.12, mbetet: "bojlerin mundesh me
   shku me ble të ri").
 - **Stilet që rrotullohen** (mos përsërit të njëjtin dy herë radhazi):
@@ -72,9 +75,12 @@ për festa, gjeje shtëpinë gati" + nëna (11.12), tubi i ngrirë (07.12), mjes
 "nesër vij" (18.10), bojleri dhe tavani që pikon (refuzuar 13.12). Para çdo teme shiko te Buffer 10 postimet e fundit.
 
 ### PLANI I APROVUAR (Anton 16.12: "po, kjo po", datat sipas ritmit të ri 4 në javë, 19:00)
-- **E premte 18.12 (foto):** "Rryma ikën. Nëna vetëm me fëmijët." Tre gjëra që e mbajnë shtëpinë ngrohtë (temat 1–2) +
-  kur thërret elektricistin. Emocioni: forca e saj, jo dobësia.
-- **E diel 20.12 (foto):** pyetja e hapur për komente (tema 10): "Sa orë ju iku rryma këtë javë? Si u ngrohët?"
+- **E premte 18.12 (foto), ndryshuar nga Anton 17.12:** "Keni probleme me rrymën? Sa herë ndalet e kthehet, ju prishen
+  pajisjet?" Shkaku (tensioni i lartë kur kthehet rryma, siguresat/instalimi i vjetër, pa mbrojtje nga mbitensioni) → ju
+  duhet një elektricist që e kontrollon instalimin dhe vendos mbrojtjen → posto kërkesën te Kryje, merr oferta me çmim
+  dhe afat prej elektricistëve të zonës, ti zgjedh. Pyetja: "Cila pajisje ju është prishur kur u kthye rryma?"
+- **E diel 20.12 (foto):** jo më rryma (Anton 17.12 s'e pëlqen këtë temë dy herë radhazi). Zgjedh nga banka një problem
+  që e zgjidh një mjeshtër (p.sh. radiatori i ftohtë → hidrauliku), me zgjidhjen përmes kërkesës në Kryje.
 - **E hënë 21.12 (video e javës):** prindërit e moshuar me sobën me dru. Momenti i videothirrjes (nëna "krejt mirë jemi",
   djali sheh avullin e frymës) + siguria e oxhakut dhe e monoksidit (tema 3).
 - **E mërkurë 23.12 (foto):** "Shkruj privat", komentet e grupeve (tema 7).
