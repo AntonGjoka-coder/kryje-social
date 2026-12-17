@@ -10,6 +10,16 @@ Baza është analiza "Pse ka pak shikueshmëri" (15.12): 12 postime në IG me me
 humori i babait që e bën vetë (15, dyfishi), këshilla e mykut mori 6, postimi direkt për mjeshtrit vetëm 3. "Njerëzit
 nuk ndjekin 'treg digjital'. Ndjekin video ku një mjeshtër rregullon diçka, një para/pas, një histori."
 
+### ZGJIDHJA ËSHTË DETYRUESE (Anton 17.12: "mos harroni zgjidhjen, jo vetëm 's'po ka rrymë', duhet t'u mundësojmë zgjidhje")
+Çdo postim (foto ose video) jep **zgjidhje konkrete që shikuesi mund ta përdorë sot**, jo vetëm përshkrimin e problemit
+ose emocionin. Problemi dhe emocioni janë hyrja, zgjidhja është pjesa kryesore:
+- **2–3 hapa të qartë dhe të sigurt** që i bën vetë, me fjalë të thjeshta (p.sh. rryma ikën: mbyll dyert e dhomave që s'i
+  përdor, perdet poshtë, peshqir nën derë, hiqi pajisjet nga priza para se të kthehet rryma).
+- **Shenja kur s'është më punë për ty** (siguresa bie sa kthehet rryma, priza nxehet, tymi kthehet në dhomë) dhe **çka i
+  kërkon mjeshtrit** (cili mjeshtër, çka ta pyesësh: çmimin për çka saktë, afatin).
+- Te foto 4:5 zgjidhja del **në vetë pamjen** (kartat e `render.py` = hapat), jo vetëm te teksti i postimit.
+- Testi: nëse dikush e lexon/shikon dhe s'di çka të bëjë ndryshe sonte, postimi refuzohet.
+
 ### Si ndërtohet video (12–20 s, 9:16)
 | Koha | Çfarë del | Rregulli |
 |---|---|---|
@@ -22,7 +32,7 @@ nuk ndjekin 'treg digjital'. Ndjekin video ku një mjeshtër rregullon diçka, n
 - **Kryje vetëm si nënshkrim.** Te teksti i postimit një rresht i butë në fund lejohet ("Nëse s'ia del vetë, mjeshtrin e
   gjen te kryje.com"), me UTM. Asnjë thirrje "posto kërkesën falas", asnjë ekran i aplikacionit si temë.
 - **Testi i ri:** (1) A e njeh shikuesi problemin në 2 sekonda? (2) A mëson diçka të dobishme edhe nëse s'e njeh Kryje?
-  (3) A e ka një pyetje që të bën të komentosh? Nëse njëra mungon → ndreqe.
+  (3) A e ka një pyetje që të bën të komentosh? (4) A jep zgjidhje konkrete (hapat + kur thërret mjeshtrin)? Nëse njëra mungon → ndreqe.
 - **Problem i përditshëm që prek këdo dhe kërkon mjeshtër**, jo blerje produkti (Anton 13.12, mbetet: "bojlerin mundesh me
   shku me ble të ri").
 - **Stilet që rrotullohen** (mos përsërit të njëjtin dy herë radhazi):
