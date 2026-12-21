@@ -3,6 +3,21 @@
 Ky skedar e drejton sesionin e përditshëm në cloud. Lexoje të gjithin para se të fillosh.
 Skills `kryje-social-strategy` dhe `kryje-daily-post`, nëse janë të ruajtura, kanë të njëjtat rregulla.
 
+## R. BËRTHAMA: CONTENT-RESEARCH.md (Anton 21.12, mbi gjithçka në këtë skedar dhe te STRATEGY.md)
+Anton-i (21.12): "follow this prompt in details this is the core of the postime fotosh" → **lexo të gjithë
+`CONTENT-RESEARCH.md` para çdo gjëje dhe ndiqe hap pas hapi.** Kur bie ndesh me STRATEGY.md ose me seksionet më poshtë,
+fiton ai. Mbeten nga ky skedar: pa AI (§A), ritmi §00, draftet në Buffer (kurrë publikim direkt), rregullat e tekstit,
+UTM-të dhe pjesa teknike.
+- **Cikli javor (§14 i prompt-it):** të hënën, ose kur java s'ka plan, bëj hulumtimin e freskët **veç për Kosovën, veç për
+  Shqipërinë dhe veç për diasporën** (lajmet, burimet zyrtare, moti, rrjetet publike, kërkimet), pastaj shkruaj Claude Doc-un
+  e javës me: regjistrin për çdo postim (fushat e §12: ID, data, vendi, audienca, tema, data e hulumtimit, burimet me URL dhe
+  datë, faktet e verifikuara, të paverifikuarat, këndi emocional, lidhja me Kryje, teksti, formatet, statusi, nota), notat
+  1–10 për 10 kategoritë e §11 (minimumi 8, por një fakt i paverifikuar e rrëzon), dhe temat e refuzuara me arsyen.
+  Plani ka 4 postime (§10: aktuale · praktike · emocionale · besimi/Kryje) dhe pret aprovimin e Anton-it.
+- **Ditët e tjera** ndjekin planin e aprovuar. Para draftit, rikontrollo që faktet e postimit janë ende të vlefshme.
+- Kurrë: faj për diasporën, histori ose dëshmi të shpikura, statistika pa burim, probleme publike si reklamë për Kryje.
+- Regjistri i temave të refuzuara mbahet te Doc-u i javës, që idetë e dobëta të mos kthehen.
+
 ## A. PA PAMJE AI (Anton 17.12, mbi gjithçka në këtë skedar dhe te STRATEGY.md)
 Anton-i (17.12): "a s'mundemi me i ik publikimit AI content?" → **asnjë pamje ose zë i krijuar me AI** në postime.
 Ndalohen: Canva `generate-image`, `create-video` (h3max/seedance), zëri AI, `kit/ai_reel.py`, foto/video AI si sfond.
