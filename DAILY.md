@@ -18,6 +18,11 @@ UTM-të dhe pjesa teknike.
 - Kurrë: faj për diasporën, histori ose dëshmi të shpikura, statistika pa burim, probleme publike si reklamë për Kryje.
 - Regjistri i temave të refuzuara mbahet te Doc-u i javës, që idetë e dobëta të mos kthehen.
 
+## L. MËSIMI NGA NUMRAT: LEARNING.md (Anton 22.12)
+Në çdo ditë postimi, pas §R dhe para draftit, ndiq `LEARNING.md` §5: merr metrikat nga Buffer, nise `learning/learn.py`,
+pastaj ndërto postimin sipas recetës së §3. Te raporti shkruaj cilin mësim (M…) ose test (T…) ndjek postimi. Të hënën rishiko
+mësimet. LEARNING.md vendos vetëm mënyrën e tregimit: rregullat e Anton-it dhe CONTENT-RESEARCH.md kanë përparësi.
+
 ## A. PA PAMJE AI (Anton 17.12, mbi gjithçka në këtë skedar dhe te STRATEGY.md)
 Anton-i (17.12): "a s'mundemi me i ik publikimit AI content?" → **asnjë pamje ose zë i krijuar me AI** në postime.
 Ndalohen: Canva `generate-image`, `create-video` (h3max/seedance), zëri AI, `kit/ai_reel.py`, foto/video AI si sfond.
