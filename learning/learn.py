@@ -18,7 +18,7 @@ HERE = Path(__file__).resolve().parent
 START, END = "<!-- AUTO:START -->", "<!-- AUTO:END -->"
 PLATFORMS = {"instagram": "IG", "tiktok": "TikTok", "facebook": "FB"}
 MIN_AGE = timedelta(hours=48)
-METRICS = ["reach", "shares", "saves", "comments", "reactions", "follows", "clicks", "averageTimeWatched"]
+METRICS = ["reach", "views", "shares", "saves", "comments", "reactions", "follows", "clicks", "averageTimeWatched"]
 
 
 def load_posts(path):
@@ -43,6 +43,9 @@ def collect(posts, tags):
         sent = datetime.fromisoformat(post["sentAt"].replace("Z", "+00:00"))
         text = post.get("text") or ""
         metrics = {m["type"]: m["value"] for m in post.get("metrics") or []}
+        # TikTok te Buffer herë pas here jep shikimet pa arritjen. Te ne të dyja janë pothuaj të njëjta.
+        if post["channelService"] == "tiktok" and not metrics.get("reach"):
+            metrics["reach"] = metrics.get("views", 0)
         # Story-t dhe ripostimet vijnë pa tekst dhe me arritje nën 30.
         if not text and metrics.get("reach", 0) < 30:
             continue
@@ -51,6 +54,8 @@ def collect(posts, tags):
         if tag is None:
             untagged.append(f'{day} {post["channelService"]}: {text[:60]!r}')
             continue
+        # "tiktok": {...} te etiketa = i njëjti postim, por me format tjetër në TikTok (p.sh. foto te IG, video te TikTok).
+        tag = {**tag, **tag.get(post["channelService"], {})}
         updated = post.get("metricsUpdatedAt")
         measured = datetime.fromisoformat(updated.replace("Z", "+00:00")) if updated else sent
         rows.append({
@@ -89,16 +94,16 @@ def report(rows):
     ideas = defaultdict(dict)
     for r in ready:
         ideas[(r["tag"]["data"], r["tag"]["emri"])][r["platforma"]] = r
-    ranked = sorted(ideas.items(), key=lambda kv: -median(r["reach"] / base[p] for p, r in kv[1].items()))
+    ranked = sorted(ideas.items(), key=lambda kv: -sum(r["reach"] for r in kv[1].values()))
     body = []
     for (day, name), by in ranked:
-        tag = next(iter(by.values()))["tag"]
-        body.append([f"{median(r['reach'] / base[p] for p, r in by.items()):.2f}", name, day[8:] + "." + day[5:7],
+        tag = (by.get("instagram") or next(iter(by.values())))["tag"]
+        body.append([fmt(sum(r["reach"] for r in by.values())), f"{median(r['reach'] / base[p] for p, r in by.items()):.2f}", name, day[8:] + "." + day[5:7],
                      tag["kendi"], f"{tag['formati']}, {tag['pamja']}",
                      *[fmt(by[p]["reach"]) if p in by else "–" for p in PLATFORMS],
                      sum(r["shares"] for r in by.values())])
-    out += ["### Renditja e postimeve", "Indeksi 1,00 = postimi mesatar i asaj platforme (mediana mes platformave).", "",
-            table(["Indeksi", "Postimi", "Data", "Këndi", "Formati", "IG", "TikTok", "FB", "Shpërndarje"], body), ""]
+    out += ["### Renditja e postimeve", "Sipas arritjes në të tri platformat bashkë. Indeksi 1,00 = postimi mesatar i platformës (mediana mes platformave).", "",
+            table(["Gjithsej", "Indeksi", "Postimi", "Data", "Këndi", "Formati", "IG", "TikTok", "FB", "Shpërndarje"], body), ""]
 
     out += ["### Sipas mënyrës", "Mediana e arritjes, në kllapa numri i postimeve. Nën 3 postime s'nxirret përfundim.", ""]
     for field, title in (("kendi", "Këndi"), ("formati", "Formati"), ("pamja", "Pamja"), ("publiku", "Publiku")):
@@ -132,9 +137,10 @@ def main():
 
     with open(HERE / "metrics.csv", "w", newline="", encoding="utf-8") as f:
         writer = csv.writer(f)
-        writer.writerow(["data", "platforma", "postimi", "gati", *METRICS, "id"])
+        writer.writerow(["data", "platforma", "postimi", "gati", "kendi", "formati", "pamja", *METRICS, "id"])
         for r in sorted(rows, key=lambda r: (r["sent"], r["platforma"])):
             writer.writerow([r["tag"]["data"], r["platforma"], r["tag"]["emri"], "po" if r["gati"] else "jo",
+                             r["tag"]["kendi"], r["tag"]["formati"], r["tag"]["pamja"],
                              *[round(r[m], 2) for m in METRICS], r["id"]])
     print(f"{len(rows)} publikime, {sum(r['gati'] for r in rows)} të matura.")
     for line in untagged:
