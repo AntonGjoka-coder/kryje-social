@@ -7,6 +7,10 @@ ROOT=$(cd "$(dirname "$0")/.." && pwd)
 REPO=AntonGjoka-coder/kryje-social
 BRANCH=${KRYJE_SOCIAL_BRANCH:-$(git -C "$ROOT" rev-parse --abbrev-ref HEAD)}
 prefix=$1; shift
+# Video që nis me kuadër të zi del e zezë në profilin e Instagramit: ndalet para ngarkimit.
+for f in "$@"; do
+  case $f in *.mp4) python3 "$ROOT/kit/check_cover.py" "$f" "${KRYJE_COVER_MS:-1500}" >&2 ;; esac
+done
 mkdir -p "$ROOT/$(dirname "$prefix")"
 paths=()
 for f in "$@"; do

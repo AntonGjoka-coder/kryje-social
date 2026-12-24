@@ -382,7 +382,11 @@ Kanalet: Facebook Kryje.com `6b1722885ead0a865d4c1968` · Instagram kryjecommerc
 TikTok kryjepikecom `6b1722f65ead0a865d4c1efd`. Për secilin `create_post` me `schedulingType: automatic`,
 `mode: customScheduled`, `saveToDraft: true`, `dueAt` **sot në 19:00** (Anton, 16.12, vetëm ditët e §00) — me offset
 nga `get_account` (+01:00 në dimër, +02:00 në verë).
-- Instagram: video → `metadata.instagram {type: reel, shouldShareToFeed: true}`, `thumbnailOffset` 500.
+- Instagram: video → `metadata.instagram {type: reel, shouldShareToFeed: true}` dhe **gjithmonë**
+  `video.metadata.thumbnailOffset` (ms) te një kuadër i qartë, me temën e dukshme (parazgjedhje 1500). Pa të Instagrami merr
+  kuadrin e parë: më 24.12 videoja e nënës niste me fade nga e zeza dhe doli katror i zi në profil. Prandaj: kurrë fade-in nga
+  e zeza në fillim, dhe pas `create_post` kontrollo që `thumbnailOffset` s'është `null`. `kit/upload.sh` e ndal videon që nis e
+  zezë (`KRYJE_COVER_MS=3400` për një offset tjetër). Kopertina s'ndryshohet dot nga Buffer pasi postimi del.
 - Facebook: `metadata.facebook {type: reel}` me videon (ose `post` me foton).
 - TikTok: videoja, `metadata.tiktok {title}`.
 - Teksti: TikTok 1–2 rreshta + hashtag-ët; Instagram hook në rreshtin e parë, 2–4 rreshta, CTA, hashtag-ët; Facebook më
