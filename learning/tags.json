@@ -13,6 +13,7 @@
  {"data":"2026-12-15","emri":"Hej ti, po don mjeshtër?","teksti":"mjeshtër?","kendi":"situatë e njohur","formati":"video","pamja":"AI","publiku":"klientët"},
  {"data":"2026-12-18","emri":"Shkruj privat","teksti":"privat","kendi":"këshillë","formati":"karusel","pamja":"grafikë","publiku":"klientët"},
  {"data":"2026-12-20","emri":"Radiatori i ftohtë në një anë","teksti":"Radiatori nxehet","kendi":"këshillë","formati":"karusel","pamja":"grafikë","publiku":"klientët"},
- {"data":"2026-12-20","emri":"Kryje në App Store","teksti":"Kryje është në App Store 📱","kendi":"lajm i Kryje","formati":"foto","pamja":"ekran real","publiku":"klientët"},
- {"data":"2026-12-22","emri":"Saldator, punë reale në Fushë Kosovë","teksti":"Saldator","kendi":"punë reale","formati":"foto","pamja":"grafikë","publiku":"mjeshtrit"}
+ {"data":"2026-12-20","emri":"Kryje në App Store","teksti":"Kryje është në App Store 📱","kendi":"lajm i Kryje","formati":"foto","pamja":"ekran real","publiku":"klientët","tiktok":{"formati":"video"}},
+ {"data":"2026-12-22","emri":"Saldator, punë reale në Fushë Kosovë","teksti":"Saldator","kendi":"punë reale","formati":"foto","pamja":"grafikë","publiku":"mjeshtrit","tiktok":{"formati":"video","pamja":"animacion"}},
+ {"data":"2026-12-24","emri":"Nëna në videothirrje","teksti":"Si jeni, nënë","kendi":"diaspora","formati":"video","pamja":"AI","publiku":"diaspora"}
 ]
