@@ -45,8 +45,8 @@ STRATEGY.md "prompt për Canva") kërkon skenë AI, ktheje temën në karusel me
 
 ## S. STRATEGJIA KRYESORE: STRATEGY.md (Anton 17.12, mbi gjithçka në këtë skedar)
 Anton-i solli më 17.12 "Master prompt për strategjinë e postimeve" → **lexo të gjithë `STRATEGY.md` para çdo gjëje**.
-Ai ka përparësi mbi §P, §0 dhe §1 kur bien ndesh. Nga ky skedar mbeten: ritmi §00 (Hë, Më, Pre, Die, 19:00, 1 video
-në javë), draftet në Buffer (kurrë publikim direkt), rregullat e tekstit (pa ";", "mjeshtër", "zgjedh", "në Kosovë dhe
+Ai ka përparësi mbi §P, §0 dhe §1 kur bien ndesh. Nga ky skedar mbeten: ritmi §00 (Hë, Më, Pre, Die, 19:00, 3 video
+dhe 1 foto në javë), draftet në Buffer (kurrë publikim direkt), rregullat e tekstit (pa ";", "mjeshtër", "zgjedh", "në Kosovë dhe
 Shqipëri", pa pretendime pa provë), UTM-të, kanalet dhe pjesa teknike (§2–§4).
 Përmbledhja që duhet ndjekur:
 - **Ndihmo së pari.** Problemi real → pse ndodh → hapa të sigurt → kur duhet profesionist → Kryje vetëm kur mund të ndihmojë
@@ -203,9 +203,9 @@ Para çdo gjëje tjetër (pa Canva): `list_posts` në Buffer (org 6b1722016635bc
 1. Nëse sot s'është e hënë, e mërkurë, e premte ose e diel: **ndalo pa krijuar asgjë**, raporti një rresht:
    "Sot pushim. I radhës (dita, data) në 19:00."
 2. Nëse për sot ekziston tashmë një draft/postim: mos krijo të ri, raporto që pret aprovimin e Anton-it (id-të, tema).
-3. Përndryshe vazhdo. **Formati (Anton 14.12, korrigjim): VETËM NJË VIDEO NË JAVË** (e hënë–e diel), të gjitha
-   postimet e tjera foto 4:5. Numëro te Buffer videot e javës: nëse ka tashmë një video (e dalë, e planifikuar ose
-   draft), sot foto. Java 14–20.12: video = 15.12. Nga java tjetër: video te postimi i parë i javës, të tjerat foto.
+3. Përndryshe vazhdo. **Formati (Anton 24.12, zëvendëson "një video në javë" kudo në këtë skedar): 3 VIDEO DHE 1 FOTO NË JAVË.**
+   E hëna, e mërkura dhe e diela = video e shkurtër 9:16, e vizatuar (HTML/SVG, pa AI sipas §A), e njëjta video në IG, FB dhe
+   TikTok. E premtja = foto 4:5. Gjatësia dhe hapja sipas LEARNING.md §4. Kopertina kontrollohet me kit/check_cover.py kur ekziston.
 4. Tema sipas §P: një temë nga "Banka e temave sipas asaj që po ndodh tani", kurrë nga "Temat e përdorura tashmë". Para se të nisësh, një kërkim i shpejtë në lajme (rryma, ngrohja, moti, ndotja) për ta mbajtur temën aktuale.
 5. **Videot përzihen (Anton 14.12):** jo gjithmonë komedi. Ndërro stilin nga video në video: humor me thirrje direkte,
    emocion/diaspora, para/pas, mjeshtri në punë, si funksionon në 15 s. Mos përsërit stilin e videos së javës së kaluar.

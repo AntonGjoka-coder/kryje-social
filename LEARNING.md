@@ -199,6 +199,6 @@ Presin 48 orë: Nëna në videothirrje.
 3 postime radhazi dalin nën medianë. Një postim i vetëm s'e bën rregull. Krahaso vetëm brenda së njëjtës platformë.
 
 ### Ditari
-- **24.12.2026:** qëllimi u bë shpërndarja. U shtua modeli dhe tregu (220 video). M3 u dobësua nga videoja e nënës, M5 u forcua nga
+- **24.12.2026:** qëllimi u bë shpërndarja. Anton zgjodhi 3 video dhe 1 foto në javë. U shtua modeli dhe tregu (220 video). M3 u dobësua nga videoja e nënës, M5 u forcua nga
   "Saldator", M9 është i ri.
 - **22.12.2026:** versioni i parë, M1 deri M8 nga 15 postime.
