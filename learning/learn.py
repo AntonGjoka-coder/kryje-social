@@ -43,9 +43,8 @@ def collect(posts, tags):
         sent = datetime.fromisoformat(post["sentAt"].replace("Z", "+00:00"))
         text = post.get("text") or ""
         metrics = {m["type"]: m["value"] for m in post.get("metrics") or []}
-        # TikTok te Buffer herë pas here jep shikimet pa arritjen. Te ne të dyja janë pothuaj të njëjta.
-        if post["channelService"] == "tiktok" and not metrics.get("reach"):
-            metrics["reach"] = metrics.get("views", 0)
+        # TikTok i jep shikimet para arritjes. Shikimet s'e zëvendësojnë: "Saldator" pati 7954 shikime nga 937 njerëz.
+        no_reach = post["channelService"] == "tiktok" and not metrics.get("reach")
         # Story-t dhe ripostimet vijnë pa tekst dhe me arritje nën 30.
         if not text and metrics.get("reach", 0) < 30:
             continue
@@ -60,8 +59,8 @@ def collect(posts, tags):
         measured = datetime.fromisoformat(updated.replace("Z", "+00:00")) if updated else sent
         rows.append({
             "id": post["id"], "platforma": post["channelService"], "tag": tag, "sent": sent,
-            "gati": measured - sent >= MIN_AGE or (
-                measured - sent >= timedelta(hours=24) and datetime.now(timezone.utc) - sent >= MIN_AGE),
+            "gati": not no_reach and (measured - sent >= MIN_AGE or (
+                measured - sent >= timedelta(hours=24) and datetime.now(timezone.utc) - sent >= MIN_AGE)),
             **{m: metrics.get(m, 0) or 0 for m in METRICS},
         })
     return rows, untagged
