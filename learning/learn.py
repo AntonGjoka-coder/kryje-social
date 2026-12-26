@@ -43,10 +43,12 @@ def collect(posts, tags):
         sent = datetime.fromisoformat(post["sentAt"].replace("Z", "+00:00"))
         text = post.get("text") or ""
         metrics = {m["type"]: m["value"] for m in post.get("metrics") or []}
-        # TikTok i jep shikimet para arritjes. Shikimet s'e zëvendësojnë: "Saldator" pati 7954 shikime nga 937 njerëz.
-        no_reach = post["channelService"] == "tiktok" and not metrics.get("reach")
-        # Story-t dhe ripostimet vijnë pa tekst dhe me arritje nën 30.
-        if not text and metrics.get("reach", 0) < 30:
+        # TikTok e përditëson arritjen ditë pas shikimeve ("Saldator": 937 njerëz më 25.12, 7916 një ditë më vonë).
+        # Derisa arritja të afrohet me shikimet, ose të kalojë një javë, numri s'është i sigurt.
+        no_reach = (post["channelService"] == "tiktok" and datetime.now(timezone.utc) - sent < timedelta(days=7)
+                    and (metrics.get("reach") or 0) < 0.6 * (metrics.get("views") or 1))
+        # Story-t dhe ripostimet vijnë pa tekst dhe me arritje nën 60.
+        if not text and metrics.get("reach", 0) < 60:
             continue
         day = sent.astimezone(ZoneInfo("Europe/Belgrade")).strftime("%Y-%m-%d")
         tag = find_tag(tags, day, text)
