@@ -12,7 +12,7 @@ Rregullat e Anton-it dhe CONTENT-RESEARCH.md kanë përparësi mbi numrat.
 - **Videoja e nënës (24.12) arriti 1.442 në Instagram,** rekordi ynë atje, me shikim mesatar rreth 8,6 s. Facebook 239, TikTok vetëm 144 shikime.
 - **Urimi i Krishtlindjeve** ka ditën e parë të dobët: 273 në Instagram, 27 në Facebook, 19 shikime në TikTok.
 - **Çka kanë të përbashkët:** fjalia e parë e fut njeriun menjëherë brenda, tregohet një gjë e vetme dhe duket kujt t'ia dërgosh.
-- **Në treg shpërndahet më së shumti humori** (rreth 16 shpërndarje për 1000 shikime), pastaj vendet tona dhe familja. Videot për
+- **Në treg shpërndahet më së shumti humori** (rreth 40 shpërndarje për 1000 shikime, nga 18 video), pastaj vendet tona dhe familja. Videot për
   zanate shpërndahen më pak (2,2), por ato me çmim shihen më shumë.
 
 ## 2. Mësimet dhe sa të sigurt jemi
@@ -27,11 +27,14 @@ Rregullat e Anton-it dhe CONTENT-RESEARCH.md kanë përparësi mbi numrat.
 | M6 | Lajmi i vërtetë i Kryje shpërndahet në Instagram | App Store 11 shpërndarje, ChatGPT 6. Në FB dhe TikTok dobët | Mesatare në IG |
 | M7 | Videoja shkon më larg se fotoja | FB dhe IG sipas medianës, "Saldator" si video dhe si foto | Mesatare |
 | M8 | Diaspora mund të shpërthejë | FB 2.278 më 11.12, IG 1.442 më 24.12. Por 174 në IG më 11.12 | E ulët |
-| M9 | Humori është tema që dërgohet më së shumti | 220 video shqip, humori mbi 3 herë më shumë shpërndarje se mesatarja | Mesatare në treg, e patestuar te ne tani |
+| M9 | Humori është tema që dërgohet më së shumti | 265 video shqip, humori ka shumë më tepër shpërndarje se çdo temë tjetër. Vetëm 18 video, disa nga e njëjta llogari | Mesatare në treg, e patestuar te ne tani |
 
-## 3. Çka po shikohet tani në treg (TikTok, 24.12)
+## 3. Çka po shikohet tani në treg (TikTok, 26.12)
 
-Nga 16 faqe hashtag-ësh u mblodhën 391 video shqip. Modeli përdor 220 prej tyre, nga korriku e këndej.
+Nga faqet e hashtag-ëve u mblodhën deri tani 469 video shqip. Modeli përdor 265 prej tyre, nga korriku e këndej.
+- **E reja 26.12, siguresat:** një video "automati në kuadër nuk ju shpëton nga goditja elektrike" mori 16,7 mijë shikime dhe 73 shpërndarje brenda një dite, nga
+  një llogari me 95 ndjekës. Një fakt që befason e bën këshillën të dërgueshme. Kjo e forcon temën e 27.12.
+- **E reja 26.12, shtëpia dhe trashëgimia:** "Letra e mërgimtarit" për shtëpinë e përbashkët, 132,7 mijë shikime dhe 1.435 shpërndarje. Temë e ndjeshme, vetëm me aprovimin e Anton-it.
 - **Mërgimtari dhe paraja:** "Shpija e mërgimtarit, 357 euro nata", 82,7 mijë shikime dhe 1.803 shpërndarje në një ditë. Llogaria ka 10,5 mijë ndjekës.
 - **Malli në pak sekonda:** pamje nga Podujeva, 7 s, pyetja "a ju ka marrë malli?", 26 mijë shikime me 721 ndjekës.
 - **Humor për gjërat që i paguajmë të gjithë:** skeç për faturën e rrymës, 66 mijë shikime brenda ditës.
@@ -69,20 +72,20 @@ Tregu mblidhet nga faqet e hashtag-ëve, ku dalin kryesisht videot që kanë ecu
 Tema e videove të huaja njihet nga fjalët e tekstit, jo nga pamja.
 
 <!-- MODEL:START -->
-Përditësuar: 26.12.2026 08:20. Mësuar nga 47 publikime tona dhe 220 video shqip të të tjerëve.
+Përditësuar: 26.12.2026 18:56. Mësuar nga 47 publikime tona dhe 265 video shqip të të tjerëve.
 
 ### Çka të postojmë, sipas modelit
 
 | # | Ideja | Si | IG | TikTok | FB | Gjithsej |
 |---|---|---|---|---|---|---|
-| 1 | Babai dhe mjeshtri "nesër vij", pjesa 2 | 9 deri 15 s, e vizatuar, një shaka e vetme me kthesë në fund. Kurrë nuk tallemi me mjeshtrin. Dërgoja atij që e bën vetë. | 860 | 1260 | 220 | 2350 |
-| 2 | Natën e festës: mysafirët te dera, siguresa bie | 8 deri 12 s, e vizatuar. Errësira bie në sekondën e parë. Këshilla e sigurisë vetëm me burim zyrtar. | 550 | 810 | 220 | 1580 |
-| 3 | Para se të ikësh: çka mbetet pa u rregulluar te prindërit | Dialog i shkurtër si te nëna: fjalia e parë pa hyrje, problemi duket me sy para sekondës 5, shtëpia e rregulluar në fund. | 370 | 710 | 490 | 1570 |
-| 4 | Shtëpia që rri mbyllur gjithë vitin | 12 deri 20 s. Çelësi hyn në derë pas një viti dhe shihet çka ka ndodhur ndërkohë. Shifra vetëm me burim. Dërgoja atij që e ka shtëpinë mbyllur. | 300 | 590 | 490 | 1380 |
-| 5 | Puna e ditës: një kërkesë reale me çmim | 8 deri 10 s, e vizatuar. Zanati si pyetje, puna, komuna, buxheti dhe afati në pamjen e parë. Teksti: Njeh një … ? Dërgoja. Video edhe në IG dhe FB. | 200 | 780 | 250 | 1230 |
-| 6 | Sa do ta paguaje këtë punë? A apo B | Një punë reale e hapur dhe dy shuma në pamje. Pyetja brenda videos, përgjigjja te komentet. Asnjë çmim i shpikur. | 200 | 780 | 250 | 1230 |
-| 7 | Një mjeshtër i vërtetë dhe zanati i tij | 15 deri 30 s të filmuara me telefon te puna, me lejen e tij. Duart dhe rezultati në sekondën e parë. | 200 | 620 | 250 | 1070 |
-| 8 | Këshillë dimri në karusel | Vetëm nëse fillon si situatë. Deri në 12 fjalë për faqe. | 200 | 340 | 86 | 630 |
+| 1 | Babai dhe mjeshtri "nesër vij", pjesa 2 | 9 deri 15 s, e vizatuar, një shaka e vetme me kthesë në fund. Kurrë nuk tallemi me mjeshtrin. Dërgoja atij që e bën vetë. | 1040 | 1530 | 220 | 2790 |
+| 2 | Para se të ikësh: çka mbetet pa u rregulluar te prindërit | Dialog i shkurtër si te nëna: fjalia e parë pa hyrje, problemi duket me sy para sekondës 5, shtëpia e rregulluar në fund. | 330 | 630 | 490 | 1450 |
+| 3 | Natën e festës: mysafirët te dera, siguresa bie | 8 deri 12 s, e vizatuar. Errësira bie në sekondën e parë, pastaj fakti që befason: siguresa e mbron kabllon, jo ty. Verifikoje me burim zyrtar para draftit. Dërgoja atij që e ngre siguresën tri herë. | 490 | 720 | 220 | 1430 |
+| 4 | Shtëpia që rri mbyllur gjithë vitin | 12 deri 20 s. Çelësi hyn në derë pas një viti dhe shihet çka ka ndodhur ndërkohë. Shifra vetëm me burim. Dërgoja atij që e ka shtëpinë mbyllur. | 310 | 610 | 490 | 1410 |
+| 5 | Puna e ditës: një kërkesë reale me çmim | 8 deri 10 s, e vizatuar. Zanati si pyetje, puna, komuna, buxheti dhe afati në pamjen e parë. Teksti: Njeh një … ? Dërgoja. Video edhe në IG dhe FB. | 190 | 760 | 250 | 1190 |
+| 6 | Sa do ta paguaje këtë punë? A apo B | Një punë reale e hapur dhe dy shuma në pamje. Pyetja brenda videos, përgjigjja te komentet. Asnjë çmim i shpikur. | 190 | 760 | 250 | 1190 |
+| 7 | Një mjeshtër i vërtetë dhe zanati i tij | 15 deri 30 s të filmuara me telefon te puna, me lejen e tij. Duart dhe rezultati në sekondën e parë. | 190 | 590 | 250 | 1020 |
+| 8 | Këshillë dimri në karusel | Vetëm nëse fillon si situatë. Deri në 12 fjalë për faqe. | 190 | 330 | 86 | 600 |
 
 Numrat janë arritja e pritur, jo premtim. Rezultati i vërtetë ka rënë 8 nga 10 herë brenda këtij brezi: IG nga 0.2 deri 2.5 herë parashikimi, TikTok nga 0.4 deri 2.2 herë parashikimi, FB nga 0.3 deri 1.7 herë parashikimi.
 
@@ -93,26 +96,26 @@ Numrat janë arritja e pritur, jo premtim. Rezultati i vërtetë ka rënë 8 nga
 | Postimet tona, IG | 16 | 0.16 | 2.0 herë |
 | Postimet tona, TikTok | 15 | -0.55 | 1.4 herë |
 | Postimet tona, FB | 16 | 0.53 | 1.4 herë |
-| Tregu, shikimet | 220 | 0.57 (vetëm nga ndjekësit: 0.55) | 3.3 herë |
-| Tregu, shpërndarjet | 220 | 0.42 (vetëm nga ndjekësit: 0.17) | 1.7 herë |
+| Tregu, shikimet | 265 | 0.56 (vetëm nga ndjekësit: 0.53) | 3.3 herë |
+| Tregu, shpërndarjet | 265 | 0.38 (vetëm nga ndjekësit: 0.11) | 1.8 herë |
 
 ### Cilat tema shpërndahen më shumë në treg
 
 | Tema | Video | Shpërndarje për 1000 shikime (mediana) | Shikime (mediana) |
 |---|---|---|---|
-| humor | 12 | 16.1 | 208850 |
-| vende | 29 | 9.0 | 99000 |
-| familje | 20 | 5.5 | 73450 |
-| tjeter | 44 | 5.8 | 142400 |
-| diaspora | 34 | 4.5 | 81800 |
-| lajme | 3 | 3.3 | 70000 |
-| zanat | 78 | 2.2 | 16350 |
+| humor | 18 | 40.2 | 155300 |
+| vende | 32 | 9.1 | 90150 |
+| lajme | 4 | 8.3 | 116500 |
+| familje | 29 | 5.4 | 85700 |
+| diaspora | 43 | 4.8 | 77700 |
+| tjeter | 55 | 5.7 | 118200 |
+| zanat | 84 | 2.1 | 12550 |
 <!-- MODEL:END -->
 
 ## 6. Numrat tanë (i shkruan `learning/learn.py`, mos i ndrysho me dorë)
 
 <!-- AUTO:START -->
-Përditësuar: 26.12.2026 08:20. 47 publikime të matura. Të rejat (metrika nën 48 orë) presin.
+Përditësuar: 26.12.2026 18:56. 47 publikime të matura. Të rejat (metrika nën 48 orë) presin.
 
 ### Platformat
 | Platforma | Postime | Arritja (mediana) | Shpërndarje | Ruajtje | Komente | Ndjekës të rinj | Klikime |
@@ -199,7 +202,7 @@ Presin 48 orë: Gëzuar Krishtlindjet, Nëna në videothirrje, Tani në iPhone d
 
 ### Ditari
 - **26.12.2026:** korrigjimi i 25.12 ishte i gabuar. Arritja 937 e "Saldator" ishte numër i papërditësuar nga TikTok, sot është 7.916. M5 kthehet
-  në "mesatare". `learn.py` e pret arritjen e TikTok-ut derisa të afrohet me shikimet. Tregu s'u lexua: shfletuesi s'arrihej.
+  në "mesatare". `learn.py` e pret arritjen e TikTok-ut derisa të afrohet me shikimet. Tregu u lexua në mbrëmje, 45 video të reja.
 - **25.12.2026:** korrigjim. Më 24.12 shikimet e "Saldator" u numëruan si njerëz. Arritja e vërtetë është 937, jo 6.632, ndaj M5 u ul dhe
   "Puna e ditës" ra nga vendi 5 në 6. `learn.py` tani e pret arritjen e TikTok-ut dhe s'e zëvendëson me shikime. Tregu s'u lexua: shfletuesi s'arrihej.
 - **24.12.2026:** qëllimi u bë shpërndarja. Anton zgjodhi 3 video dhe 1 foto në javë. U shtua modeli dhe tregu (220 video). M3 u dobësua nga videoja e nënës, M5 u forcua nga
