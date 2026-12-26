@@ -55,6 +55,8 @@ def collect(posts, tags):
         if tag is None:
             untagged.append(f'{day} {post["channelService"]}: {text[:60]!r}')
             continue
+        if tag.get("hiq"):
+            continue
         # "tiktok": {...} te etiketa = i njëjti postim, por me format tjetër në TikTok (p.sh. foto te IG, video te TikTok).
         tag = {**tag, **tag.get(post["channelService"], {})}
         updated = post.get("metricsUpdatedAt")

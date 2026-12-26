@@ -81,9 +81,8 @@ Përditësuar: 26.12.2026 08:20. Mësuar nga 47 publikime tona dhe 220 video shq
 | 4 | Shtëpia që rri mbyllur gjithë vitin | 12 deri 20 s. Çelësi hyn në derë pas një viti dhe shihet çka ka ndodhur ndërkohë. Shifra vetëm me burim. Dërgoja atij që e ka shtëpinë mbyllur. | 300 | 590 | 490 | 1380 |
 | 5 | Puna e ditës: një kërkesë reale me çmim | 8 deri 10 s, e vizatuar. Zanati si pyetje, puna, komuna, buxheti dhe afati në pamjen e parë. Teksti: Njeh një … ? Dërgoja. Video edhe në IG dhe FB. | 200 | 780 | 250 | 1230 |
 | 6 | Sa do ta paguaje këtë punë? A apo B | Një punë reale e hapur dhe dy shuma në pamje. Pyetja brenda videos, përgjigjja te komentet. Asnjë çmim i shpikur. | 200 | 780 | 250 | 1230 |
-| 7 | Tani në iPhone dhe Android | E planifikuar për 25.12. Pamja e dyqaneve dhe lidhja. | 360 | 620 | 180 | 1170 |
-| 8 | Një mjeshtër i vërtetë dhe zanati i tij | 15 deri 30 s të filmuara me telefon te puna, me lejen e tij. Duart dhe rezultati në sekondën e parë. | 200 | 620 | 250 | 1070 |
-| 9 | Këshillë dimri në karusel | Vetëm nëse fillon si situatë. Deri në 12 fjalë për faqe. | 200 | 340 | 86 | 630 |
+| 7 | Një mjeshtër i vërtetë dhe zanati i tij | 15 deri 30 s të filmuara me telefon te puna, me lejen e tij. Duart dhe rezultati në sekondën e parë. | 200 | 620 | 250 | 1070 |
+| 8 | Këshillë dimri në karusel | Vetëm nëse fillon si situatë. Deri në 12 fjalë për faqe. | 200 | 340 | 86 | 630 |
 
 Numrat janë arritja e pritur, jo premtim. Rezultati i vërtetë ka rënë 8 nga 10 herë brenda këtij brezi: IG nga 0.2 deri 2.5 herë parashikimi, TikTok nga 0.4 deri 2.2 herë parashikimi, FB nga 0.3 deri 1.7 herë parashikimi.
 
@@ -178,7 +177,7 @@ Mediana e arritjes, në kllapa numri i postimeve. Nën 3 postime s'nxirret përf
 | klientët | 516 (11) | 523 (10) | 249 (11) |
 | mjeshtrit | 158 (4) | 728 (4) | 182 (4) |
 
-Presin 48 orë: Gëzuar Krishtlindjet, Nëna në videothirrje, Tani në iPhone dhe Android, iPhone dhe Android, publikimi i dytë.
+Presin 48 orë: Gëzuar Krishtlindjet, Nëna në videothirrje, Tani në iPhone dhe Android.
 <!-- AUTO:END -->
 
 ## 7. Si mëson vetë, çdo ditë
