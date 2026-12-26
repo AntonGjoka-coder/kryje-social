@@ -148,7 +148,7 @@ për festa, gjeje shtëpinë gati" + nëna (11.12), tubi i ngrirë (07.12), mjes
   djali sheh avullin e frymës) + siguria e oxhakut dhe e monoksidit (tema 3).
 - **E mërkurë 23.12 (foto):** "Shkruj privat", komentet e grupeve (tema 7).
 - **E premte 25.12 (foto):** smogu dhe shtëpia (tema 5): kur ta ajrosësh, dritaret që fusin tym dhe ftohtë.
-- **E diel 27.12 (foto):** para Vitit të Ri, 3 gjëra që prishen pikërisht natën e festës (tema 8).
+- **E diel 27.12: ANULUAR (Anton 26.12, shih §00 pika 0).** Ideja e vjetër, foto: para Vitit të Ri, 3 gjëra që prishen pikërisht natën e festës (tema 8).
 Pas 27.12: zgjedh nga banka sipas rregullave, pasi kontrollon lajmet e ditës. Video: 1 në javë, te postimi i parë i javës.
 
 ### Emocioni: njerëzit pas problemit (Anton 16.12: "fut edhe emocione, p.sh. një grua e vetme në shtëpi")
@@ -200,6 +200,9 @@ dhe e shtuna janë pushim. Arsyeja (kërkimi 16.12): kalimi prej 1–2 në 3–5
 (Buffer), javët pa pauza japin shumë më tepër angazhim, dhe postimi ynë më i mirë në IG doli në 19:30 (arritja 561
 kundrejt 100–326 në mesditë). Anton-i ka kohë ta aprovojë draftin para 19:00. U përgjigjemi komenteve në orën e parë.
 Para çdo gjëje tjetër (pa Canva): `list_posts` në Buffer (org 6b1722016635bc1e2683e7b7) për tre kanalet.
+0. **PËRJASHTIM VETËM PËR TË DIELËN 27.12.2026 (Anton 26.12: "jo neser mos posto"):** nëse sot është 27.12.2026, **ndalo pa krijuar
+   asnjë draft ose postim**, raporti një rresht: "Sot pa postim, sipas kërkesës tënde. I radhës e hëna 28.12 në 19:00."
+   Nga 28.12 ritmi vazhdon si më poshtë. Pas 27.12 ky rresht s'vlen më dhe mund të hiqet.
 1. Nëse sot s'është e hënë, e mërkurë, e premte ose e diel: **ndalo pa krijuar asgjë**, raporti një rresht:
    "Sot pushim. I radhës (dita, data) në 19:00."
 2. Nëse për sot ekziston tashmë një draft/postim: mos krijo të ri, raporto që pret aprovimin e Anton-it (id-të, tema).

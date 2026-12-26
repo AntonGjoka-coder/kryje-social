@@ -33,12 +33,18 @@ Rregullat e Anton-it dhe CONTENT-RESEARCH.md kanë përparësi mbi numrat.
 
 Nga faqet e hashtag-ëve u mblodhën deri tani 469 video shqip. Modeli përdor 265 prej tyre, nga korriku e këndej.
 - **E reja 26.12, siguresat:** një video "automati në kuadër nuk ju shpëton nga goditja elektrike" mori 16,7 mijë shikime dhe 73 shpërndarje brenda një dite, nga
-  një llogari me 95 ndjekës. Një fakt që befason e bën këshillën të dërgueshme. Kjo e forcon temën e 27.12.
+  një llogari me 95 ndjekës. Një fakt që befason e bën këshillën të dërgueshme. Kjo e forcon temën "Natën e festës", që mbetet te idetë (27.12 s'postohet, Anton 26.12).
 - **E reja 26.12, shtëpia dhe trashëgimia:** "Letra e mërgimtarit" për shtëpinë e përbashkët, 132,7 mijë shikime dhe 1.435 shpërndarje. Temë e ndjeshme, vetëm me aprovimin e Anton-it.
 - **Mërgimtari dhe paraja:** "Shpija e mërgimtarit, 357 euro nata", 82,7 mijë shikime dhe 1.803 shpërndarje në një ditë. Llogaria ka 10,5 mijë ndjekës.
 - **Malli në pak sekonda:** pamje nga Podujeva, 7 s, pyetja "a ju ka marrë malli?", 26 mijë shikime me 721 ndjekës.
 - **Humor për gjërat që i paguajmë të gjithë:** skeç për faturën e rrymës, 66 mijë shikime brenda ditës.
 - **Mjeshtri si njeri:** historia e një mjeshtri që rregullon televizorë 40 vjet, 543 mijë shikime (dhjetor 2025).
+- **Instagrami, pamje publike 26.12** (pa hyrje në llogari, pa data dhe pa shpërndarje, ndaj s'hyn te modeli):
+  - Skeçi shqip me një firmë ndërtimi brenda tregimit ka 2,1 milionë shikime, berberi që vonohet 95,7 mijë. Zanati shihet kur është pjesë e shakasë.
+  - Njoftimet "kemi elektricist, hidraulik, 24/7" kanë nga 300 deri 18 mijë. Elektricisti në stuhi del te tri media me 31 deri 45 mijë.
+  - Platforma të ngjashme në Shqipëri flasin me "qindra profesionistë, për 2 minuta". Ne s'e themi këtë, dallimi ynë është çmimi dhe afati i qartë.
+  - Shikimet mund të jenë edhe me pagesë, dhe faqja i zgjedh vetë videot. Merre si shenjë, jo si provë.
+- **Facebook-u** kërkon hyrje në llogari për postimet e të tjerëve, ndaj s'lexohet.
 - **Dritat e festave** në Prishtinë dhe Tiranë shihen shumë, por s'kanë lidhje me Kryje. S'i ndjekim.
 
 **Çka thonë platformat:** Instagrami përmend kohën e shikimit, pëlqimet dhe dërgimet
@@ -193,6 +199,8 @@ Presin 48 orë: Gëzuar Krishtlindjet, Nëna në videothirrje, Tani në iPhone d
    në çdo faqe tjetër `eval(localStorage.getItem('kryjeMarket'));kryjeMbledh()`, në fund `kryjeRreshtat()`. Shto te
    `market.csv` vetëm id të reja (6 shifrat e fundit), të vjetra të paktën 2 ditë. Kur shfletuesi s'arrihet ose TikTok kërkon verifikim,
    kaloje hapin dhe thuaje te raporti.
+   Një herë në javë shiko edhe `instagram.com/explore/tags/…` (humorshqip, mjeshter, elektricist, mergimtaret): hapen pa hyrje, por
+   pa data, ndaj shkruaj vetëm shenja te §3. Facebook-u kërkon hyrje, kaloje.
 3. **Modeli:** `python3 learning/model.py` (kërkon numpy). Parashikimet ruhen te `predictions.csv` dhe krahasohen vetë me rezultatin.
 4. **Idetë:** hiq nga `ideas.json` ato që dolën dhe shto 1 deri 3 të reja nga hulumtimi i ditës.
 5. Commit dhe push. Raporti: çka ndryshoi, ideja e parë për postimin e radhës dhe si bëhet.
@@ -201,6 +209,7 @@ Presin 48 orë: Gëzuar Krishtlindjet, Nëna në videothirrje, Tani në iPhone d
 3 postime radhazi dalin nën medianë. Një postim i vetëm s'e bën rregull. Krahaso vetëm brenda së njëjtës platformë.
 
 ### Ditari
+- **26.12.2026, mbrëmja:** u pa Instagrami publik, humori me zanat brenda e forcon testin T2. Facebook-u s'hapet pa hyrje. 27.12 pa postim.
 - **26.12.2026:** korrigjimi i 25.12 ishte i gabuar. Arritja 937 e "Saldator" ishte numër i papërditësuar nga TikTok, sot është 7.916. M5 kthehet
   në "mesatare". `learn.py` e pret arritjen e TikTok-ut derisa të afrohet me shikimet. Tregu u lexua në mbrëmje, 45 video të reja.
 - **25.12.2026:** korrigjim. Më 24.12 shikimet e "Saldator" u numëruan si njerëz. Arritja e vërtetë është 937, jo 6.632, ndaj M5 u ul dhe
