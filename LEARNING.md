@@ -68,6 +68,7 @@ Nga dhjetori 2026 videoja realiste me AI pa etiketë s'rekomandohet në Instagra
 4. **Detaje konkrete:** vendi, çmimi, afati, vetëm nga një kërkesë reale dhe pa emrin e klientit.
 5. **Kush ia dërgon kujt:** shkruaje para se ta bësh. "Njeh një …? Dërgoja". Kurrë "Tagoje".
 6. **Video në të tri platformat,** jo foto në IG dhe FB kur në TikTok del video. Kopertina e qartë (kit/check_cover.py).
+   Personazhet e vizatuara janë njerëz të thjeshtë, kurrë maskota (Anton 27.12).
 7. **Kryje në fund:** posto falas, oferta me çmim dhe afat, ti zgjedh.
 8. **Një në katër postime është test** i një ideje ku modeli di pak. Ndërron vetëm një gjë.
 

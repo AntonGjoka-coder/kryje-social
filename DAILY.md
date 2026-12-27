@@ -27,6 +27,8 @@ tregimit: rregullat e Anton-it dhe CONTENT-RESEARCH.md kanë përparësi.
 ## A. PA PAMJE AI (Anton 17.12, mbi gjithçka në këtë skedar dhe te STRATEGY.md)
 Anton-i (17.12): "a s'mundemi me i ik publikimit AI content?" → **asnjë pamje ose zë i krijuar me AI** në postime.
 Ndalohen: Canva `generate-image`, `create-video` (h3max/seedance), zëri AI, `kit/ai_reel.py`, foto/video AI si sfond.
+**PA MASKOTË (Anton 27.12: "maskoten nuk do ta shfaqim dhe sdo ta perdorim"):** maskota e Kryje s'del në asnjë postim, video, kopertinë ose
+vizatim. Mos përdor `media/maskota-maskota-ref.png` as videot `…-krishtlindjet-maskota-…`. Në videot e vizatuara personazhet janë njerëz të thjeshtë.
 Hapat §2 dhe §3.1–3.2 më poshtë s'vlejnë më (mbeten vetëm si histori). `isAiGenerated` s'nevojitet më.
 Pamja e çdo postimi zgjidhet me këtë radhë:
 1. **Foto/video reale** që Anton-i ose mjeshtrit i dërgojnë (para/pas, defekti, duart në punë, 10–20 s). Vendosen te
