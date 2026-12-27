@@ -14,5 +14,7 @@
  {"emri":"Një mjeshtër i vërtetë dhe zanati i tij","kendi":"punë reale","formati":"video","tema":"zanat","cmim":false,"publiku":"mjeshtrit",
   "si":"15 deri 30 s të filmuara me telefon te puna, me lejen e tij. Duart dhe rezultati në sekondën e parë."},
  {"emri":"Këshillë dimri në karusel","kendi":"këshillë","formati":"karusel","tema":"zanat","cmim":false,"publiku":"klientët",
-  "si":"Vetëm nëse fillon si situatë. Deri në 12 fjalë për faqe."}
+  "si":"Vetëm nëse fillon si situatë. Deri në 12 fjalë për faqe."},
+ {"emri":"\"Është punë pesë minuta\"","kendi":"situatë e njohur","formati":"video","tema":"humor","cmim":false,"publiku":"mjeshtrit",
+  "si":"9 deri 12 s, e vizatuar. Klienti thotë 'pesë minuta punë', ora në mur ecën dhe lista rritet. Shakaja është me klientin, kurrë me mjeshtrin. Fundi: shkruaje krejt punën te kërkesa. Dërgoja një mjeshtri."}
 ]
