@@ -48,7 +48,7 @@ def collect(posts, tags):
         no_reach = (post["channelService"] == "tiktok" and datetime.now(timezone.utc) - sent < timedelta(days=7)
                     and (metrics.get("reach") or 0) < 0.6 * (metrics.get("views") or 1))
         # Story-t dhe ripostimet vijnë pa tekst dhe me arritje nën 60.
-        if not text and metrics.get("reach", 0) < 60:
+        if not text and (metrics.get("reach", 0) < 60 or "shares" not in metrics):  # story pa tekst
             continue
         day = sent.astimezone(ZoneInfo("Europe/Belgrade")).strftime("%Y-%m-%d")
         tag = find_tag(tags, day, text)

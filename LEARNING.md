@@ -4,17 +4,19 @@
 Modeli mëson çdo ditë nga postimet tona dhe nga videot shqip të të tjerëve në TikTok. Pastaj i renditë idetë.
 Rregullat e Anton-it dhe CONTENT-RESEARCH.md kanë përparësi mbi numrat.
 
-## 1. Përgjigjja e shkurtër (28.12.2026)
+## 1. Përgjigjja e shkurtër (29.12.2026)
 
-- **"Saldator" (22.12) arriti 8.546 njerëz në TikTok,** me 9.060 shikime, 47 reagime dhe 14 shpërndarje. Është rekordi ynë i TikTok-ut, 5 herë mbi
+- **"Nesër vij", pjesa 2 (28.12), vetëm rreth 5 orët e para:** 700 njerëz në Facebook, ku mediana jonë është 238 dhe modeli priste 200. Instagram 155 me
+  shikim mesatar 8 s, TikTok 286 shikime me 5,6 s. Ende 0 shpërndarje, ndaj testi T2 s'ka fituar. Numrat maturohen më 30.12 në mbrëmje.
+- **"Saldator" (22.12) arriti 8.838 njerëz në TikTok,** me 9.158 shikime, 47 reagime dhe 14 shpërndarje. Është rekordi ynë i TikTok-ut, 5 herë mbi
   "Nesër vij" (1.501).
 - **I njëjti postim si foto dështoi:** arriti 46 në Instagram dhe 82 në Facebook.
 - **Videoja e nënës (24.12) mbylli 48 orët me 1.448 në Instagram,** rekordi ynë atje, me shikim mesatar 8,3 s. Facebook 242, TikTok vetëm 128.
   U dërgua vetëm 2 herë: e shikuan, por s'ua dërguan të tjerëve.
 - **Urimi i Krishtlindjeve** mbylli i dobët: 293 në Instagram, 33 në Facebook, 16 në TikTok.
-- **Aplikacioni në dy dyqanet (26.12)** pas 48 orësh: 335 në Instagram me 5 shpërndarje, 63 në Facebook, 120 shikime në TikTok. I njëjti lajm më 20.12 mori 895 në Instagram.
+- **Aplikacioni në dy dyqanet (26.12)** pas 48 orësh: 335 në Instagram me 5 shpërndarje, 63 në Facebook, 117 në TikTok. I njëjti lajm më 20.12 mori 895 në Instagram.
   Lajmi i dytë i njëjtë shkon më pak larg.
-- **Krahasimi i parë i modelit:** për Instagramin priste 360, doli 335. Për Facebook-un priste 179, doli 63. TikTok-u ende pret.
+- **Krahasimi i parë i modelit:** për Instagramin priste 360, doli 335. Për Facebook-un priste 179, doli 63. TikTok-u u matur më 29.12: 117 njerëz.
 - **Çka kanë të përbashkët:** fjalia e parë e fut njeriun menjëherë brenda, tregohet një gjë e vetme dhe duket kujt t'ia dërgosh.
 - **Në treg shpërndahet më së shumti humori** (rreth 27 shpërndarje për 1000 shikime, nga 24 video, dhe 46 kur zgjat deri 15 s), pastaj vendet tona dhe familja. Videot për
   zanate shpërndahen më pak (2,2), por ato me çmim shihen më shumë.
@@ -70,7 +72,8 @@ Nga dhjetori 2026 videoja realiste me AI pa etiketë s'rekomandohet në Instagra
 4. **Detaje konkrete:** vendi, çmimi, afati, vetëm nga një kërkesë reale dhe pa emrin e klientit.
 5. **Kush ia dërgon kujt:** shkruaje para se ta bësh. "Njeh një …? Dërgoja". Kurrë "Tagoje".
 6. **Video në të tri platformat,** jo foto në IG dhe FB kur në TikTok del video. Kopertina e qartë (kit/check_cover.py).
-   Personazhet e vizatuara janë njerëz të thjeshtë, kurrë maskota (Anton 27.12).
+   Kurrë maskota (Anton 27.12). Figurat e sheshta me kod dhe zërin e sintetizuar i refuzoi (Anton 28.12: "zëri keq dhe vizatimi"): për humor me njerëz
+   përdor pamje realiste nga Canva, pa zë, me tekst dhe muzikë, dhe me etiketën AI.
 7. **Kryje në fund:** posto falas, oferta me çmim dhe afat, ti zgjedh.
 8. **Një në katër postime është test** i një ideje ku modeli di pak. Ndërron vetëm një gjë.
 
@@ -78,7 +81,7 @@ Nga dhjetori 2026 videoja realiste me AI pa etiketë s'rekomandohet në Instagra
 | Testi | Si | Kur fiton |
 |---|---|---|
 | T1 Puna reale si video kudo | E njëjta video 8 deri 10 s në IG, FB dhe TikTok | IG mbi 490 dhe TikTok mbi 1.000 në 2 nga 3 |
-| T2 Humor i vizatuar | "Nesër vij", pjesa 2 | 10 ose më shumë shpërndarje |
+| T2 Humor me dy veta (doli 28.12, me njerëz që duken realë) | "Nesër vij", pjesa 2 | 10 ose më shumë shpërndarje |
 | T3 Diaspora dhe malli | "Shtëpia që rri mbyllur" ose "Para se të ikësh" | IG mbi 800 ose FB mbi 500 |
 | T4 Pyetje me dy zgjedhje | "A apo B?" brenda videos | 3 ose më shumë komente |
 
@@ -89,30 +92,29 @@ Tregu mblidhet nga faqet e hashtag-ëve, ku dalin kryesisht videot që kanë ecu
 Tema e videove të huaja njihet nga fjalët e tekstit, jo nga pamja.
 
 <!-- MODEL:START -->
-Përditësuar: 28.12.2026 08:19. Mësuar nga 55 publikime tona dhe 297 video shqip të të tjerëve.
+Përditësuar: 29.12.2026 08:20. Mësuar nga 56 publikime tona dhe 297 video shqip të të tjerëve.
 
 ### Çka të postojmë, sipas modelit
 
 | # | Ideja | Si | IG | TikTok | FB | Gjithsej |
 |---|---|---|---|---|---|---|
-| 1 | Babai dhe mjeshtri "nesër vij", pjesa 2 | 9 deri 13 s, e vizatuar, dy veta dhe një fjali, kthesa në 3 sekondat e fundit. Kurrë nuk tallemi me mjeshtrin. Dërgoja atij që e bën vetë. | 980 | 1220 | 200 | 2400 |
-| 2 | "Është punë pesë minuta" | 9 deri 12 s, e vizatuar. Klienti thotë 'pesë minuta punë', ora në mur ecën dhe lista rritet. Shakaja është me klientin, kurrë me mjeshtrin. Fundi: shkruaje krejt punën te kërkesa. Dërgoja një mjeshtri. | 980 | 1220 | 200 | 2400 |
-| 3 | Natën e festës: mysafirët te dera, siguresa bie | 8 deri 12 s, e vizatuar. Errësira bie në sekondën e parë, pastaj fakti që befason: siguresa e mbron kabllon, jo ty. Verifikoje me burim zyrtar para draftit. Dërgoja atij që e ngre siguresën tri herë. | 490 | 610 | 200 | 1310 |
-| 4 | Shtëpia që rri mbyllur gjithë vitin | 12 deri 20 s. Çelësi hyn në derë pas një viti dhe shihet çka ka ndodhur ndërkohë. Shifra vetëm me burim. Dërgoja atij që e ka shtëpinë mbyllur. | 460 | 380 | 380 | 1220 |
-| 5 | Para se të ikësh: çka mbetet pa u rregulluar te prindërit | Dialog i shkurtër si te nëna: fjalia e parë pa hyrje, problemi duket me sy para sekondës 5, shtëpia e rregulluar në fund. | 460 | 380 | 380 | 1220 |
-| 6 | Puna e ditës: një kërkesë reale me çmim | 8 deri 10 s, e vizatuar. Zanati si pyetje, puna, komuna, buxheti dhe afati në pamjen e parë. Teksti: Njeh një … ? Dërgoja. Video edhe në IG dhe FB. | 200 | 640 | 220 | 1060 |
-| 7 | Sa do ta paguaje këtë punë? A apo B | Një punë reale e hapur dhe dy shuma në pamje. Pyetja brenda videos, përgjigjja te komentet. Asnjë çmim i shpikur. | 200 | 640 | 220 | 1060 |
-| 8 | Një mjeshtër i vërtetë dhe zanati i tij | 15 deri 30 s të filmuara me telefon te puna, me lejen e tij. Duart dhe rezultati në sekondën e parë. | 200 | 510 | 220 | 930 |
-| 9 | Këshillë dimri në karusel | Vetëm nëse fillon si situatë. Deri në 12 fjalë për faqe. | 190 | 310 | 85 | 580 |
+| 1 | "Është punë pesë minuta" | 9 deri 12 s, me njerëz që duken realë (Canva, si videoja e 28.12), pa zë, me tekst. Klienti thotë 'pesë minuta punë', ora në mur ecën dhe lista rritet. Shakaja është me klientin, kurrë me mjeshtrin. Fundi: shkruaje krejt punën te kërkesa. Dërgoja një mjeshtri. | 980 | 1180 | 200 | 2360 |
+| 2 | Natën e festës: mysafirët te dera, siguresa bie | 8 deri 12 s, me njerëz që duken realë (Canva, si videoja e 28.12), pa zë, me tekst. Errësira bie në sekondën e parë, pastaj fakti që befason: siguresa e mbron kabllon, jo ty. Verifikoje me burim zyrtar para draftit. Dërgoja atij që e ngre siguresën tri herë. | 490 | 590 | 200 | 1290 |
+| 3 | Shtëpia që rri mbyllur gjithë vitin | 12 deri 20 s. Çelësi hyn në derë pas një viti dhe shihet çka ka ndodhur ndërkohë. Shifra vetëm me burim. Dërgoja atij që e ka shtëpinë mbyllur. | 460 | 370 | 380 | 1200 |
+| 4 | Para se të ikësh: çka mbetet pa u rregulluar te prindërit | Dialog i shkurtër si te nëna: fjalia e parë pa hyrje, problemi duket me sy para sekondës 5, shtëpia e rregulluar në fund. | 460 | 370 | 380 | 1200 |
+| 5 | Puna e ditës: një kërkesë reale me çmim | 8 deri 10 s, e vizatuar. Zanati si pyetje, puna, komuna, buxheti dhe afati në pamjen e parë. Teksti: Njeh një … ? Dërgoja. Video edhe në IG dhe FB. | 200 | 620 | 220 | 1040 |
+| 6 | Sa do ta paguaje këtë punë? A apo B | Një punë reale e hapur dhe dy shuma në pamje. Pyetja brenda videos, përgjigjja te komentet. Asnjë çmim i shpikur. | 200 | 620 | 220 | 1040 |
+| 7 | Një mjeshtër i vërtetë dhe zanati i tij | 15 deri 30 s të filmuara me telefon te puna, me lejen e tij. Duart dhe rezultati në sekondën e parë. | 200 | 490 | 220 | 910 |
+| 8 | Këshillë dimri në karusel | Vetëm nëse fillon si situatë. Deri në 12 fjalë për faqe. | 190 | 300 | 86 | 580 |
 
-Numrat janë arritja e pritur, jo premtim. Rezultati i vërtetë ka rënë 8 nga 10 herë brenda këtij brezi: IG nga 0.2 deri 2.5 herë parashikimi, TikTok nga 0.2 deri 3.7 herë parashikimi, FB nga 0.3 deri 1.9 herë parashikimi.
+Numrat janë arritja e pritur, jo premtim. Rezultati i vërtetë ka rënë 8 nga 10 herë brenda këtij brezi: IG nga 0.2 deri 2.5 herë parashikimi, TikTok nga 0.2 deri 3.6 herë parashikimi, FB nga 0.3 deri 1.9 herë parashikimi.
 
 ### Sa i besohet
 
 | Pjesa | Të dhëna | Renditja e saktë (0 = rastësi, 1 = perfekte) | Gabimi tipik |
 |---|---|---|---|
-| Postimet tona, IG | 19 | 0.07 | 1.8 herë |
-| Postimet tona, TikTok | 17 | -0.59 | 1.8 herë |
+| Postimet tona, IG | 19 | 0.09 | 1.8 herë |
+| Postimet tona, TikTok | 18 | -0.47 | 1.9 herë |
 | Postimet tona, FB | 19 | 0.24 | 1.8 herë |
 | Tregu, shikimet | 297 | 0.59 (vetëm nga ndjekësit: 0.56) | 3.2 herë |
 | Tregu, shpërndarjet | 297 | 0.37 (vetëm nga ndjekësit: 0.07) | 1.8 herë |
@@ -131,24 +133,25 @@ Numrat janë arritja e pritur, jo premtim. Rezultati i vërtetë ka rënë 8 nga
 
 ### Parashikuar dhe dalë
 
-Brenda brezit: 2 nga 2.
+Brenda brezit: 2 nga 3.
 
 | Postimi | Platforma | Parashikuar | Doli |
 |---|---|---|---|
 | Tani në iPhone dhe Android | IG | 360 | 340 |
+| Tani në iPhone dhe Android | TikTok | 520 | 120 |
 | Tani në iPhone dhe Android | FB | 180 | 63 |
 <!-- MODEL:END -->
 
 ## 6. Numrat tanë (i shkruan `learning/learn.py`, mos i ndrysho me dorë)
 
 <!-- AUTO:START -->
-Përditësuar: 28.12.2026 08:19. 55 publikime të matura. Të rejat (metrika nën 48 orë) presin.
+Përditësuar: 29.12.2026 08:20. 56 publikime të matura. Të rejat (metrika nën 48 orë) presin.
 
 ### Platformat
 | Platforma | Postime | Arritja (mediana) | Shpërndarje | Ruajtje | Komente | Ndjekës të rinj | Klikime |
 |---|---|---|---|---|---|---|---|
 | IG | 19 | 490 | 80 | 5 | 1 | 11 | 0 |
-| TikTok | 17 | 509 | 38 | 0 | 6 | 0 | 0 |
+| TikTok | 18 | 503 | 38 | 0 | 6 | 0 | 0 |
 | FB | 19 | 238 | 6 | 0 | 3 | 0 | 139 |
 
 Buffer-i s'jep ruajtje, ndjekës dhe klikime për çdo platformë, ndaj 0 mund të thotë "nuk matet".
@@ -158,59 +161,59 @@ Sipas arritjes në të tri platformat bashkë. Indeksi 1,00 = postimi mesatar i 
 
 | Gjithsej | Indeksi | Postimi | Data | Këndi | Formati | IG | TikTok | FB | Shpërndarje |
 |---|---|---|---|---|---|---|---|---|---|
-| 8680 | 0.37 | Saldator, punë reale në Fushë Kosovë | 22.12 | punë reale | foto, grafikë | 47 | 8546 | 87 | 15 |
-| 2972 | 1.00 | Diaspora, shtëpia gati për festa | 11.12 | diaspora | video, AI | 179 | 509 | 2284 | 0 |
+| 8972 | 0.37 | Saldator, punë reale në Fushë Kosovë | 22.12 | punë reale | foto, grafikë | 47 | 8838 | 87 | 15 |
+| 2972 | 1.01 | Diaspora, shtëpia gati për festa | 11.12 | diaspora | video, AI | 179 | 509 | 2284 | 0 |
 | 2350 | 1.16 | Mjeshtri që thotë "nesër vij" | 18.10 | situatë e njohur | video, animacion | 540 | 1533 | 277 | 8 |
 | 1950 | 1.63 | Rrjedh lavamani? 3 hapa | 05.10 | situatë e njohur | video, animacion | 801 | 841 | 308 | 12 |
-| 1835 | 1.02 | Nëna në videothirrje | 24.12 | diaspora | video, AI | 1448 | 144 | 243 | 2 |
+| 1841 | 1.02 | Nëna në videothirrje | 24.12 | diaspora | video, AI | 1450 | 148 | 243 | 2 |
 | 1776 | 1.66 | Edhe ChatGPT ta sugjeron | 10.10 | lajm i Kryje | video, animacion | 884 | 497 | 395 | 12 |
 | 1737 | 1.29 | Je mjeshtër? (babai dhe njoftimi) | 22.10 | ftesë për mjeshtrit | video, animacion | 579 | 852 | 306 | 14 |
 | 1677 | 1.07 | 28 Nëntori | 28.11 | festë | video, animacion | 516 | 906 | 255 | 4 |
 | 1636 | 1.00 | Mirë se vini në Kryje | 04.10 | lajm i Kryje | foto, grafikë | 490 | 911 | 235 | 12 |
-| 1397 | 0.68 | Kryje në App Store | 20.12 | lajm i Kryje | foto, ekran real | 896 | 340 | 161 | 15 |
-| 1187 | 1.05 | Hej ti, po don mjeshtër? | 15.12 | situatë e njohur | video, AI | 357 | 581 | 249 | 3 |
-| 992 | 0.72 | Babai e bën vetë | 08.12 | situatë e njohur | video, AI | 577 | 367 | 48 | 6 |
-| 908 | 0.87 | Myku, 3 gabime | 09.12 | këshillë | video, AI | 116 | 445 | 347 | 2 |
-| 853 | 0.53 | Mjeshtër? Klientët po të kërkojnë | 14.12 | ftesë për mjeshtrit | foto, grafikë | 46 | 680 | 127 | 0 |
+| 1402 | 0.69 | Kryje në App Store | 20.12 | lajm i Kryje | foto, ekran real | 896 | 345 | 161 | 15 |
+| 1189 | 1.05 | Hej ti, po don mjeshtër? | 15.12 | situatë e njohur | video, AI | 357 | 583 | 249 | 3 |
+| 994 | 0.73 | Babai e bën vetë | 08.12 | situatë e njohur | video, AI | 579 | 367 | 48 | 6 |
+| 920 | 0.91 | Myku, 3 gabime | 09.12 | këshillë | video, AI | 116 | 456 | 348 | 2 |
+| 855 | 0.53 | Mjeshtër? Klientët po të kërkojnë | 14.12 | ftesë për mjeshtrit | foto, grafikë | 46 | 682 | 127 | 0 |
 | 713 | 0.55 | Kjo punë pret (pa tekst) | 02.11 | punë reale | video, animacion | 271 | 204 | 238 | 3 |
 | 541 | 0.60 | Radiatori i ftohtë në një anë | 20.12 | këshillë | karusel, grafikë | 493 | – | 48 | 7 |
-| 534 | 0.32 | Shkruj privat | 18.12 | këshillë | karusel, grafikë | 156 | 338 | 40 | 1 |
-| 398 | 0.47 | Tani në iPhone dhe Android | 26.12 | lajm i Kryje | foto, ekran real | 335 | – | 63 | 5 |
-| 342 | 0.14 | Gëzuar Krishtlindjet | 25.12 | festë | video, animacion | 293 | 16 | 33 | 3 |
+| 537 | 0.32 | Shkruj privat | 18.12 | këshillë | karusel, grafikë | 156 | 341 | 40 | 1 |
+| 515 | 0.26 | Tani në iPhone dhe Android | 26.12 | lajm i Kryje | foto, ekran real | 335 | 117 | 63 | 5 |
+| 345 | 0.14 | Gëzuar Krishtlindjet | 25.12 | festë | video, animacion | 293 | 19 | 33 | 3 |
 
 ### Sipas mënyrës
 Mediana e arritjes, në kllapa numri i postimeve. Nën 3 postime s'nxirret përfundim.
 
 | Këndi | IG | TikTok | FB |
 |---|---|---|---|
-| diaspora | 814 (2) | 326 (2) | 1264 (2) |
-| festë | 404 (2) | 461 (2) | 144 (2) |
-| ftesë për mjeshtrit | 312 (2) | 766 (2) | 216 (2) |
-| këshillë | 156 (3) | 392 (2) | 48 (3) |
-| lajm i Kryje | 687 (4) | 497 (3) | 198 (4) |
-| punë reale | 159 (2) | 4375 (2) | 162 (2) |
-| situatë e njohur | 558 (4) | 711 (4) | 263 (4) |
+| diaspora | 814 (2) | 328 (2) | 1264 (2) |
+| festë | 404 (2) | 462 (2) | 144 (2) |
+| ftesë për mjeshtrit | 312 (2) | 767 (2) | 216 (2) |
+| këshillë | 156 (3) | 398 (2) | 48 (3) |
+| lajm i Kryje | 687 (4) | 421 (4) | 198 (4) |
+| punë reale | 159 (2) | 4521 (2) | 162 (2) |
+| situatë e njohur | 560 (4) | 712 (4) | 263 (4) |
 
 | Formati | IG | TikTok | FB |
 |---|---|---|---|
 | foto | 335 (5) | 796 (2) | 127 (5) |
-| karusel | 324 (2) | 338 (1) | 44 (2) |
-| video | 528 (12) | 503 (14) | 266 (12) |
+| karusel | 324 (2) | 341 (1) | 44 (2) |
+| video | 528 (12) | 497 (15) | 266 (12) |
 
 | Pamja | IG | TikTok | FB |
 |---|---|---|---|
-| AI | 357 (5) | 445 (5) | 249 (5) |
+| AI | 357 (5) | 456 (5) | 249 (5) |
 | animacion | 540 (7) | 846 (8) | 277 (7) |
-| ekran real | 616 (2) | 340 (1) | 112 (2) |
-| grafikë | 156 (5) | 680 (3) | 87 (5) |
+| ekran real | 616 (2) | 231 (2) | 112 (2) |
+| grafikë | 156 (5) | 682 (3) | 87 (5) |
 
 | Publiku | IG | TikTok | FB |
 |---|---|---|---|
-| diaspora | 814 (2) | 326 (2) | 1264 (2) |
-| klientët | 493 (13) | 497 (11) | 235 (13) |
-| mjeshtrit | 159 (4) | 766 (4) | 182 (4) |
+| diaspora | 814 (2) | 328 (2) | 1264 (2) |
+| klientët | 493 (13) | 476 (12) | 235 (13) |
+| mjeshtrit | 159 (4) | 767 (4) | 182 (4) |
 
-Presin 48 orë: Tani në iPhone dhe Android.
+Presin 48 orë: Babai dhe mjeshtri "nesër vij", pjesa 2.
 <!-- AUTO:END -->
 
 ## 7. Si mëson vetë, çdo ditë
@@ -233,6 +236,8 @@ Presin 48 orë: Tani në iPhone dhe Android.
 3 postime radhazi dalin nën medianë. Një postim i vetëm s'e bën rregull. Krahaso vetëm brenda së njëjtës platformë.
 
 ### Ditari
+- **29.12.2026:** "Nesër vij", pjesa 2 doli dhe pret 48 orë. Nisje e fortë në Facebook, e zakonshme në Instagram dhe TikTok. Story-t pa tekst s'numërohen më si
+  postime te `learn.py`. Tregu s'u lexua: shfletuesi s'arrihej.
 - **28.12.2026:** krahasimi i parë: IG 360 kundrejt 335, FB 179 kundrejt 63. Facebook-u ra poshtë 100 në dy postimet e fundit. Tregu s'u lexua: shfletuesi s'arrihej.
 - **27.12.2026:** videoja e nënës hyri te të maturat. Modeli për IG tani s'rendit më mirë se rastësia (−0,04), sepse s'e priste atë rekord. Shtuar ideja
   "Është punë pesë minuta". Tregu u lexua në mesditë, 32 video të reja: humori deri 15 s
