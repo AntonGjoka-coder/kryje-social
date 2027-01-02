@@ -96,14 +96,14 @@ Tregu mblidhet nga faqet e hashtag-ëve, ku dalin kryesisht videot që kanë ecu
 Tema e videove të huaja njihet nga fjalët e tekstit, jo nga pamja.
 
 <!-- MODEL:START -->
-Përditësuar: 01.01.2027 22:02. Mësuar nga 62 publikime tona dhe 297 video shqip të të tjerëve.
+Përditësuar: 02.01.2027 08:20. Mësuar nga 62 publikime tona dhe 297 video shqip të të tjerëve.
 
 ### Çka të postojmë, sipas modelit
 
 | # | Ideja | Si | IG | TikTok | FB | Gjithsej |
 |---|---|---|---|---|---|---|
 | 1 | "Është punë pesë minuta" | 9 deri 12 s, me njerëz që duken realë (Canva, si videoja e 28.12), pa zë, me tekst. Klienti thotë 'pesë minuta punë', ora në mur ecën dhe lista rritet. Shakaja është me klientin, kurrë me mjeshtrin. Fundi: shkruaje krejt punën te kërkesa. Dërgoja një mjeshtri. | 710 | 990 | 260 | 1950 |
-| 2 | Grupi i familjes | E PLANIFIKUAR 03.01.2027 në 19:00, 21,5 s, bisedë grupi e animuar, pa AI. | 710 | 990 | 260 | 1950 |
+| 2 | Grupi i familjes | E PLANIFIKUAR 06.01.2027 në 19:00, 21,5 s, bisedë grupi e animuar, pa AI. | 710 | 990 | 260 | 1950 |
 | 3 | Shtëpia që rri mbyllur gjithë vitin | 12 deri 20 s. Çelësi hyn në derë pas një viti dhe shihet çka ka ndodhur ndërkohë. Shifra vetëm me burim. Dërgoja atij që e ka shtëpinë mbyllur. | 430 | 370 | 400 | 1190 |
 | 4 | Para se të ikësh: çka mbetet pa u rregulluar te prindërit | Dialog i shkurtër si te nëna: fjalia e parë pa hyrje, problemi duket me sy para sekondës 5, shtëpia e rregulluar në fund. | 430 | 370 | 400 | 1190 |
 | 5 | Natën e festës: mysafirët te dera, siguresa bie | 8 deri 12 s, me njerëz që duken realë (Canva, si videoja e 28.12), pa zë, me tekst. Errësira bie në sekondën e parë, pastaj fakti që befason: siguresa e mbron kabllon, jo ty. Verifikoje me burim zyrtar para draftit. Dërgoja atij që e ngre siguresën tri herë. | 360 | 500 | 260 | 1110 |
@@ -111,8 +111,10 @@ Përditësuar: 01.01.2027 22:02. Mësuar nga 62 publikime tona dhe 297 video shq
 | 7 | Puna e ditës: një kërkesë reale me çmim | 8 deri 10 s, e vizatuar. Zanati si pyetje, puna, komuna, buxheti dhe afati në pamjen e parë. Teksti: Njeh një … ? Dërgoja. Video edhe në IG dhe FB. | 180 | 620 | 230 | 1030 |
 | 8 | Sa do ta paguaje këtë punë? A apo B | Një punë reale e hapur dhe dy shuma në pamje. Pyetja brenda videos, përgjigjja te komentet. Asnjë çmim i shpikur. | 180 | 620 | 230 | 1030 |
 | 9 | Cila punë në shtëpi po mbetet për 2027? | Foto për të premten 08.01. Lista e letrës në frigorifer me punët e shtyra të vitit, një prej tyre e shtyrë nga 2024. Pyetja është krejt teksti në foto: cila është e jotja? Në tekst: Dërgoja atij që e ka premtuar. Pa AI, sfond i pastër. | 200 | 660 | 140 | 1000 |
-| 10 | Një mjeshtër i vërtetë dhe zanati i tij | 15 deri 30 s të filmuara me telefon te puna, me lejen e tij. Duart dhe rezultati në sekondën e parë. | 180 | 490 | 230 | 910 |
-| 11 | Këshillë dimri në karusel | Vetëm nëse fillon si situatë. Deri në 12 fjalë për faqe. | 190 | 300 | 89 | 570 |
+| 10 | Versioni i ri ka ardhur | E PLANIFIKUAR 02.01.2027 në 12:00, 17,5 s, ekranet reale, pa AI. | 450 | 270 | 270 | 990 |
+| 11 | Ndizi njoftimet | E PLANIFIKUAR 03.01.2027 në 19:00, 19 s, ekran real, pa AI. | 450 | 270 | 270 | 990 |
+| 12 | Një mjeshtër i vërtetë dhe zanati i tij | 15 deri 30 s të filmuara me telefon te puna, me lejen e tij. Duart dhe rezultati në sekondën e parë. | 180 | 490 | 230 | 910 |
+| 13 | Këshillë dimri në karusel | Vetëm nëse fillon si situatë. Deri në 12 fjalë për faqe. | 190 | 300 | 89 | 570 |
 
 Numrat janë arritja e pritur, jo premtim. Rezultati i vërtetë ka rënë 8 nga 10 herë brenda këtij brezi: IG nga 0.3 deri 2.6 herë parashikimi, TikTok nga 0.2 deri 3.8 herë parashikimi, FB nga 0.3 deri 2.1 herë parashikimi.
 
@@ -158,7 +160,7 @@ Brenda brezit: 4 nga 9.
 ## 6. Numrat tanë (i shkruan `learning/learn.py`, mos i ndrysho me dorë)
 
 <!-- AUTO:START -->
-Përditësuar: 01.01.2027 22:02. 62 publikime të matura. Të rejat (metrika nën 48 orë) presin.
+Përditësuar: 02.01.2027 08:19. 62 publikime të matura. Të rejat (metrika nën 48 orë) presin.
 
 ### Platformat
 | Platforma | Postime | Arritja (mediana) | Shpërndarje | Ruajtje | Komente | Ndjekës të rinj | Klikime |
@@ -251,6 +253,8 @@ Presin 48 orë: Gëzuar 2027.
 3 postime radhazi dalin nën medianë. Një postim i vetëm s'e bën rregull. Krahaso vetëm brenda së njëjtës platformë.
 
 ### Ditari
+- **02.01.2027:** numrat s'u përditësuan që mbrëmë te Buffer. Radha e re: 02.01 versioni i ri (12:00), 03.01 njoftimet, 04.01 sugjerimi i çmimit, 06.01 "Grupi i
+  familjes". Tri lajme të Kryje radhazi janë provë për M6, sepse lajmi i përsëritur ra herën e kaluar. Të dyja të rejat morën parashikim. Tregu s'u lexua: shfletuesi s'arrihej.
 - **01.01.2027:** "Te kafja" u mat: FB 287, IG 107, TikTok 161. Korrigjim: "Nesër vij" 2 në TikTok është 464, jo 303, se arritja u përditësua me vonesë.
   Sot pa postim, ideja e fotos kaloi për 08.01. Parashikim i ri për 04.01. Analiza u bë në mbrëmje. Tregu s'u lexua: shfletuesi s'arrihej.
 - **31.12.2026:** "Nesër vij", pjesa 2 u mat: FB 873, IG 161, TikTok 303, 0 shpërndarje. T2 humbi dhe M9 u ul për ne. Modeli ka qëlluar brezin 3 nga 6 herë.
